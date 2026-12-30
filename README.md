@@ -1,5 +1,13 @@
 # Go2 球上行走实验
 
+## 换电脑复现一分钟行走 · Phase 18 E1
+
+**[从零开始运行仿真](phase18/README.md)**　·　[下载完整仓库 ZIP](https://github.com/Strein-Hans/go2-ball-walking/archive/refs/heads/main.zip)　·　[逐局数据与抗推诊断](phase18/evidence/README.md)
+
+完整解压后进入 `phase18`。Windows 安装 Python 3.12 x64 后双击 `start-windows.cmd`。程序在 CPU 上运行 MuJoCo，自动生成本次仿真的三维回放。默认种子 205000，参考球心前移约 2.58 米。全程无额外外推，使用自由刚体球。下方 H145 的模型、命令和统计保持独立。
+
+![Phase 18 E1 在自由刚体球上行走](phase18/evidence/preview.png)
+
 ## 2026-12-31 交付候选 · H145 RC1
 
 **复跑 H145 请进入 [h145/repro](h145/repro)。** 这是冻结的单个 ONNX 控制器，包含 57 维观测和 3 维记忆，目标为在自由滚动刚体球上以 0.04 m/s 低速直行。20 个起点中有 19 个在 Isaac Lab 和 MuJoCo 都达到一分钟行走标准，要求每个 15 秒窗口都达标时为 13 个。仅验证了仿真，未验证真机或充气球。

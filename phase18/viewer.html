@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Go2 球上行走 · 本机仿真回放</title>
+<style>
+*{box-sizing:border-box}body{background:#edf2f1;color:#18323e;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;margin:0}
+main{max-width:1080px;margin:0 auto;padding:4vh 20px}header,.row,.controls{display:flex;align-items:center;justify-content:space-between;gap:12px}header,.row{flex-wrap:wrap}
+header{margin-bottom:20px}h1{font-size:clamp(24px,4vw,38px);letter-spacing:-.04em;margin:0}small{color:#10695e;font-weight:700;letter-spacing:.12em}
+#trial{text-align:right;font-size:15px;font-variant-numeric:tabular-nums}
+section{overflow:hidden;color:#f8fcff;background:#112834;border-radius:14px;box-shadow:0 10px 30px #15303a13}
+.row{padding:15px 22px 0}#stamp{color:#7ce9d2}#info,.stats span{color:#abc5d1;font-size:13px}
+canvas{display:block;width:100%;height:clamp(315px,47vw,490px);touch-action:none;cursor:grab;background:linear-gradient(#112834,#3a515f)}
+canvas:active{cursor:grabbing}#fallback{display:none}.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:#ffffff20}
+.stats div{background:#16313d;padding:12px 20px}.stats span{display:block}.stats b{font:600 20px/1.6 system-ui,sans-serif;white-space:nowrap}
+#dx{color:#7ce9d2}#count{color:#ffcb86}.controls{padding:15px 20px}button,select{background:#223f4c;border:1px solid #355360;border-radius:6px;color:white;padding:7px 12px;font-size:14px;cursor:pointer}
+#toggle{background:#7ce9d2;color:#122f36;min-width:64px;font-weight:700}#time{white-space:nowrap;font-size:13px;font-variant-numeric:tabular-nums}
+input{min-width:36px;flex:1;accent-color:#72dcc7;cursor:pointer}p,details{color:#496574;font-size:14px}details{margin-top:10px}pre{white-space:pre-wrap;font-size:11px}
+@media(max-width:700px){main{padding:20px 10px}.stats{grid-template-columns:repeat(3,1fr)}.stats div{padding:7px 11px}.stats b{font-size:16px}
+.controls{gap:6px;padding:10px}.row{padding:10px 12px 0}.controls button,.controls select{padding:6px}#reset{display:none}#info{font-size:12px}}
+</style></head>
+<body><main>
+<header><div><small>GO2　/　PHASE 18　/　MUJOCO</small><h1>球上行走回放</h1></div><div id="trial"></div></header>
+<section>
+<div class="row"><strong id="stamp">本机记录</strong><span id="info">拖动旋转镜头，滚轮缩放，空格播放或暂停</span></div>
+<canvas id="view" aria-label="Go2 与自由滚动球的三维回放"></canvas>
+<canvas id="fallback" aria-label="球心和机身的前进位移曲线"></canvas>
+<div class="stats">
+<div><span>球心前移</span><b id="dx"></b></div><div><span>机身前移</span><b id="body"></b></div>
+<div><span>机身倾角</span><b id="tilt"></b></div><div><span>已确认换脚</span><b id="count"></b></div><div><span>承重脚数</span><b id="feet"></b></div>
+</div>
+<div class="controls">
+<button id="toggle">播放</button><span id="time"></span>
+<input id="seek" type="range" min="0" value="0" aria-label="回放进度">
+<select id="speed" aria-label="播放速度"><option value=".25">¼ 倍</option><option value=".5">½ 倍</option><option value="1" selected>原速</option><option value="2">2 倍</option></select>
+<button id="reset">重置视角</button>
+</div></section>
+<p>轨迹取自本次仿真。球心与机身的前移量按世界坐标 X 轴计算。足端对球的法向力超过 1 N 时计为承重。两组斜对角脚先后完成有效落地后，确认一次换脚。显示网格经过简化，评分仍采用原始轨迹。</p>
+<details><summary>Go2 模型许可</summary><pre>__MODEL_LICENSE__</pre></details>
+<noscript>本地播放需要浏览器启用 JavaScript。</noscript>
+</main><script>
+'use strict';
+const run=__REPLAY__;
+const $=id=>document.getElementById(id);
+function unpack(encoded,Type) {
+  const raw=atob(encoded),bytes=new Uint8Array(raw.length);
+  for(let i=0;i<raw.length;i++) bytes[i]=raw.charCodeAt(i);
+  return new Type(bytes.buffer);
+}
+const poses=unpack(run.poses,Float32Array),force=unpack(run.load,Uint8Array);
+const times=unpack(run.time,Float64Array),tilt=unpack(run.tilt,Float32Array);
+const ball=(run.ball-1)*7,body=(run.base-1)*7,last=times.length-1;
+let frame=0,running=false,cursor=0,previous=0,az=.52,el=.22,dist=2.48;
+const canvas=$('view'),seek=$('seek');
+seek.max=last;
+$('trial').textContent='起点 '+run.seed+'　/　'+times[last].toFixed(2)+' 秒　/　'+times.length+' 帧';
+function prepare() {
+  const gl=canvas.getContext('webgl',{antialias:true,alpha:true});
+  if(!gl) throw Error('WebGL unavailable');
+  const p=gl.createProgram();
+  function shader(kind,source) {
+    let s=gl.createShader(kind);
+    gl.shaderSource(s,source); gl.compileShader(s);
+    if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));
+    gl.attachShader(p,s);
+  }
+  shader(gl.VERTEX_SHADER,
+    'attribute vec3 pt,nor;uniform vec4 q;uniform vec3 pos,right,up,back;uniform mediump vec3 eye;uniform float aspect;varying mediump vec3 norm,world,local;'+
+    'vec3 rot(vec3 v){return v+2.*cross(q.yzw,cross(q.yzw,v)+q.x*v);}'+
+    'void main(){local=pt;norm=rot(nor);world=rot(pt)+pos;vec3 v=world-eye;float w=-dot(back,v);gl_Position=vec4(2.49*dot(right,v)/aspect,2.49*dot(up,v),1.005*w-.06,w);}');
+  shader(gl.FRAGMENT_SHADER,
+    'precision mediump float;uniform vec3 eye,ballPos,color;uniform int kind;varying mediump vec3 norm,world,local;'+
+    'void main(){vec3 n=normalize(norm);vec3 v=normalize(eye-world);vec3 light=normalize(vec3(.48,-.6,1.));vec3 c=color;'+
+    'if(kind==0){vec2 u=world.xy*4.;vec2 b=abs(fract(u)-.5);float edge=smoothstep(.486,.5,max(b.x,b.y));float ck=mod(floor(u.x)+floor(u.y),2.);'+
+    'c=vec3(.173,.255,.307)+.022*ck+.039*edge;float z=distance(world.xy,ballPos.xy);c*=.5+.5*smoothstep(.04,.64,z);c=mix(c,vec3(.067,.157,.204),smoothstep(1.,5.,z));}else{'+
+    'if(kind==1){float line=smoothstep(.001,.005,min(min(abs(local.x),abs(local.y)),abs(local.z)));float band=step(.0,local.x*local.z*local.y);'+
+    'c=mix(vec3(.4,.92,.83),mix(vec3(.045,.55,.54),vec3(.055,.70,.643),band),line);}'+
+    'float spec=pow(max(0.,dot(n,normalize(light+v))),32.);c=c*(.47+.45*max(0.,dot(n,light))+.18*max(0.,n.z))+.12*spec+.04*pow(1.-clamp(dot(n,v),0.,1.),2.);}gl_FragColor=vec4(c,1.);}');
+  gl.linkProgram(p);
+  if(!gl.getProgramParameter(p,gl.LINK_STATUS)) throw Error(gl.getProgramInfoLog(p));
+  gl.useProgram(p);
+  const loc={};
+  for(const k of ['q','pos','eye','right','up','back','aspect','ballPos','color','kind'])loc[k]=gl.getUniformLocation(p,k);
+  for(const k of ['pt','nor']){loc[k]=gl.getAttribLocation(p,k);gl.enableVertexAttribArray(loc[k]);}
+  function buffer(target,array){
+    const b=gl.createBuffer();gl.bindBuffer(target,b);gl.bufferData(target,array,gl.STATIC_DRAW);return b;
+  }
+  const meshes=run.parts.map(m=>{
+    const f=unpack(m.f,Uint16Array);
+    return {body:m.body,color:m.color,count:f.length,verts:buffer(gl.ARRAY_BUFFER,unpack(m.v,Float32Array)),faces:buffer(gl.ELEMENT_ARRAY_BUFFER,f)};
+  });
+  gl.enable(gl.DEPTH_TEST);gl.clearColor(0,0,0,0);
+  return function draw(i) {
+    const ratio=Math.min(2,window.devicePixelRatio||1);
+    const w=Math.max(1,Math.round(canvas.clientWidth*ratio)),h=Math.max(1,Math.round(canvas.clientHeight*ratio));
+    if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;}
+    gl.viewport(0,0,w,h);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+    const b=i+ball,dx=poses[i+body]-poses[b],dy=poses[i+body+1]-poses[b+1];
+    const depth=(dist+Math.max(0,Math.hypot(dx,dy)-.1)*.85)*Math.max(1,1.02*h/w);
+    const sx=Math.sin(az),cx=Math.cos(az),ce=Math.cos(el),se=Math.sin(el),back=[sx*ce,-cx*ce,se];
+    gl.uniform3f(loc.eye,poses[b]+.05+.5*dx+depth*back[0],poses[b+1]+.5*dy+depth*back[1],.77+depth*back[2]);
+    gl.uniform3f(loc.right,cx,sx,0);gl.uniform3f(loc.up,-sx*se,cx*se,ce);gl.uniform3fv(loc.back,back);
+    gl.uniform1f(loc.aspect,w/h);gl.uniform3f(loc.ballPos,poses[b],poses[b+1],poses[b+2]);
+    for(const m of meshes) {
+      if(m.body){
+        const k=i+(m.body-1)*7;
+        gl.uniform3f(loc.pos,poses[k],poses[k+1],poses[k+2]);gl.uniform4f(loc.q,poses[k+3],poses[k+4],poses[k+5],poses[k+6]);
+      }else{gl.uniform3f(loc.pos,0,0,0);gl.uniform4f(loc.q,1,0,0,0);}
+      gl.uniform1i(loc.kind,m.body===run.ball?1:m.body?2:0);gl.uniform3fv(loc.color,m.color);
+      gl.bindBuffer(gl.ARRAY_BUFFER,m.verts);
+      gl.vertexAttribPointer(loc.pt,3,gl.FLOAT,false,24,0);gl.vertexAttribPointer(loc.nor,3,gl.FLOAT,false,24,12);
+      gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,m.faces);gl.drawElements(gl.TRIANGLES,m.count,gl.UNSIGNED_SHORT,0);
+    }
+  };
+}
+function chart() {
+  canvas.style.display='none';$('reset').style.display='none';
+  $('info').textContent='当前浏览器未能加载三维画面，改用实际位移曲线';
+  const c=$('fallback');c.style.display='block';c.width=1080;c.height=500;
+  const ctx=c.getContext('2d');
+  let lo=0,hi=.01;
+  const delta=(j,k)=>poses[j*run.stride+k]-poses[k];
+  for(let j=0;j<=last;j++)for(const key of [body,ball]){
+    const x=delta(j,key);lo=Math.min(lo,x);hi=Math.max(hi,x);
+  }
+  return function draw(){
+    ctx.clearRect(0,0,1080,500);ctx.font='22px sans-serif';
+    const x=j=>50+980*times[j]/(times[last]||1);
+    for(const [k,color,name,left] of [[body,'#ffcb86','机身前移',50],[ball,'#7ce9d2','球心前移',200]]){
+      ctx.fillStyle=ctx.strokeStyle=color;ctx.fillText(name,left,45);ctx.lineWidth=3;ctx.beginPath();
+      for(let j=0;j<=frame;j++)ctx.lineTo(x(j),450-365*(delta(j,k)-lo)/(hi-lo));
+      ctx.stroke();
+    }
+    ctx.fillStyle='#ffffff';ctx.fillRect(x(frame),65,2,390);
+  };
+}
+let render;
+try{render=prepare();}catch(error){console.warn(error);render=chart();}
+function draw(){
+  const i=frame*run.stride;
+  $('dx').textContent=(poses[i+ball]-poses[ball]).toFixed(3)+' m';
+  $('body').textContent=(poses[i+body]-poses[body]).toFixed(3)+' m';
+  $('tilt').textContent=tilt[frame].toFixed(2)+'°';
+  $('feet').textContent=frame?force[frame].toString(2).replace(/0/g,'').length+' / 4':'—';
+  $('count').textContent=run.events.filter(t=>t<=frame).length+' 次';
+  $('time').textContent=times[frame].toFixed(2)+' s';
+  $('stamp').textContent=frame===last?(run.stopped?'本局提前终止':'本局结束'):(running?'回放中':'已暂停');
+  seek.value=frame;render(i);
+}
+function play(on){
+  running=on&&last>0;cursor=times[frame];previous=performance.now();
+  $('toggle').textContent=running?'暂停':frame===last?'重播':'播放';draw();
+}
+function toggle(){if(!running&&frame===last)frame=0;play(!running);}
+function loop(now){
+  if(running){
+    cursor+=Math.max(0,now-previous)*Number($('speed').value)/1000;previous=now;
+    let before=frame;
+    while(frame<last&&times[frame+1]<=cursor+1e-9)frame++;
+    if(frame===last)play(false);else if(frame!==before)draw();
+  }
+  requestAnimationFrame(loop);
+}
+seek.oninput=()=>{frame=Number(seek.value);play(false);};
+$('toggle').onclick=toggle;
+$('reset').onclick=()=>{az=.52;el=.22;dist=2.48;draw();};
+let drag=null;
+canvas.onpointerdown=e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId);};
+canvas.onpointerup=canvas.onpointercancel=()=>{drag=null;};
+canvas.onpointermove=e=>{
+  if(!drag)return;
+  az-=(e.clientX-drag[0])*.009;el=Math.max(.05,Math.min(1.4,el+(e.clientY-drag[1])*.008));
+  drag=[e.clientX,e.clientY];draw();
+};
+canvas.onwheel=e=>{e.preventDefault();dist=Math.max(1.3,Math.min(5,dist+e.deltaY*.002));draw();};
+window.onresize=draw;
+window.onkeydown=e=>{
+  if(e.code==='Space'&&!['INPUT','SELECT','BUTTON'].includes(e.target.tagName)){e.preventDefault();toggle();}
+};
+play(false);requestAnimationFrame(loop);
+</script></body></html>

@@ -10,3 +10,7 @@ results/** -text
 *.npz -text
 
 h145/repro/** -text
+phase18/*.cmd text eol=crlf
+phase18/*.py text eol=lf
+phase18/*.html text eol=lf
+phase18/SHA256SUMS text eol=lf

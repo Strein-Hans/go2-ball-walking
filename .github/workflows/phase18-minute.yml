@@ -1,0 +1,48 @@
+name: Go2 Phase 18 minute
+on:
+  workflow_dispatch:
+  push:
+    branches: [phase18-minute, main]
+    paths:
+      - 'phase18/**'
+      - 'h145/repro/**'
+      - '.github/workflows/phase18-minute.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  standalone:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          architecture: 'x64'
+      - name: Package the model and engine, then run outside the checkout
+        shell: bash
+        run: |
+          set -eu
+          python -I phase18/bundle.py Go2-minute.zip
+          python -I -c "from pathlib import Path; import os,zipfile; zipfile.ZipFile('Go2-minute.zip').extractall(Path(os.environ['RUNNER_TEMP'])/'clean test')"
+          cd "$RUNNER_TEMP/clean test/Go2-minute"
+          python -m pip install --disable-pip-version-check --timeout 30 --retries 1 -r requirements.txt
+          python -I run.py --verify
+          python -I run.py --seed 205000 --out results
+          python -I -c "import json,pathlib; r=json.loads(pathlib.Path('results/result.json').read_text()); print(r['versions'], r['windows']); assert r['minute_pass'] and r['all_windows_pass'] and r['physics_steps']==30000 and r['frames']==3001 and 2.3<r['ball_dx_m']<2.9 and 2.3<r['base_dx_m']<2.9; assert pathlib.Path('results/replay.html').stat().st_size>1000000"
+      - name: Keep the actual simulation output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: simulation-${{ matrix.os }}
+          path: ${{ runner.temp }}/clean test/Go2-minute/results/
+          if-no-files-found: warn
+          retention-days: 14
