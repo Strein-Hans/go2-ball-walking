@@ -1,0 +1,1 @@
+"""Local interface constants only."""

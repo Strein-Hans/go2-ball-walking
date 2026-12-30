@@ -8,3 +8,5 @@ third_party/** -text
 expected/** -text
 results/** -text
 *.npz -text
+
+h145/repro/** -text
