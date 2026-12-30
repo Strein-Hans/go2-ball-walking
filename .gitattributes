@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.obj -text
+*.onnx -text
+*.pt -text
+*.png -text
+*.mp4 -text
+third_party/** -text
+expected/** -text
+results/** -text
+*.npz -text

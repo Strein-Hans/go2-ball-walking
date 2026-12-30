@@ -1,0 +1,191 @@
+{
+  "purpose": "带辅助步态的演示，仅用于奖励设计的正例诊断，不计入训练成绩或无辅助迁移结果。",
+  "assisted": true,
+  "training_result": false,
+  "simulator": "MuJoCo",
+  "version": "3.3.7",
+  "source": "results/walk-v1-20261230/straight-final",
+  "scene_sha256": "7b29e737a25024543e63b52f368708110e8d1f059d17623c50b92035d70bf352",
+  "policy": "results/phase2-train-20261229-160346/iter-0500",
+  "sha256": "76038ecbfe192c9d12a381d2cdc0e48baa3e01cf0c24aab1e8685b98b5a87690",
+  "controller": "isaac_onnx_plus_mujoco_gait_reference",
+  "cfg": [
+    3.613544762131435,
+    0.3126800271135054,
+    -0.13440501251896558,
+    0.009459491943517492,
+    -0.014877477187627289,
+    0.07398953395304067,
+    0.061164527074032166,
+    0.0624884623531795,
+    0.11249148835033661,
+    -0.005111130720820982,
+    -0.013910637077523094
+  ],
+  "heading_gain": 0.0,
+  "lateral_sweep_m": 0.00055,
+  "command_vx": 0.04,
+  "horizon_s": 15,
+  "dt": 0.02,
+  "physics_dt": 0.002,
+  "leg_order": [
+    "FR",
+    "FL",
+    "RR",
+    "RL"
+  ],
+  "radius_foot": [
+    0.022,
+    0.022,
+    0.022,
+    0.022
+  ],
+  "joint_names": [
+    "FR_hip_joint",
+    "FR_thigh_joint",
+    "FR_calf_joint",
+    "FL_hip_joint",
+    "FL_thigh_joint",
+    "FL_calf_joint",
+    "RR_hip_joint",
+    "RR_thigh_joint",
+    "RR_calf_joint",
+    "RL_hip_joint",
+    "RL_thigh_joint",
+    "RL_calf_joint"
+  ],
+  "actions": "P2 ONNX + ForwardAssist, before clipping to [-1, 1]",
+  "n": 10,
+  "trials": [
+    {
+      "name": "57000",
+      "seed": 57000,
+      "source": "trace.npz",
+      "qpos_prefix_exact": true,
+      "frames": 751,
+      "action_steps": 750,
+      "survival_s": 15,
+      "initial_base_velocity_xy_m_s": [
+        0.010408884454855091,
+        -0.020977390505813043
+      ]
+    },
+    {
+      "name": "57001",
+      "seed": 57001,
+      "source": "trace-57001.npz",
+      "qpos_prefix_exact": true,
+      "frames": 751,
+      "action_steps": 750,
+      "survival_s": 15,
+      "initial_base_velocity_xy_m_s": [
+        0.022564824727061054,
+        -0.009751083048021065
+      ]
+    },
+    {
+      "name": "57002",
+      "seed": 57002,
+      "source": "trace-57002.npz",
+      "qpos_prefix_exact": true,
+      "frames": 751,
+      "action_steps": 750,
+      "survival_s": 15,
+      "initial_base_velocity_xy_m_s": [
+        -0.016992291974097868,
+        -0.02171739287865576
+      ]
+    },
+    {
+      "name": "57003",
+      "seed": 57003,
+      "source": "trace-57003.npz",
+      "qpos_prefix_exact": true,
+      "frames": 751,
+      "action_steps": 750,
+      "survival_s": 15,
+      "initial_base_velocity_xy_m_s": [
+        0.016987419623451336,
+        0.007023452536041162
+      ]
+    },
+    {
+      "name": "57004",
+      "seed": 57004,
+      "source": "trace-57004.npz",
+      "qpos_prefix_exact": true,
+      "frames": 751,
+      "action_steps": 750,
+      "survival_s": 15,
+      "initial_base_velocity_xy_m_s": [
+        -0.017605360332811123,
+        -0.008787598519928153
+      ]
+    },
+    {
+      "name": "57005",
+      "seed": 57005,
+      "source": "trace-57005.npz",
+      "qpos_prefix_exact": true,
+      "frames": 751,
+      "action_steps": 750,
+      "survival_s": 15,
+      "initial_base_velocity_xy_m_s": [
+        0.011139529823485893,
+        0.024844512054293715
+      ]
+    },
+    {
+      "name": "57006",
+      "seed": 57006,
+      "source": "trace-57006.npz",
+      "qpos_prefix_exact": true,
+      "frames": 751,
+      "action_steps": 750,
+      "survival_s": 15,
+      "initial_base_velocity_xy_m_s": [
+        -0.008186910633969202,
+        -0.0053992436430068055
+      ]
+    },
+    {
+      "name": "57007",
+      "seed": 57007,
+      "source": "trace-57007.npz",
+      "qpos_prefix_exact": true,
+      "frames": 751,
+      "action_steps": 750,
+      "survival_s": 15,
+      "initial_base_velocity_xy_m_s": [
+        0.004264032668851524,
+        0.007850074217549137
+      ]
+    },
+    {
+      "name": "57008",
+      "seed": 57008,
+      "source": "trace-57008.npz",
+      "qpos_prefix_exact": true,
+      "frames": 751,
+      "action_steps": 750,
+      "survival_s": 15,
+      "initial_base_velocity_xy_m_s": [
+        0.008813627749729894,
+        -0.005263173765785743
+      ]
+    },
+    {
+      "name": "57009",
+      "seed": 57009,
+      "source": "trace-57009.npz",
+      "qpos_prefix_exact": true,
+      "frames": 751,
+      "action_steps": 750,
+      "survival_s": 15,
+      "initial_base_velocity_xy_m_s": [
+        0.024082553125135457,
+        -0.006220836261052926
+      ]
+    }
+  ]
+}

@@ -1,0 +1,829 @@
+{
+  "summary": {
+    "group": "test",
+    "n": 20,
+    "seconds": 15.0,
+    "cmd": 0.04,
+    "push": 0.0,
+    "successful": 20,
+    "passed": 20,
+    "phase6_walk": 20,
+    "phase6_stage0": 20,
+    "seconds_mean": 15.0,
+    "dx_mean": 0.610287,
+    "dx_total_mean": 0.6116748795112337,
+    "dx_base_total_mean": 0.6152433517347479,
+    "dy_mean": -0.009177000000000001,
+    "tilt_mean": 4.198300000000001,
+    "alt_mean": 58.05,
+    "landing_mean": 92.15,
+    "ex_mean": 9.55,
+    "mean_ball_vx_body_mean": 0.042184299999999994
+  },
+  "model_sha256": "c802b80aa25ad48e9154227660b0fc6fec782dd6f8ae2d417d73ef7436b82003",
+  "simulator": "MuJoCo",
+  "version": "3.3.7",
+  "initial_speed_bound": 0.025,
+  "trials": [
+    {
+      "seed": 136710,
+      "seconds": 15.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 0.59751,
+      "dy": -0.01834,
+      "dv": 0.6063,
+      "tilt": 4.3252,
+      "alt": 57,
+      "by_leg": {
+        "FR": 37,
+        "FL": 25,
+        "RR": 17,
+        "RL": 19
+      },
+      "landing": 94,
+      "ex": 11,
+      "walk6": true,
+      "pass6": true,
+      "dx_total": 0.6064304833311902,
+      "dx_base_total": 0.6118078048663548,
+      "mean_ball_vx_body": 0.041313,
+      "clip_ratio": 0.06533333333333333,
+      "initial_velocity": [
+        -0.021660659682540585,
+        -0.02371890992108094
+      ]
+    },
+    {
+      "seed": 136711,
+      "seconds": 15.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 0.61471,
+      "dy": -0.00579,
+      "dv": 0.60992,
+      "tilt": 4.1877,
+      "alt": 58,
+      "by_leg": {
+        "FR": 37,
+        "FL": 28,
+        "RR": 14,
+        "RL": 18
+      },
+      "landing": 95,
+      "ex": 11,
+      "walk6": true,
+      "pass6": true,
+      "dx_total": 0.6104309292348804,
+      "dx_base_total": 0.6152354919897856,
+      "mean_ball_vx_body": 0.042464,
+      "clip_ratio": 0.06555555555555556,
+      "initial_velocity": [
+        0.012503767318544003,
+        -0.007966370190388157
+      ]
+    },
+    {
+      "seed": 136712,
+      "seconds": 15.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 0.63483,
+      "dy": -0.03291,
+      "dv": 0.62451,
+      "tilt": 4.421,
+      "alt": 61,
+      "by_leg": {
+        "FR": 38,
+        "FL": 25,
+        "RR": 12,
+        "RL": 19
+      },
+      "landing": 92,
+      "ex": 6,
+      "walk6": true,
+      "pass6": true,
+      "dx_total": 0.6383222615389167,
+      "dx_base_total": 0.6406630967217364,
+      "mean_ball_vx_body": 0.043921,
+      "clip_ratio": 0.06822222222222223,
+      "initial_velocity": [
+        0.008415151178328452,
+        -0.024740061628526596
+      ]
+    },
+    {
+      "seed": 136713,
+      "seconds": 15.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 0.61461,
+      "dy": -0.0071,
+      "dv": 0.6092,
+      "tilt": 4.1489,
+      "alt": 58,
+      "by_leg": {
+        "FR": 37,
+        "FL": 24,
+        "RR": 14,
+        "RL": 16
+      },
+      "landing": 91,
+      "ex": 9,
+      "walk6": true,
+      "pass6": true,
+      "dx_total": 0.6102175433664712,
+      "dx_base_total": 0.6145252327908404,
+      "mean_ball_vx_body": 0.042405,
+      "clip_ratio": 0.06522222222222222,
+      "initial_velocity": [
+        0.015430301437314546,
+        -0.008525817156539977
+      ]
+    },
+    {
+      "seed": 136714,
+      "seconds": 15.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 0.59278,
+      "dy": -0.00883,
+      "dv": 0.58959,
+      "tilt": 4.0976,
+      "alt": 57,
+      "by_leg": {
+        "FR": 35,
+        "FL": 24,
+        "RR": 14,
+        "RL": 14
+      },
+      "landing": 85,
+      "ex": 8,
+      "walk6": true,
+      "pass6": true,
+      "dx_total": 0.5928407418874287,
+      "dx_base_total": 0.593675451046939,
+      "mean_ball_vx_body": 0.041093,
+      "clip_ratio": 0.06288888888888888,
+      "initial_velocity": [
+        0.008397920327604488,
+        -0.0012964693552997668
+      ]
+    },
+    {
+      "seed": 136715,
+      "seconds": 15.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 0.61479,
+      "dy": -0.02199,
+      "dv": 0.61109,
+      "tilt": 4.3473,
+      "alt": 59,
+      "by_leg": {
+        "FR": 36,
+        "FL": 26,
+        "RR": 13,
+        "RL": 20
+      },
+      "landing": 95,
+      "ex": 9,
+      "walk6": true,
+      "pass6": true,
+      "dx_total": 0.6139173256150378,
+      "dx_base_total": 0.6174025798867369,
+      "mean_ball_vx_body": 0.042507,
+      "clip_ratio": 0.06488888888888888,
+      "initial_velocity": [
+        0.021095571932511076,
+        -0.02171363474556197
+      ]
+    },
+    {
+      "seed": 136716,
+      "seconds": 15.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 0.62087,
+      "dy": -0.01085,
+      "dv": 0.6154,
+      "tilt": 4.1133,
+      "alt": 61,
+      "by_leg": {
+        "FR": 39,
+        "FL": 27,
+        "RR": 17,
+        "RL": 17
+      },
+      "landing": 98,
+      "ex": 12,
+      "walk6": true,
+      "pass6": true,
+      "dx_total": 0.6196643783962361,
+      "dx_base_total": 0.6255049617688985,
+      "mean_ball_vx_body": 0.043004,
+      "clip_ratio": 0.06711111111111111,
+      "initial_velocity": [
+        0.0007633941333984144,
+        -0.009620007696246193
+      ]
+    },
+    {
+      "seed": 136717,
+      "seconds": 15.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 0.60074,
+      "dy": 0.00211,
+      "dv": 0.60212,
+      "tilt": 4.152,
+      "alt": 55,
+      "by_leg": {
+        "FR": 38,
+        "FL": 26,
+        "RR": 14,
+        "RL": 20
+      },
+      "landing": 97,
+      "ex": 12,
+      "walk6": true,
+      "pass6": true,
+      "dx_total": 0.604113313027879,
+      "dx_base_total": 0.6077295819213112,
+      "mean_ball_vx_body": 0.041478,
+      "clip_ratio": 0.06488888888888888,
+      "initial_velocity": [
+        0.00017783745005869878,
+        0.015087583764364143
+      ]
+    },
+    {
+      "seed": 136718,
+      "seconds": 15.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 0.60298,
+      "dy": -0.00234,
+      "dv": 0.60377,
+      "tilt": 4.2172,
+      "alt": 52,
+      "by_leg": {
+        "FR": 35,
+        "FL": 20,
+        "RR": 15,
+        "RL": 18
+      },
+      "landing": 87,
+      "ex": 9,
+      "walk6": true,
+      "pass6": true,
+      "dx_total": 0.6072760119426522,
+      "dx_base_total": 0.609513175802586,
+      "mean_ball_vx_body": 0.04172,
+      "clip_ratio": 0.06477777777777778,
+      "initial_velocity": [
+        -0.0022968182211442582,
+        0.015844501370219775
+      ]
+    },
+    {
+      "seed": 136719,
+      "seconds": 15.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 0.62543,
+      "dy": -0.00566,
+      "dv": 0.61505,
+      "tilt": 4.122,
+      "alt": 63,
+      "by_leg": {
+        "FR": 38,
+        "FL": 27,
+        "RR": 17,
+        "RL": 20
+      },
+      "landing": 99,
+      "ex": 11,
+      "walk6": true,
+      "pass6": true,
+      "dx_total": 0.6225236432252441,
+      "dx_base_total": 0.6245806194606768,
+      "mean_ball_vx_body": 0.043214,
+      "clip_ratio": 0.068,
+      "initial_velocity": [
+        0.002615929290772312,
+        -0.008971364324350008
+      ]
+    },
+    {
+      "seed": 136720,
+      "seconds": 15.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 0.60912,
+      "dy": -0.0031,
+      "dv": 0.60475,
+      "tilt": 4.2039,
+      "alt": 57,
+      "by_leg": {
+        "FR": 34,
+        "FL": 24,
+        "RR": 14,
+        "RL": 18
+      },
+      "landing": 89,
+      "ex": 9,
+      "walk6": true,
+      "pass6": true,
+      "dx_total": 0.6074943176990835,
+      "dx_base_total": 0.6107328660981849,
+      "mean_ball_vx_body": 0.042101,
+      "clip_ratio": 0.064,
+      "initial_velocity": [
+        0.02076916230952114,
+        0.014691170760575835
+      ]
+    },
+    {
+      "seed": 136721,
+      "seconds": 15.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 0.6028,
+      "dy": -0.00712,
+      "dv": 0.60436,
+      "tilt": 4.0603,
+      "alt": 60,
+      "by_leg": {
+        "FR": 36,
+        "FL": 27,
+        "RR": 15,
+        "RL": 16
+      },
+      "landing": 90,
+      "ex": 10,
+      "walk6": true,
+      "pass6": true,
+      "dx_total": 0.6061921400774898,
+      "dx_base_total": 0.6103365800355646,
+      "mean_ball_vx_body": 0.041619,
+      "clip_ratio": 0.066,
+      "initial_velocity": [
+        -0.006071446559171516,
+        0.010074320915288683
+      ]
+    },
+    {
+      "seed": 136722,
+      "seconds": 15.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 0.61025,
+      "dy": -0.00444,
+      "dv": 0.60566,
+      "tilt": 4.1033,
+      "alt": 60,
+      "by_leg": {
+        "FR": 36,
+        "FL": 26,
+        "RR": 16,
+        "RL": 17
+      },
+      "landing": 92,
+      "ex": 9,
+      "walk6": true,
+      "pass6": true,
+      "dx_total": 0.6070431711285628,
+      "dx_base_total": 0.6109137582052983,
+      "mean_ball_vx_body": 0.042195,
+      "clip_ratio": 0.06533333333333333,
+      "initial_velocity": [
+        0.018622185790631393,
+        0.006222723457057905
+      ]
+    },
+    {
+      "seed": 136723,
+      "seconds": 15.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 0.60448,
+      "dy": -0.00179,
+      "dv": 0.60426,
+      "tilt": 4.1781,
+      "alt": 58,
+      "by_leg": {
+        "FR": 36,
+        "FL": 25,
+        "RR": 14,
+        "RL": 18
+      },
+      "landing": 92,
+      "ex": 9,
+      "walk6": true,
+      "pass6": true,
+      "dx_total": 0.6069579056508411,
+      "dx_base_total": 0.6097521615869297,
+      "mean_ball_vx_body": 0.041697,
+      "clip_ratio": 0.06488888888888888,
+      "initial_velocity": [
+        0.0024358560036003216,
+        0.014060466396858207
+      ]
+    },
+    {
+      "seed": 136724,
+      "seconds": 15.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 0.6038,
+      "dy": -0.01567,
+      "dv": 0.60669,
+      "tilt": 4.3346,
+      "alt": 61,
+      "by_leg": {
+        "FR": 36,
+        "FL": 25,
+        "RR": 17,
+        "RL": 18
+      },
+      "landing": 93,
+      "ex": 10,
+      "walk6": true,
+      "pass6": true,
+      "dx_total": 0.6089298944798222,
+      "dx_base_total": 0.6130487173590077,
+      "mean_ball_vx_body": 0.0417,
+      "clip_ratio": 0.064,
+      "initial_velocity": [
+        -0.005939265990303855,
+        -0.017541153143652063
+      ]
+    },
+    {
+      "seed": 136725,
+      "seconds": 15.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 0.60672,
+      "dy": 0.00157,
+      "dv": 0.60399,
+      "tilt": 4.1833,
+      "alt": 46,
+      "by_leg": {
+        "FR": 35,
+        "FL": 20,
+        "RR": 11,
+        "RL": 17
+      },
+      "landing": 81,
+      "ex": 7,
+      "walk6": true,
+      "pass6": true,
+      "dx_total": 0.6067260935269656,
+      "dx_base_total": 0.6098759033296022,
+      "mean_ball_vx_body": 0.041939,
+      "clip_ratio": 0.06544444444444444,
+      "initial_velocity": [
+        0.01340200269436942,
+        0.013284735537280871
+      ]
+    },
+    {
+      "seed": 136726,
+      "seconds": 15.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 0.60874,
+      "dy": -0.00602,
+      "dv": 0.60805,
+      "tilt": 4.2212,
+      "alt": 60,
+      "by_leg": {
+        "FR": 37,
+        "FL": 24,
+        "RR": 15,
+        "RL": 17
+      },
+      "landing": 92,
+      "ex": 8,
+      "walk6": true,
+      "pass6": true,
+      "dx_total": 0.6104573884148757,
+      "dx_base_total": 0.6145792469792299,
+      "mean_ball_vx_body": 0.042055,
+      "clip_ratio": 0.06555555555555556,
+      "initial_velocity": [
+        -0.0024232736136262645,
+        -0.009041788324104346
+      ]
+    },
+    {
+      "seed": 136727,
+      "seconds": 15.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 0.61134,
+      "dy": -0.01605,
+      "dv": 0.6085,
+      "tilt": 4.3155,
+      "alt": 57,
+      "by_leg": {
+        "FR": 35,
+        "FL": 25,
+        "RR": 15,
+        "RL": 17
+      },
+      "landing": 91,
+      "ex": 10,
+      "walk6": true,
+      "pass6": true,
+      "dx_total": 0.6101987941990745,
+      "dx_base_total": 0.6143863368813265,
+      "mean_ball_vx_body": 0.042192,
+      "clip_ratio": 0.06577777777777778,
+      "initial_velocity": [
+        0.014210563787864637,
+        -0.016600866987133034
+      ]
+    },
+    {
+      "seed": 136728,
+      "seconds": 15.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 0.60321,
+      "dy": -0.02246,
+      "dv": 0.60753,
+      "tilt": 4.3392,
+      "alt": 55,
+      "by_leg": {
+        "FR": 34,
+        "FL": 24,
+        "RR": 15,
+        "RL": 18
+      },
+      "landing": 88,
+      "ex": 9,
+      "walk6": true,
+      "pass6": true,
+      "dx_total": 0.608115129450742,
+      "dx_base_total": 0.6135675201309769,
+      "mean_ball_vx_body": 0.041727,
+      "clip_ratio": 0.06555555555555556,
+      "initial_velocity": [
+        -0.001939074939717244,
+        -0.022502636319714976
+      ]
+    },
+    {
+      "seed": 136729,
+      "seconds": 15.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 0.62603,
+      "dy": 0.00324,
+      "dv": 0.61868,
+      "tilt": 3.8944,
+      "alt": 66,
+      "by_leg": {
+        "FR": 40,
+        "FL": 28,
+        "RR": 17,
+        "RL": 18
+      },
+      "landing": 102,
+      "ex": 12,
+      "walk6": true,
+      "pass6": true,
+      "dx_total": 0.6356461240312787,
+      "dx_base_total": 0.6370359478329739,
+      "mean_ball_vx_body": 0.043342,
+      "clip_ratio": 0.06866666666666667,
+      "initial_velocity": [
+        -0.012880058740015722,
+        0.007304129509737592
+      ]
+    }
+  ]
+}

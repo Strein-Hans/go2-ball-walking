@@ -1,0 +1,189 @@
+{
+  "summary": {
+    "group": "minute",
+    "n": 4,
+    "seconds": 60.0,
+    "cmd": 0.04,
+    "push": 0.0,
+    "successful": 4,
+    "passed": 4,
+    "phase6_walk": null,
+    "phase6_stage0": null,
+    "seconds_mean": 60.0,
+    "dx_mean": 2.5899650000000003,
+    "dx_total_mean": 2.590901190217535,
+    "dx_base_total_mean": 2.593930902029192,
+    "dy_mean": 0.0325,
+    "tilt_mean": 4.270700000000001,
+    "alt_mean": 283.25,
+    "landing_mean": 457.75,
+    "ex_mean": 59.5,
+    "mean_ball_vx_body_mean": 0.0424035
+  },
+  "model_sha256": "c802b80aa25ad48e9154227660b0fc6fec782dd6f8ae2d417d73ef7436b82003",
+  "simulator": "MuJoCo",
+  "version": "3.3.7",
+  "initial_speed_bound": 0.025,
+  "trials": [
+    {
+      "seed": 136710,
+      "seconds": 60.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 2.57579,
+      "dy": 0.04694,
+      "dv": 2.5801,
+      "tilt": 4.3252,
+      "alt": 279,
+      "by_leg": {
+        "FR": 173,
+        "FL": 127,
+        "RR": 78,
+        "RL": 88
+      },
+      "landing": 460,
+      "ex": 63,
+      "walk6": null,
+      "pass6": null,
+      "dx_total": 2.5847115577504614,
+      "dx_base_total": 2.5856091016776346,
+      "mean_ball_vx_body": 0.04219,
+      "clip_ratio": 0.07127777777777777,
+      "initial_velocity": [
+        -0.021660659682540585,
+        -0.02371890992108094
+      ]
+    },
+    {
+      "seed": 136711,
+      "seconds": 60.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 2.58697,
+      "dy": 0.08915,
+      "dv": 2.58097,
+      "tilt": 4.1877,
+      "alt": 277,
+      "by_leg": {
+        "FR": 173,
+        "FL": 132,
+        "RR": 70,
+        "RL": 87
+      },
+      "landing": 459,
+      "ex": 60,
+      "walk6": null,
+      "pass6": null,
+      "dx_total": 2.582691873726723,
+      "dx_base_total": 2.586289793404788,
+      "mean_ball_vx_body": 0.042338,
+      "clip_ratio": 0.07163888888888889,
+      "initial_velocity": [
+        0.012503767318544003,
+        -0.007966370190388157
+      ]
+    },
+    {
+      "seed": 136712,
+      "seconds": 60.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 2.60713,
+      "dy": -0.03971,
+      "dv": 2.59861,
+      "tilt": 4.421,
+      "alt": 286,
+      "by_leg": {
+        "FR": 174,
+        "FL": 126,
+        "RR": 75,
+        "RL": 86
+      },
+      "landing": 457,
+      "ex": 57,
+      "walk6": null,
+      "pass6": null,
+      "dx_total": 2.6106167254629504,
+      "dx_base_total": 2.6147667174658014,
+      "mean_ball_vx_body": 0.042701,
+      "clip_ratio": 0.07158333333333333,
+      "initial_velocity": [
+        0.008415151178328452,
+        -0.024740061628526596
+      ]
+    },
+    {
+      "seed": 136713,
+      "seconds": 60.0,
+      "reason": null,
+      "cmd": 0.04,
+      "push": 0.0,
+      "push_applied_s": 0.0,
+      "success": true,
+      "walk_pass": true,
+      "checks": {
+        "survived": true,
+        "ball_tracks": true,
+        "body_follows": true,
+        "sustained": true,
+        "steps": true
+      },
+      "dx": 2.58997,
+      "dy": 0.03362,
+      "dv": 2.58373,
+      "tilt": 4.1489,
+      "alt": 291,
+      "by_leg": {
+        "FR": 174,
+        "FL": 127,
+        "RR": 78,
+        "RL": 82
+      },
+      "landing": 455,
+      "ex": 58,
+      "walk6": null,
+      "pass6": null,
+      "dx_total": 2.585584603930006,
+      "dx_base_total": 2.589057995568544,
+      "mean_ball_vx_body": 0.042385,
+      "clip_ratio": 0.07141666666666667,
+      "initial_velocity": [
+        0.015430301437314546,
+        -0.008525817156539977
+      ]
+    }
+  ]
+}
