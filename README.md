@@ -1,5 +1,13 @@
 # Go2 球上行走实验
 
+## 2026-12-31 交付版 · G124 球上连续行走 60 秒
+
+**[单文件 HTML 报告](g124/Go2-G124.html)**　·　[打包下载与视频（Releases · g124）](https://github.com/Strein-Hans/go2-ball-walking/releases/tag/g124)　·　[复跑说明与目录](g124/README.md)　·　[打包索引页](g124/index.html)
+
+同一份冻结控制器在 Isaac Lab 和 MuJoCo 两套物理引擎里各自根据观测逐步决策，在自由滚动的刚体球上连续行走 60 秒。建议配置（每批 192 个 Isaac 环境 × 2 批）下，128 个起点同起点双端通过 128/128；换 128 个从未参与开发的新起点重跑仍为 128/128；单批 384 个 Isaac 环境的压力测试为 53/128；12 N 短推下双端同时通过 5/64。详细结果、训练与验证环境差异、参考与自研划分和不足见报告。下方 Phase 18 E1 与 H145 是更早的版本，模型和记录各自独立。
+
+![G124 在 MuJoCo 中行走](g124/Go2-G124/preview.png)
+
 ## 换电脑复现一分钟行走 · Phase 18 E1
 
 **[从零开始运行仿真](phase18/README.md)**　·　[下载完整仓库 ZIP](https://github.com/Strein-Hans/go2-ball-walking/archive/refs/heads/main.zip)　·　[逐局数据与抗推诊断](phase18/evidence/README.md)

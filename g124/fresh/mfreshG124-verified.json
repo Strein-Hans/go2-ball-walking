@@ -1,0 +1,13 @@
+{
+  "sha256": "648f9c8e0ef6a6d05633e5722bea909bda3b8f9bee36c7f4c686d88c1b35b7fd",
+  "scene_sha256": "3970676693d8025e76044bf7dd106cffac78e2245d8291fcf21c478cfac47c37",
+  "samples": 5952,
+  "action_max": 8.344650268554688e-07,
+  "memory_max": 0.0,
+  "numpy": "2.2.6",
+  "mujoco": "3.3.7",
+  "onnxruntime": "1.23.2",
+  "python": "3.12.3",
+  "platform": "Linux",
+  "model": "walk.onnx"
+}

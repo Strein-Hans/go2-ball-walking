@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Go2 · 双仿真复核</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#0a1823;color:#eff6fa;font:16px/1.75 'Microsoft YaHei',sans-serif}main{max-width:1130px;margin:auto;padding:30px 4vw 64px}h1{font-size:clamp(24px,3.8vw,42px);line-height:1.35;margin:.4em 0}small,a,strong{color:#79ebcf}p,footer{color:#c0d0db}video{max-width:100%;border-radius:10px;background:#122936;display:block;margin:18px auto}.grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:8px}.grid div{padding:14px;background:#122837;border-radius:10px}b{display:block;font-size:clamp(19px,3.3vw,33px);color:#76efd4}table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:10px 7px;border-bottom:1px solid #2b4051}th{color:#abc5d3}a{margin-right:17px;text-decoration:underline;text-underline-offset:4px}.notice{color:#ffe0aa;border-left:3px solid #e5b463;padding:10px 16px;background:#23303a}@media(max-width:580px){body,table{font-size:13px}.grid div{padding:9px}} </style>
+<main><small>Go2　 /　G124　 ·　2026 年 12 月 31 日</small>
+<h1>在自由滚动的球上连续行走 60 秒</h1>
+<p>同一冻结控制器，根据两套物理引擎各自的观测决定下一步动作。每批 64 个初速度，每个在 Isaac Lab 中测三个位置，共 192 个并行环境。</p>
+<div class="grid"><div>同起点两端均通过<b>256 / 256</b></div><div>Isaac Lab<b>768 / 768</b></div><div>MuJoCo<b>256 / 256</b></div></div>
+<p class="notice">结果依赖并行配置。首次把前 128 个起点一次放进 384 个 Isaac 环境时，只有 53 个在全部位置和 MuJoCo 同时通过。下面保留了该批所有失败记录。</p>
+<video controls preload="metadata" poster="Go2-G124/preview.png" src="Go2-G124/Go2-60s.mp4"></video>
+<p>原速回放取起点 826000，左边来自单批对照的 Isaac 第 0 组，右边来自 Windows 的 MuJoCo。画面按真实仿真姿态重绘。两侧都没有中途复位。此录像只展示一局。</p>
+<h2>按不同起点统计</h2><table><tr><th>初速度编号</th><th>Isaac 配置</th><th>全部通过</th></tr>
+<tr><td>826000–826127</td><td>192 环境 × 2 批</td><td>128 / 128</td></tr>
+<tr><td>846000–846127 · 新起点</td><td>192 环境 × 2 批</td><td>128 / 128</td></tr>
+<tr><td>826000–826127 · 对照</td><td>384 环境 × 1 批</td><td>53 / 128</td></tr></table>
+<p>先根据首组压力测试确定分批方式，再固定配置测试第二组。对照复用第一组初速度，不重复计入 256 个起点。额外在本机 Windows 独立复跑首组前 24 局，步态与通过判定均和 Linux 复跑一致。</p>
+<h2>分批配置下的实测表现</h2>
+<table><tr><th>每局指标</th><th>Isaac Lab</th><th>MuJoCo</th></tr>
+<tr><td>平均球心前移</td><td>2.534 m</td><td>2.284 m</td></tr>
+<tr><td>平均机身前移</td><td>2.539 m</td><td>2.289 m</td></tr>
+<tr><td>平均横向位移</td><td>0.340 m</td><td>0.036 m</td></tr>
+<tr><td>有效对角换脚范围</td><td>36–80 次</td><td>68–70 次</td></tr>
+<tr><td>全部试次最大倾角</td><td>5.43°</td><td>3.75°</td></tr></table>
+<p>从四足已在球上的姿态开始，只改变机身水平初速度，每轴 ±0.025 m/s。无推力，前进指令 0.04 m/s。通过需连续 60 秒、四个 15 秒窗口均满足速度、机身跟随、方向、支撑和换脚要求。MuJoCo 还独立检查足端间隙和落点变化。仿真采用半径 0.5 m、质量 1.5 kg 的刚体球，未验证可变形充气球和真机。</p>
+<p><a href="Go2-G124/README.md">复跑说明</a><a href="all-256.csv">全 256 局配对表</a><a href="Go2-G124/evidence/wide/pairs.csv">压力测试</a><a href="fresh/summary.json">新起点统计</a><a href="Go2-G124/Go2-60s.mp4">视频文件</a></p>
+<footer>先解压整个文件夹，再打开本页。Go2-G124 文件夹包含首组复跑包和验证脚本。fresh 保存新增验证资料。两组权重一致。</footer></main></html>

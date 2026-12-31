@@ -1,0 +1,15 @@
+{
+  "onnx": "648f9c8e0ef6a6d05633e5722bea909bda3b8f9bee36c7f4c686d88c1b35b7fd",
+  "state": "a49d413521ff1e4835ea9a8489296447459bb4f5b3e1c626ef93edd7e9b02dca",
+  "params": "e9c260232d3bf933225f3870ff41e7f1e5c53c327e0b02c2c28d2553e72ce33c",
+  "source": "trainG/gen01/pop.npy",
+  "source_hash": "cd7865f0f571949cc987d598ae0e5e5c6d78bafd4d9f64b6e88a293102fd8b75",
+  "id": 24,
+  "base": "532b055cfd337e1fdb5f89d46ac177dad125c0e43994d90d29caa5123b6b8a0b",
+  "bank": "36f4eb589a3e42cfcba38e15d527ca36cc8cb1a15fa9051aedb4f94914ddafa8",
+  "actor": "251ff99ca0636ac3159ce37a5ec8ef4585241c3bf70820d9927400bba73bd7ae",
+  "arch": "dc2190c4874dc02a0eec82c8a27eefe6753ee4f466a5d56e7a63fcb3b25dc5df",
+  "command": 0.04,
+  "dt": 0.02,
+  "physics_dt": 0.002
+}

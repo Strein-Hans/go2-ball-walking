@@ -1,0 +1,5 @@
+打开 index.html 查看总结果。进入 Go2-G124 文件夹，按其中 README.md 安装并复跑。
+在 Go2-G124 文件夹中另可运行以下命令，比对独立新起点记录。
+python phase20/pair_report.py --ai ../fresh --mu ../fresh/mfreshG124.json --model model/walk.onnx --out paired-fresh
+python run.py --seed 846000 --count 1
+新起点的 Isaac Lab 重跑命令与 README.md 相同，将 --first 改为 846000，并使用新的输出目录。

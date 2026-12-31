@@ -1,0 +1,5280 @@
+{
+  "pass": true,
+  "duration_s": 60.0,
+  "expected_s": 60,
+  "duration_matches": true,
+  "whole": {
+    "pass": true,
+    "checks": {
+      "complete_window": true,
+      "ball_tracks": true,
+      "base_follows": true,
+      "sustained": true,
+      "rolling": true,
+      "limited_slip": true,
+      "four_legs": true,
+      "alternating": true,
+      "stable": true
+    },
+    "start_s": 0.0,
+    "end_s": 60.0,
+    "ball_dx_m": 2.281978,
+    "ball_dy_m": 0.033046,
+    "base_dx_m": 2.286618,
+    "roll_dx_m": 2.285591,
+    "ball_path_m": 2.826235,
+    "ground_residual_m": 0.005893,
+    "ground_slip_ratio": 0.002085,
+    "stance_slip_mm_s": 6.137267,
+    "stance_slip_p95_mm_s": 21.345149,
+    "loaded_intervals": 8896,
+    "landings_by_leg": {
+      "FR": 174,
+      "FL": 101,
+      "RR": 102,
+      "RL": 174
+    },
+    "landings": 551,
+    "median_gap_mm": 7.1746,
+    "median_replant_mm": 9.7351,
+    "exchanges": 63,
+    "original_exchanges": 68,
+    "max_exchange_gap_s": 4.68,
+    "max_landing_gap_s": 1.78,
+    "peak_tilt_deg": 3.698741,
+    "peak_offset_mm": 13.52257,
+    "forward_fraction_1s": 0.983333,
+    "no_support_s": 0.0,
+    "weak_support_s": 0.0
+  },
+  "segments": [
+    {
+      "pass": true,
+      "checks": {
+        "complete_window": true,
+        "ball_tracks": true,
+        "base_follows": true,
+        "sustained": true,
+        "rolling": true,
+        "limited_slip": true,
+        "four_legs": true,
+        "alternating": true,
+        "stable": true
+      },
+      "start_s": 0.0,
+      "end_s": 15.0,
+      "ball_dx_m": 0.529947,
+      "ball_dy_m": -0.006281,
+      "base_dx_m": 0.534424,
+      "roll_dx_m": 0.530732,
+      "ball_path_m": 0.697217,
+      "ground_residual_m": 0.001492,
+      "ground_slip_ratio": 0.00214,
+      "stance_slip_mm_s": 5.871917,
+      "stance_slip_p95_mm_s": 17.275919,
+      "loaded_intervals": 2284,
+      "landings_by_leg": {
+        "FR": 38,
+        "FL": 21,
+        "RR": 21,
+        "RL": 38
+      },
+      "landings": 118,
+      "median_gap_mm": 7.1938,
+      "median_replant_mm": 9.77765,
+      "exchanges": 13,
+      "original_exchanges": 14,
+      "max_exchange_gap_s": 4.68,
+      "max_landing_gap_s": 1.78,
+      "peak_tilt_deg": 3.698741,
+      "peak_offset_mm": 13.52257,
+      "forward_fraction_1s": 0.933333,
+      "no_support_s": 0.0,
+      "weak_support_s": 0.0
+    },
+    {
+      "pass": true,
+      "checks": {
+        "complete_window": true,
+        "ball_tracks": true,
+        "base_follows": true,
+        "sustained": true,
+        "rolling": true,
+        "limited_slip": true,
+        "four_legs": true,
+        "alternating": true,
+        "stable": true
+      },
+      "start_s": 15.0,
+      "end_s": 30.0,
+      "ball_dx_m": 0.583141,
+      "ball_dy_m": 0.007962,
+      "base_dx_m": 0.583574,
+      "roll_dx_m": 0.584083,
+      "ball_path_m": 0.707929,
+      "ground_residual_m": 0.001463,
+      "ground_slip_ratio": 0.002067,
+      "stance_slip_mm_s": 6.228258,
+      "stance_slip_p95_mm_s": 25.072285,
+      "loaded_intervals": 2205,
+      "landings_by_leg": {
+        "FR": 46,
+        "FL": 26,
+        "RR": 27,
+        "RL": 46
+      },
+      "landings": 145,
+      "median_gap_mm": 7.163,
+      "median_replant_mm": 9.7351,
+      "exchanges": 16,
+      "original_exchanges": 18,
+      "max_exchange_gap_s": 1.66,
+      "max_landing_gap_s": 0.28,
+      "peak_tilt_deg": 3.669539,
+      "peak_offset_mm": 6.374748,
+      "forward_fraction_1s": 1.0,
+      "no_support_s": 0.0,
+      "weak_support_s": 0.0
+    },
+    {
+      "pass": true,
+      "checks": {
+        "complete_window": true,
+        "ball_tracks": true,
+        "base_follows": true,
+        "sustained": true,
+        "rolling": true,
+        "limited_slip": true,
+        "four_legs": true,
+        "alternating": true,
+        "stable": true
+      },
+      "start_s": 30.0,
+      "end_s": 45.0,
+      "ball_dx_m": 0.583825,
+      "ball_dy_m": 0.014959,
+      "base_dx_m": 0.583532,
+      "roll_dx_m": 0.584765,
+      "ball_path_m": 0.708546,
+      "ground_residual_m": 0.001463,
+      "ground_slip_ratio": 0.002065,
+      "stance_slip_mm_s": 6.17048,
+      "stance_slip_p95_mm_s": 25.051574,
+      "loaded_intervals": 2202,
+      "landings_by_leg": {
+        "FR": 45,
+        "FL": 27,
+        "RR": 27,
+        "RL": 45
+      },
+      "landings": 144,
+      "median_gap_mm": 7.15295,
+      "median_replant_mm": 9.7276,
+      "exchanges": 16,
+      "original_exchanges": 18,
+      "max_exchange_gap_s": 1.66,
+      "max_landing_gap_s": 0.28,
+      "peak_tilt_deg": 3.678969,
+      "peak_offset_mm": 6.37489,
+      "forward_fraction_1s": 1.0,
+      "no_support_s": 0.0,
+      "weak_support_s": 0.0
+    },
+    {
+      "pass": true,
+      "checks": {
+        "complete_window": true,
+        "ball_tracks": true,
+        "base_follows": true,
+        "sustained": true,
+        "rolling": true,
+        "limited_slip": true,
+        "four_legs": true,
+        "alternating": true,
+        "stable": true
+      },
+      "start_s": 45.0,
+      "end_s": 60.0,
+      "ball_dx_m": 0.585066,
+      "ball_dy_m": 0.016406,
+      "base_dx_m": 0.585087,
+      "roll_dx_m": 0.586012,
+      "ball_path_m": 0.712543,
+      "ground_residual_m": 0.001474,
+      "ground_slip_ratio": 0.002069,
+      "stance_slip_mm_s": 6.287965,
+      "stance_slip_p95_mm_s": 21.340109,
+      "loaded_intervals": 2205,
+      "landings_by_leg": {
+        "FR": 45,
+        "FL": 27,
+        "RR": 27,
+        "RL": 45
+      },
+      "landings": 144,
+      "median_gap_mm": 7.03895,
+      "median_replant_mm": 9.7285,
+      "exchanges": 18,
+      "original_exchanges": 18,
+      "max_exchange_gap_s": 1.38,
+      "max_landing_gap_s": 0.28,
+      "peak_tilt_deg": 3.695516,
+      "peak_offset_mm": 6.374053,
+      "forward_fraction_1s": 1.0,
+      "no_support_s": 0.0,
+      "weak_support_s": 0.0
+    }
+  ],
+  "events": [
+    {
+      "leg": "RL",
+      "lift_tick": 84,
+      "land_tick": 87,
+      "confirm_tick": 89,
+      "peak_gap_mm": 6.2339,
+      "replant_mm": 11.245,
+      "rise_mm": 6.0752
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 139,
+      "land_tick": 142,
+      "confirm_tick": 144,
+      "peak_gap_mm": 6.8117,
+      "replant_mm": 12.6369,
+      "rise_mm": 6.8421
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 139,
+      "land_tick": 142,
+      "confirm_tick": 144,
+      "peak_gap_mm": 6.643,
+      "replant_mm": 14.1451,
+      "rise_mm": 6.6736
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 153,
+      "land_tick": 156,
+      "confirm_tick": 158,
+      "peak_gap_mm": 6.1569,
+      "replant_mm": 7.7892,
+      "rise_mm": 6.1894
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 153,
+      "land_tick": 156,
+      "confirm_tick": 158,
+      "peak_gap_mm": 9.2106,
+      "replant_mm": 8.4257,
+      "rise_mm": 9.1401
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 167,
+      "land_tick": 170,
+      "confirm_tick": 172,
+      "peak_gap_mm": 8.0427,
+      "replant_mm": 7.1442,
+      "rise_mm": 8.038
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 167,
+      "land_tick": 170,
+      "confirm_tick": 172,
+      "peak_gap_mm": 10.1931,
+      "replant_mm": 7.5932,
+      "rise_mm": 10.0105
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 174,
+      "land_tick": 177,
+      "confirm_tick": 179,
+      "peak_gap_mm": 7.2962,
+      "replant_mm": 7.8145,
+      "rise_mm": 7.1848
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 181,
+      "land_tick": 184,
+      "confirm_tick": 186,
+      "peak_gap_mm": 8.8758,
+      "replant_mm": 12.6314,
+      "rise_mm": 8.7491
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 181,
+      "land_tick": 184,
+      "confirm_tick": 186,
+      "peak_gap_mm": 8.0955,
+      "replant_mm": 10.3873,
+      "rise_mm": 7.8173
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 195,
+      "land_tick": 198,
+      "confirm_tick": 200,
+      "peak_gap_mm": 8.5265,
+      "replant_mm": 15.3819,
+      "rise_mm": 8.2476
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 208,
+      "land_tick": 211,
+      "confirm_tick": 213,
+      "peak_gap_mm": 7.1986,
+      "replant_mm": 7.9238,
+      "rise_mm": 7.2027
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 209,
+      "land_tick": 212,
+      "confirm_tick": 214,
+      "peak_gap_mm": 8.326,
+      "replant_mm": 11.4784,
+      "rise_mm": 7.8011
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 215,
+      "land_tick": 218,
+      "confirm_tick": 220,
+      "peak_gap_mm": 5.8175,
+      "replant_mm": 12.2817,
+      "rise_mm": 5.7244
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 222,
+      "land_tick": 225,
+      "confirm_tick": 227,
+      "peak_gap_mm": 6.3696,
+      "replant_mm": 9.0376,
+      "rise_mm": 6.4568
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 222,
+      "land_tick": 225,
+      "confirm_tick": 227,
+      "peak_gap_mm": 9.6893,
+      "replant_mm": 7.6595,
+      "rise_mm": 9.6717
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 229,
+      "land_tick": 232,
+      "confirm_tick": 234,
+      "peak_gap_mm": 5.3651,
+      "replant_mm": 9.8874,
+      "rise_mm": 5.3252
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 229,
+      "land_tick": 232,
+      "confirm_tick": 234,
+      "peak_gap_mm": 6.4734,
+      "replant_mm": 9.9759,
+      "rise_mm": 6.3017
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 236,
+      "land_tick": 239,
+      "confirm_tick": 241,
+      "peak_gap_mm": 6.0075,
+      "replant_mm": 8.892,
+      "rise_mm": 6.0728
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 236,
+      "land_tick": 240,
+      "confirm_tick": 242,
+      "peak_gap_mm": 9.6778,
+      "replant_mm": 11.738,
+      "rise_mm": 9.6002
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 243,
+      "land_tick": 246,
+      "confirm_tick": 248,
+      "peak_gap_mm": 6.4653,
+      "replant_mm": 8.9874,
+      "rise_mm": 6.4139
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 243,
+      "land_tick": 246,
+      "confirm_tick": 248,
+      "peak_gap_mm": 6.5882,
+      "replant_mm": 8.6477,
+      "rise_mm": 6.3794
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 250,
+      "land_tick": 253,
+      "confirm_tick": 255,
+      "peak_gap_mm": 7.4013,
+      "replant_mm": 10.08,
+      "rise_mm": 7.3974
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 250,
+      "land_tick": 253,
+      "confirm_tick": 255,
+      "peak_gap_mm": 9.6018,
+      "replant_mm": 8.242,
+      "rise_mm": 9.4466
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 257,
+      "land_tick": 260,
+      "confirm_tick": 262,
+      "peak_gap_mm": 6.9867,
+      "replant_mm": 9.4683,
+      "rise_mm": 6.871
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 264,
+      "land_tick": 267,
+      "confirm_tick": 269,
+      "peak_gap_mm": 8.4704,
+      "replant_mm": 12.7439,
+      "rise_mm": 8.3518
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 264,
+      "land_tick": 267,
+      "confirm_tick": 269,
+      "peak_gap_mm": 8.3552,
+      "replant_mm": 9.4022,
+      "rise_mm": 8.0965
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 278,
+      "land_tick": 281,
+      "confirm_tick": 283,
+      "peak_gap_mm": 8.432,
+      "replant_mm": 13.4796,
+      "rise_mm": 8.1797
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 291,
+      "land_tick": 294,
+      "confirm_tick": 296,
+      "peak_gap_mm": 8.1646,
+      "replant_mm": 6.3334,
+      "rise_mm": 8.1458
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 298,
+      "land_tick": 301,
+      "confirm_tick": 303,
+      "peak_gap_mm": 5.7376,
+      "replant_mm": 10.1313,
+      "rise_mm": 5.6528
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 305,
+      "land_tick": 308,
+      "confirm_tick": 310,
+      "peak_gap_mm": 6.4049,
+      "replant_mm": 9.5028,
+      "rise_mm": 6.491
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 305,
+      "land_tick": 308,
+      "confirm_tick": 310,
+      "peak_gap_mm": 9.4427,
+      "replant_mm": 6.9666,
+      "rise_mm": 9.4213
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 312,
+      "land_tick": 315,
+      "confirm_tick": 317,
+      "peak_gap_mm": 5.4067,
+      "replant_mm": 9.6021,
+      "rise_mm": 5.3714
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 312,
+      "land_tick": 315,
+      "confirm_tick": 317,
+      "peak_gap_mm": 6.5828,
+      "replant_mm": 9.9909,
+      "rise_mm": 6.4032
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 319,
+      "land_tick": 322,
+      "confirm_tick": 324,
+      "peak_gap_mm": 6.1395,
+      "replant_mm": 10.517,
+      "rise_mm": 6.1944
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 319,
+      "land_tick": 322,
+      "confirm_tick": 324,
+      "peak_gap_mm": 9.0265,
+      "replant_mm": 9.1818,
+      "rise_mm": 8.9593
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 326,
+      "land_tick": 329,
+      "confirm_tick": 331,
+      "peak_gap_mm": 6.2656,
+      "replant_mm": 9.9458,
+      "rise_mm": 6.1981
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 326,
+      "land_tick": 329,
+      "confirm_tick": 331,
+      "peak_gap_mm": 6.8311,
+      "replant_mm": 9.3787,
+      "rise_mm": 6.6099
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 333,
+      "land_tick": 336,
+      "confirm_tick": 338,
+      "peak_gap_mm": 7.6093,
+      "replant_mm": 10.7777,
+      "rise_mm": 7.5981
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 333,
+      "land_tick": 336,
+      "confirm_tick": 338,
+      "peak_gap_mm": 9.4251,
+      "replant_mm": 9.4696,
+      "rise_mm": 9.2786
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 340,
+      "land_tick": 343,
+      "confirm_tick": 345,
+      "peak_gap_mm": 6.6797,
+      "replant_mm": 9.9413,
+      "rise_mm": 6.5533
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 347,
+      "land_tick": 350,
+      "confirm_tick": 352,
+      "peak_gap_mm": 8.7277,
+      "replant_mm": 11.263,
+      "rise_mm": 8.6111
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 347,
+      "land_tick": 350,
+      "confirm_tick": 352,
+      "peak_gap_mm": 8.5329,
+      "replant_mm": 8.8118,
+      "rise_mm": 8.28
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 361,
+      "land_tick": 364,
+      "confirm_tick": 366,
+      "peak_gap_mm": 8.6409,
+      "replant_mm": 12.4335,
+      "rise_mm": 8.3945
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 374,
+      "land_tick": 377,
+      "confirm_tick": 379,
+      "peak_gap_mm": 8.2413,
+      "replant_mm": 6.8521,
+      "rise_mm": 8.2217
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 381,
+      "land_tick": 384,
+      "confirm_tick": 386,
+      "peak_gap_mm": 5.7035,
+      "replant_mm": 10.0648,
+      "rise_mm": 5.5996
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 388,
+      "land_tick": 391,
+      "confirm_tick": 393,
+      "peak_gap_mm": 6.4846,
+      "replant_mm": 10.4095,
+      "rise_mm": 6.566
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 388,
+      "land_tick": 391,
+      "confirm_tick": 393,
+      "peak_gap_mm": 9.0422,
+      "replant_mm": 7.7375,
+      "rise_mm": 9.0275
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 395,
+      "land_tick": 398,
+      "confirm_tick": 400,
+      "peak_gap_mm": 5.3291,
+      "replant_mm": 10.1141,
+      "rise_mm": 5.2884
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 395,
+      "land_tick": 398,
+      "confirm_tick": 400,
+      "peak_gap_mm": 6.6468,
+      "replant_mm": 10.4861,
+      "rise_mm": 6.4588
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 402,
+      "land_tick": 405,
+      "confirm_tick": 407,
+      "peak_gap_mm": 6.2396,
+      "replant_mm": 10.8713,
+      "rise_mm": 6.288
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 402,
+      "land_tick": 405,
+      "confirm_tick": 407,
+      "peak_gap_mm": 8.8497,
+      "replant_mm": 9.837,
+      "rise_mm": 8.7903
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 409,
+      "land_tick": 412,
+      "confirm_tick": 414,
+      "peak_gap_mm": 6.1738,
+      "replant_mm": 10.16,
+      "rise_mm": 6.0993
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 409,
+      "land_tick": 412,
+      "confirm_tick": 414,
+      "peak_gap_mm": 6.8246,
+      "replant_mm": 9.786,
+      "rise_mm": 6.6005
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 416,
+      "land_tick": 419,
+      "confirm_tick": 421,
+      "peak_gap_mm": 7.7922,
+      "replant_mm": 10.9441,
+      "rise_mm": 7.7785
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 416,
+      "land_tick": 419,
+      "confirm_tick": 421,
+      "peak_gap_mm": 9.5016,
+      "replant_mm": 9.0649,
+      "rise_mm": 9.3537
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 423,
+      "land_tick": 426,
+      "confirm_tick": 428,
+      "peak_gap_mm": 6.6049,
+      "replant_mm": 9.9663,
+      "rise_mm": 6.4725
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 430,
+      "land_tick": 433,
+      "confirm_tick": 435,
+      "peak_gap_mm": 8.9381,
+      "replant_mm": 10.764,
+      "rise_mm": 8.8284
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 430,
+      "land_tick": 433,
+      "confirm_tick": 435,
+      "peak_gap_mm": 8.7162,
+      "replant_mm": 8.4815,
+      "rise_mm": 8.4631
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 444,
+      "land_tick": 447,
+      "confirm_tick": 449,
+      "peak_gap_mm": 8.9249,
+      "replant_mm": 11.5066,
+      "rise_mm": 8.685
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 457,
+      "land_tick": 460,
+      "confirm_tick": 462,
+      "peak_gap_mm": 7.6703,
+      "replant_mm": 7.2527,
+      "rise_mm": 7.6602
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 464,
+      "land_tick": 467,
+      "confirm_tick": 469,
+      "peak_gap_mm": 5.9794,
+      "replant_mm": 10.9562,
+      "rise_mm": 5.8796
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 471,
+      "land_tick": 474,
+      "confirm_tick": 476,
+      "peak_gap_mm": 6.649,
+      "replant_mm": 11.0048,
+      "rise_mm": 6.7265
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 471,
+      "land_tick": 474,
+      "confirm_tick": 476,
+      "peak_gap_mm": 8.3608,
+      "replant_mm": 8.6797,
+      "rise_mm": 8.3576
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 478,
+      "land_tick": 481,
+      "confirm_tick": 483,
+      "peak_gap_mm": 5.2893,
+      "replant_mm": 10.4353,
+      "rise_mm": 5.2355
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 478,
+      "land_tick": 481,
+      "confirm_tick": 483,
+      "peak_gap_mm": 7.0553,
+      "replant_mm": 10.8125,
+      "rise_mm": 6.8619
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 485,
+      "land_tick": 488,
+      "confirm_tick": 490,
+      "peak_gap_mm": 6.3578,
+      "replant_mm": 9.9952,
+      "rise_mm": 6.4109
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 485,
+      "land_tick": 488,
+      "confirm_tick": 490,
+      "peak_gap_mm": 8.9538,
+      "replant_mm": 9.8939,
+      "rise_mm": 8.9008
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 492,
+      "land_tick": 495,
+      "confirm_tick": 497,
+      "peak_gap_mm": 7.189,
+      "replant_mm": 9.6248,
+      "rise_mm": 6.9572
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 499,
+      "land_tick": 502,
+      "confirm_tick": 504,
+      "peak_gap_mm": 8.0433,
+      "replant_mm": 9.22,
+      "rise_mm": 8.0394
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 499,
+      "land_tick": 502,
+      "confirm_tick": 504,
+      "peak_gap_mm": 9.7375,
+      "replant_mm": 8.6283,
+      "rise_mm": 9.5831
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 506,
+      "land_tick": 509,
+      "confirm_tick": 511,
+      "peak_gap_mm": 6.7843,
+      "replant_mm": 9.2874,
+      "rise_mm": 6.6606
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 513,
+      "land_tick": 516,
+      "confirm_tick": 518,
+      "peak_gap_mm": 8.9722,
+      "replant_mm": 10.173,
+      "rise_mm": 8.8656
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 513,
+      "land_tick": 516,
+      "confirm_tick": 518,
+      "peak_gap_mm": 8.8043,
+      "replant_mm": 7.9928,
+      "rise_mm": 8.5401
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 520,
+      "land_tick": 523,
+      "confirm_tick": 525,
+      "peak_gap_mm": 6.6838,
+      "replant_mm": 9.4843,
+      "rise_mm": 6.474
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 527,
+      "land_tick": 530,
+      "confirm_tick": 532,
+      "peak_gap_mm": 8.7643,
+      "replant_mm": 13.1337,
+      "rise_mm": 8.5172
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 540,
+      "land_tick": 543,
+      "confirm_tick": 545,
+      "peak_gap_mm": 7.3619,
+      "replant_mm": 7.7997,
+      "rise_mm": 7.3535
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 547,
+      "land_tick": 550,
+      "confirm_tick": 552,
+      "peak_gap_mm": 5.8066,
+      "replant_mm": 11.2627,
+      "rise_mm": 5.7078
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 554,
+      "land_tick": 557,
+      "confirm_tick": 559,
+      "peak_gap_mm": 6.7176,
+      "replant_mm": 10.3957,
+      "rise_mm": 6.7929
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 554,
+      "land_tick": 557,
+      "confirm_tick": 559,
+      "peak_gap_mm": 8.6673,
+      "replant_mm": 7.6911,
+      "rise_mm": 8.6568
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 561,
+      "land_tick": 564,
+      "confirm_tick": 566,
+      "peak_gap_mm": 5.3155,
+      "replant_mm": 9.9788,
+      "rise_mm": 5.2659
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 561,
+      "land_tick": 564,
+      "confirm_tick": 566,
+      "peak_gap_mm": 6.9953,
+      "replant_mm": 10.4346,
+      "rise_mm": 6.8058
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 568,
+      "land_tick": 571,
+      "confirm_tick": 573,
+      "peak_gap_mm": 6.3595,
+      "replant_mm": 8.8906,
+      "rise_mm": 6.4165
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 568,
+      "land_tick": 571,
+      "confirm_tick": 573,
+      "peak_gap_mm": 9.2748,
+      "replant_mm": 9.3397,
+      "rise_mm": 9.2128
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 575,
+      "land_tick": 578,
+      "confirm_tick": 580,
+      "peak_gap_mm": 6.3612,
+      "replant_mm": 9.3447,
+      "rise_mm": 6.2955
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 575,
+      "land_tick": 578,
+      "confirm_tick": 580,
+      "peak_gap_mm": 6.7441,
+      "replant_mm": 8.647,
+      "rise_mm": 6.5143
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 582,
+      "land_tick": 585,
+      "confirm_tick": 587,
+      "peak_gap_mm": 7.9109,
+      "replant_mm": 9.3772,
+      "rise_mm": 7.9063
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 582,
+      "land_tick": 585,
+      "confirm_tick": 587,
+      "peak_gap_mm": 9.959,
+      "replant_mm": 8.4717,
+      "rise_mm": 9.7989
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 589,
+      "land_tick": 592,
+      "confirm_tick": 594,
+      "peak_gap_mm": 6.8587,
+      "replant_mm": 9.1289,
+      "rise_mm": 6.7484
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 596,
+      "land_tick": 599,
+      "confirm_tick": 601,
+      "peak_gap_mm": 8.7172,
+      "replant_mm": 12.0426,
+      "rise_mm": 8.5983
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 596,
+      "land_tick": 599,
+      "confirm_tick": 601,
+      "peak_gap_mm": 8.6423,
+      "replant_mm": 8.6455,
+      "rise_mm": 8.3697
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 610,
+      "land_tick": 613,
+      "confirm_tick": 615,
+      "peak_gap_mm": 8.6572,
+      "replant_mm": 13.5298,
+      "rise_mm": 8.4004
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 623,
+      "land_tick": 626,
+      "confirm_tick": 628,
+      "peak_gap_mm": 7.4432,
+      "replant_mm": 7.0804,
+      "rise_mm": 7.4344
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 630,
+      "land_tick": 633,
+      "confirm_tick": 635,
+      "peak_gap_mm": 5.874,
+      "replant_mm": 10.8704,
+      "rise_mm": 5.7718
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 637,
+      "land_tick": 640,
+      "confirm_tick": 642,
+      "peak_gap_mm": 6.6704,
+      "replant_mm": 9.594,
+      "rise_mm": 6.7501
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 637,
+      "land_tick": 640,
+      "confirm_tick": 642,
+      "peak_gap_mm": 8.8764,
+      "replant_mm": 7.596,
+      "rise_mm": 8.8628
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 644,
+      "land_tick": 647,
+      "confirm_tick": 649,
+      "peak_gap_mm": 5.497,
+      "replant_mm": 9.4421,
+      "rise_mm": 5.4562
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 644,
+      "land_tick": 647,
+      "confirm_tick": 649,
+      "peak_gap_mm": 6.7208,
+      "replant_mm": 9.6449,
+      "rise_mm": 6.5229
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 651,
+      "land_tick": 654,
+      "confirm_tick": 656,
+      "peak_gap_mm": 6.3137,
+      "replant_mm": 9.8575,
+      "rise_mm": 6.3675
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 651,
+      "land_tick": 654,
+      "confirm_tick": 656,
+      "peak_gap_mm": 9.1844,
+      "replant_mm": 9.2403,
+      "rise_mm": 9.1204
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 658,
+      "land_tick": 661,
+      "confirm_tick": 663,
+      "peak_gap_mm": 6.2434,
+      "replant_mm": 9.8511,
+      "rise_mm": 6.1791
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 658,
+      "land_tick": 661,
+      "confirm_tick": 663,
+      "peak_gap_mm": 6.6881,
+      "replant_mm": 9.4076,
+      "rise_mm": 6.4668
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 665,
+      "land_tick": 668,
+      "confirm_tick": 670,
+      "peak_gap_mm": 7.7627,
+      "replant_mm": 10.8771,
+      "rise_mm": 7.7487
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 665,
+      "land_tick": 668,
+      "confirm_tick": 670,
+      "peak_gap_mm": 9.6871,
+      "replant_mm": 9.1641,
+      "rise_mm": 9.531
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 672,
+      "land_tick": 675,
+      "confirm_tick": 677,
+      "peak_gap_mm": 6.6765,
+      "replant_mm": 9.9389,
+      "rise_mm": 6.5573
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 679,
+      "land_tick": 682,
+      "confirm_tick": 684,
+      "peak_gap_mm": 8.7872,
+      "replant_mm": 11.6812,
+      "rise_mm": 8.665
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 679,
+      "land_tick": 682,
+      "confirm_tick": 684,
+      "peak_gap_mm": 8.5662,
+      "replant_mm": 8.9985,
+      "rise_mm": 8.301
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 693,
+      "land_tick": 696,
+      "confirm_tick": 698,
+      "peak_gap_mm": 8.7674,
+      "replant_mm": 12.5953,
+      "rise_mm": 8.515
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 706,
+      "land_tick": 709,
+      "confirm_tick": 711,
+      "peak_gap_mm": 8.0046,
+      "replant_mm": 6.6983,
+      "rise_mm": 7.986
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 713,
+      "land_tick": 716,
+      "confirm_tick": 718,
+      "peak_gap_mm": 5.8305,
+      "replant_mm": 10.8185,
+      "rise_mm": 5.7375
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 720,
+      "land_tick": 723,
+      "confirm_tick": 725,
+      "peak_gap_mm": 6.5539,
+      "replant_mm": 9.9256,
+      "rise_mm": 6.6333
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 720,
+      "land_tick": 723,
+      "confirm_tick": 725,
+      "peak_gap_mm": 8.9203,
+      "replant_mm": 7.403,
+      "rise_mm": 8.9021
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 727,
+      "land_tick": 730,
+      "confirm_tick": 732,
+      "peak_gap_mm": 5.4877,
+      "replant_mm": 9.5098,
+      "rise_mm": 5.4484
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 727,
+      "land_tick": 730,
+      "confirm_tick": 732,
+      "peak_gap_mm": 6.7102,
+      "replant_mm": 9.739,
+      "rise_mm": 6.5149
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 734,
+      "land_tick": 737,
+      "confirm_tick": 739,
+      "peak_gap_mm": 6.3323,
+      "replant_mm": 10.2095,
+      "rise_mm": 6.3828
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 734,
+      "land_tick": 737,
+      "confirm_tick": 739,
+      "peak_gap_mm": 8.9596,
+      "replant_mm": 9.7693,
+      "rise_mm": 8.8993
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 741,
+      "land_tick": 744,
+      "confirm_tick": 746,
+      "peak_gap_mm": 6.2303,
+      "replant_mm": 9.7918,
+      "rise_mm": 6.1626
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 741,
+      "land_tick": 744,
+      "confirm_tick": 746,
+      "peak_gap_mm": 6.6925,
+      "replant_mm": 9.6168,
+      "rise_mm": 6.4648
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 748,
+      "land_tick": 751,
+      "confirm_tick": 753,
+      "peak_gap_mm": 7.7873,
+      "replant_mm": 10.8027,
+      "rise_mm": 7.772
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 748,
+      "land_tick": 751,
+      "confirm_tick": 753,
+      "peak_gap_mm": 9.5858,
+      "replant_mm": 9.0006,
+      "rise_mm": 9.4346
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 755,
+      "land_tick": 758,
+      "confirm_tick": 760,
+      "peak_gap_mm": 6.6478,
+      "replant_mm": 10.0661,
+      "rise_mm": 6.5269
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 762,
+      "land_tick": 765,
+      "confirm_tick": 767,
+      "peak_gap_mm": 8.816,
+      "replant_mm": 11.2525,
+      "rise_mm": 8.6948
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 762,
+      "land_tick": 765,
+      "confirm_tick": 767,
+      "peak_gap_mm": 8.6703,
+      "replant_mm": 8.2731,
+      "rise_mm": 8.4029
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 776,
+      "land_tick": 779,
+      "confirm_tick": 781,
+      "peak_gap_mm": 8.7464,
+      "replant_mm": 12.6354,
+      "rise_mm": 8.4956
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 789,
+      "land_tick": 792,
+      "confirm_tick": 794,
+      "peak_gap_mm": 7.9047,
+      "replant_mm": 7.0372,
+      "rise_mm": 7.8869
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 796,
+      "land_tick": 799,
+      "confirm_tick": 801,
+      "peak_gap_mm": 5.8235,
+      "replant_mm": 10.9355,
+      "rise_mm": 5.7299
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 803,
+      "land_tick": 806,
+      "confirm_tick": 808,
+      "peak_gap_mm": 6.6001,
+      "replant_mm": 10.0145,
+      "rise_mm": 6.678
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 803,
+      "land_tick": 806,
+      "confirm_tick": 808,
+      "peak_gap_mm": 8.7904,
+      "replant_mm": 7.5694,
+      "rise_mm": 8.774
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 810,
+      "land_tick": 813,
+      "confirm_tick": 815,
+      "peak_gap_mm": 5.3953,
+      "replant_mm": 9.6631,
+      "rise_mm": 5.3542
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 810,
+      "land_tick": 813,
+      "confirm_tick": 815,
+      "peak_gap_mm": 6.7292,
+      "replant_mm": 9.842,
+      "rise_mm": 6.5317
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 817,
+      "land_tick": 820,
+      "confirm_tick": 822,
+      "peak_gap_mm": 6.35,
+      "replant_mm": 10.5305,
+      "rise_mm": 6.4003
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 817,
+      "land_tick": 820,
+      "confirm_tick": 822,
+      "peak_gap_mm": 8.998,
+      "replant_mm": 9.6184,
+      "rise_mm": 8.9369
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 824,
+      "land_tick": 827,
+      "confirm_tick": 829,
+      "peak_gap_mm": 6.9612,
+      "replant_mm": 9.5824,
+      "rise_mm": 6.7414
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 831,
+      "land_tick": 834,
+      "confirm_tick": 836,
+      "peak_gap_mm": 7.9321,
+      "replant_mm": 10.5267,
+      "rise_mm": 7.9181
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 831,
+      "land_tick": 834,
+      "confirm_tick": 836,
+      "peak_gap_mm": 9.6235,
+      "replant_mm": 8.6813,
+      "rise_mm": 9.4693
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 838,
+      "land_tick": 841,
+      "confirm_tick": 843,
+      "peak_gap_mm": 6.5836,
+      "replant_mm": 9.605,
+      "rise_mm": 6.4608
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 845,
+      "land_tick": 848,
+      "confirm_tick": 850,
+      "peak_gap_mm": 8.9821,
+      "replant_mm": 11.1267,
+      "rise_mm": 8.865
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 845,
+      "land_tick": 848,
+      "confirm_tick": 850,
+      "peak_gap_mm": 8.5749,
+      "replant_mm": 8.0211,
+      "rise_mm": 8.3141
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 859,
+      "land_tick": 862,
+      "confirm_tick": 864,
+      "peak_gap_mm": 8.9424,
+      "replant_mm": 12.0498,
+      "rise_mm": 8.6937
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 872,
+      "land_tick": 875,
+      "confirm_tick": 877,
+      "peak_gap_mm": 7.6017,
+      "replant_mm": 6.8358,
+      "rise_mm": 7.5901
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 879,
+      "land_tick": 882,
+      "confirm_tick": 884,
+      "peak_gap_mm": 5.9395,
+      "replant_mm": 10.9848,
+      "rise_mm": 5.8382
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 886,
+      "land_tick": 889,
+      "confirm_tick": 891,
+      "peak_gap_mm": 6.7024,
+      "replant_mm": 10.6799,
+      "rise_mm": 6.779
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 886,
+      "land_tick": 889,
+      "confirm_tick": 891,
+      "peak_gap_mm": 8.5422,
+      "replant_mm": 8.0342,
+      "rise_mm": 8.5346
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 893,
+      "land_tick": 896,
+      "confirm_tick": 898,
+      "peak_gap_mm": 5.3137,
+      "replant_mm": 10.1662,
+      "rise_mm": 5.2638
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 893,
+      "land_tick": 896,
+      "confirm_tick": 898,
+      "peak_gap_mm": 7.0293,
+      "replant_mm": 10.7132,
+      "rise_mm": 6.8379
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 900,
+      "land_tick": 903,
+      "confirm_tick": 905,
+      "peak_gap_mm": 6.3934,
+      "replant_mm": 10.0237,
+      "rise_mm": 6.4458
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 900,
+      "land_tick": 903,
+      "confirm_tick": 905,
+      "peak_gap_mm": 9.0397,
+      "replant_mm": 9.8145,
+      "rise_mm": 8.9833
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 907,
+      "land_tick": 910,
+      "confirm_tick": 912,
+      "peak_gap_mm": 6.1071,
+      "replant_mm": 9.8089,
+      "rise_mm": 6.032
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 907,
+      "land_tick": 910,
+      "confirm_tick": 912,
+      "peak_gap_mm": 7.133,
+      "replant_mm": 9.7419,
+      "rise_mm": 6.9054
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 914,
+      "land_tick": 917,
+      "confirm_tick": 919,
+      "peak_gap_mm": 8.031,
+      "replant_mm": 9.7351,
+      "rise_mm": 8.0244
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 914,
+      "land_tick": 917,
+      "confirm_tick": 919,
+      "peak_gap_mm": 9.7505,
+      "replant_mm": 8.9736,
+      "rise_mm": 9.5957
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 921,
+      "land_tick": 924,
+      "confirm_tick": 926,
+      "peak_gap_mm": 6.743,
+      "replant_mm": 9.3174,
+      "rise_mm": 6.6204
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 928,
+      "land_tick": 931,
+      "confirm_tick": 933,
+      "peak_gap_mm": 9.0452,
+      "replant_mm": 10.6248,
+      "rise_mm": 8.9346
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 928,
+      "land_tick": 931,
+      "confirm_tick": 933,
+      "peak_gap_mm": 8.7409,
+      "replant_mm": 7.8962,
+      "rise_mm": 8.4754
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 942,
+      "land_tick": 945,
+      "confirm_tick": 947,
+      "peak_gap_mm": 8.9216,
+      "replant_mm": 12.4478,
+      "rise_mm": 8.6729
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 955,
+      "land_tick": 958,
+      "confirm_tick": 960,
+      "peak_gap_mm": 7.1368,
+      "replant_mm": 8.1142,
+      "rise_mm": 7.1341
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 962,
+      "land_tick": 965,
+      "confirm_tick": 967,
+      "peak_gap_mm": 5.9124,
+      "replant_mm": 11.2751,
+      "rise_mm": 5.8042
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 969,
+      "land_tick": 972,
+      "confirm_tick": 974,
+      "peak_gap_mm": 6.8378,
+      "replant_mm": 10.4493,
+      "rise_mm": 6.9117
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 969,
+      "land_tick": 972,
+      "confirm_tick": 974,
+      "peak_gap_mm": 8.4696,
+      "replant_mm": 7.9105,
+      "rise_mm": 8.463
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 976,
+      "land_tick": 979,
+      "confirm_tick": 981,
+      "peak_gap_mm": 5.3219,
+      "replant_mm": 10.102,
+      "rise_mm": 5.2709
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 976,
+      "land_tick": 979,
+      "confirm_tick": 981,
+      "peak_gap_mm": 7.0021,
+      "replant_mm": 10.6495,
+      "rise_mm": 6.8088
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 983,
+      "land_tick": 986,
+      "confirm_tick": 988,
+      "peak_gap_mm": 6.41,
+      "replant_mm": 9.5434,
+      "rise_mm": 6.4642
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 983,
+      "land_tick": 986,
+      "confirm_tick": 988,
+      "peak_gap_mm": 9.2372,
+      "replant_mm": 9.599,
+      "rise_mm": 9.1766
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 990,
+      "land_tick": 993,
+      "confirm_tick": 995,
+      "peak_gap_mm": 6.1341,
+      "replant_mm": 9.405,
+      "rise_mm": 6.0652
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 990,
+      "land_tick": 993,
+      "confirm_tick": 995,
+      "peak_gap_mm": 6.9748,
+      "replant_mm": 8.9298,
+      "rise_mm": 6.7516
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 997,
+      "land_tick": 1000,
+      "confirm_tick": 1002,
+      "peak_gap_mm": 8.0346,
+      "replant_mm": 9.5246,
+      "rise_mm": 8.0294
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 997,
+      "land_tick": 1000,
+      "confirm_tick": 1002,
+      "peak_gap_mm": 9.8992,
+      "replant_mm": 7.9537,
+      "rise_mm": 9.7414
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1004,
+      "land_tick": 1007,
+      "confirm_tick": 1009,
+      "peak_gap_mm": 6.7576,
+      "replant_mm": 9.1429,
+      "rise_mm": 6.6405
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1011,
+      "land_tick": 1014,
+      "confirm_tick": 1016,
+      "peak_gap_mm": 9.0446,
+      "replant_mm": 11.4458,
+      "rise_mm": 8.9292
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1011,
+      "land_tick": 1014,
+      "confirm_tick": 1016,
+      "peak_gap_mm": 8.5429,
+      "replant_mm": 8.7296,
+      "rise_mm": 8.2775
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1025,
+      "land_tick": 1028,
+      "confirm_tick": 1030,
+      "peak_gap_mm": 8.9291,
+      "replant_mm": 12.6885,
+      "rise_mm": 8.6749
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1038,
+      "land_tick": 1041,
+      "confirm_tick": 1043,
+      "peak_gap_mm": 7.163,
+      "replant_mm": 7.482,
+      "rise_mm": 7.1596
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1045,
+      "land_tick": 1048,
+      "confirm_tick": 1050,
+      "peak_gap_mm": 5.8853,
+      "replant_mm": 11.174,
+      "rise_mm": 5.7765
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1052,
+      "land_tick": 1055,
+      "confirm_tick": 1057,
+      "peak_gap_mm": 6.7852,
+      "replant_mm": 10.3056,
+      "rise_mm": 6.8607
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1052,
+      "land_tick": 1055,
+      "confirm_tick": 1057,
+      "peak_gap_mm": 8.6992,
+      "replant_mm": 7.9982,
+      "rise_mm": 8.6889
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1059,
+      "land_tick": 1062,
+      "confirm_tick": 1064,
+      "peak_gap_mm": 5.3412,
+      "replant_mm": 9.9604,
+      "rise_mm": 5.2938
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1059,
+      "land_tick": 1062,
+      "confirm_tick": 1064,
+      "peak_gap_mm": 6.8681,
+      "replant_mm": 10.7577,
+      "rise_mm": 6.6796
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1066,
+      "land_tick": 1069,
+      "confirm_tick": 1071,
+      "peak_gap_mm": 6.3411,
+      "replant_mm": 9.3781,
+      "rise_mm": 6.3946
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1066,
+      "land_tick": 1069,
+      "confirm_tick": 1071,
+      "peak_gap_mm": 9.2481,
+      "replant_mm": 9.046,
+      "rise_mm": 9.1814
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1073,
+      "land_tick": 1076,
+      "confirm_tick": 1078,
+      "peak_gap_mm": 6.3162,
+      "replant_mm": 9.4718,
+      "rise_mm": 6.2524
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1073,
+      "land_tick": 1076,
+      "confirm_tick": 1078,
+      "peak_gap_mm": 6.6953,
+      "replant_mm": 8.8658,
+      "rise_mm": 6.4696
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1080,
+      "land_tick": 1083,
+      "confirm_tick": 1085,
+      "peak_gap_mm": 7.8879,
+      "replant_mm": 9.8039,
+      "rise_mm": 7.8796
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1080,
+      "land_tick": 1083,
+      "confirm_tick": 1085,
+      "peak_gap_mm": 9.8353,
+      "replant_mm": 8.3279,
+      "rise_mm": 9.6772
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1087,
+      "land_tick": 1090,
+      "confirm_tick": 1092,
+      "peak_gap_mm": 6.8364,
+      "replant_mm": 9.2386,
+      "rise_mm": 6.7217
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1094,
+      "land_tick": 1097,
+      "confirm_tick": 1099,
+      "peak_gap_mm": 8.8653,
+      "replant_mm": 12.308,
+      "rise_mm": 8.746
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1094,
+      "land_tick": 1097,
+      "confirm_tick": 1099,
+      "peak_gap_mm": 8.4816,
+      "replant_mm": 9.0557,
+      "rise_mm": 8.2168
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1108,
+      "land_tick": 1111,
+      "confirm_tick": 1113,
+      "peak_gap_mm": 8.8362,
+      "replant_mm": 12.6625,
+      "rise_mm": 8.5807
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1121,
+      "land_tick": 1124,
+      "confirm_tick": 1126,
+      "peak_gap_mm": 7.4829,
+      "replant_mm": 6.9333,
+      "rise_mm": 7.4741
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1128,
+      "land_tick": 1131,
+      "confirm_tick": 1133,
+      "peak_gap_mm": 5.8895,
+      "replant_mm": 10.9118,
+      "rise_mm": 5.7863
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1135,
+      "land_tick": 1138,
+      "confirm_tick": 1140,
+      "peak_gap_mm": 6.6756,
+      "replant_mm": 9.8203,
+      "rise_mm": 6.7541
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1135,
+      "land_tick": 1138,
+      "confirm_tick": 1140,
+      "peak_gap_mm": 8.8248,
+      "replant_mm": 7.8688,
+      "rise_mm": 8.8123
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1142,
+      "land_tick": 1145,
+      "confirm_tick": 1147,
+      "peak_gap_mm": 5.4082,
+      "replant_mm": 9.6331,
+      "rise_mm": 5.3667
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1142,
+      "land_tick": 1145,
+      "confirm_tick": 1147,
+      "peak_gap_mm": 6.7285,
+      "replant_mm": 9.8644,
+      "rise_mm": 6.5299
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1149,
+      "land_tick": 1152,
+      "confirm_tick": 1154,
+      "peak_gap_mm": 6.3473,
+      "replant_mm": 9.9982,
+      "rise_mm": 6.3986
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1149,
+      "land_tick": 1152,
+      "confirm_tick": 1154,
+      "peak_gap_mm": 9.127,
+      "replant_mm": 9.4585,
+      "rise_mm": 9.0637
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1156,
+      "land_tick": 1159,
+      "confirm_tick": 1161,
+      "peak_gap_mm": 6.2658,
+      "replant_mm": 9.8605,
+      "rise_mm": 6.2006
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1156,
+      "land_tick": 1159,
+      "confirm_tick": 1161,
+      "peak_gap_mm": 6.6587,
+      "replant_mm": 9.5042,
+      "rise_mm": 6.4355
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1163,
+      "land_tick": 1166,
+      "confirm_tick": 1168,
+      "peak_gap_mm": 7.8187,
+      "replant_mm": 10.6949,
+      "rise_mm": 7.8038
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1163,
+      "land_tick": 1166,
+      "confirm_tick": 1168,
+      "peak_gap_mm": 9.6967,
+      "replant_mm": 9.0145,
+      "rise_mm": 9.5398
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1170,
+      "land_tick": 1173,
+      "confirm_tick": 1175,
+      "peak_gap_mm": 6.7148,
+      "replant_mm": 9.7588,
+      "rise_mm": 6.5965
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1177,
+      "land_tick": 1180,
+      "confirm_tick": 1182,
+      "peak_gap_mm": 8.8384,
+      "replant_mm": 12.0659,
+      "rise_mm": 8.7169
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1177,
+      "land_tick": 1180,
+      "confirm_tick": 1182,
+      "peak_gap_mm": 8.5711,
+      "replant_mm": 8.7038,
+      "rise_mm": 8.3052
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1191,
+      "land_tick": 1194,
+      "confirm_tick": 1196,
+      "peak_gap_mm": 8.8769,
+      "replant_mm": 12.1839,
+      "rise_mm": 8.6252
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1204,
+      "land_tick": 1207,
+      "confirm_tick": 1209,
+      "peak_gap_mm": 7.8466,
+      "replant_mm": 6.819,
+      "rise_mm": 7.8305
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1211,
+      "land_tick": 1214,
+      "confirm_tick": 1216,
+      "peak_gap_mm": 5.8574,
+      "replant_mm": 10.863,
+      "rise_mm": 5.7597
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1218,
+      "land_tick": 1221,
+      "confirm_tick": 1223,
+      "peak_gap_mm": 6.6238,
+      "replant_mm": 9.9685,
+      "rise_mm": 6.7019
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1218,
+      "land_tick": 1221,
+      "confirm_tick": 1223,
+      "peak_gap_mm": 8.7945,
+      "replant_mm": 7.4659,
+      "rise_mm": 8.7782
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1225,
+      "land_tick": 1228,
+      "confirm_tick": 1230,
+      "peak_gap_mm": 5.3972,
+      "replant_mm": 9.6511,
+      "rise_mm": 5.3569
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1225,
+      "land_tick": 1228,
+      "confirm_tick": 1230,
+      "peak_gap_mm": 6.7307,
+      "replant_mm": 9.8685,
+      "rise_mm": 6.5328
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1232,
+      "land_tick": 1235,
+      "confirm_tick": 1237,
+      "peak_gap_mm": 6.3625,
+      "replant_mm": 10.6617,
+      "rise_mm": 6.4118
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1232,
+      "land_tick": 1235,
+      "confirm_tick": 1237,
+      "peak_gap_mm": 8.9786,
+      "replant_mm": 9.7408,
+      "rise_mm": 8.9176
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1239,
+      "land_tick": 1242,
+      "confirm_tick": 1244,
+      "peak_gap_mm": 6.9416,
+      "replant_mm": 9.6932,
+      "rise_mm": 6.7223
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1246,
+      "land_tick": 1249,
+      "confirm_tick": 1251,
+      "peak_gap_mm": 7.9377,
+      "replant_mm": 10.6496,
+      "rise_mm": 7.9224
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1246,
+      "land_tick": 1249,
+      "confirm_tick": 1251,
+      "peak_gap_mm": 9.6073,
+      "replant_mm": 8.7862,
+      "rise_mm": 9.4532
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1253,
+      "land_tick": 1256,
+      "confirm_tick": 1258,
+      "peak_gap_mm": 6.582,
+      "replant_mm": 9.618,
+      "rise_mm": 6.4589
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1260,
+      "land_tick": 1263,
+      "confirm_tick": 1265,
+      "peak_gap_mm": 9.0074,
+      "replant_mm": 11.0049,
+      "rise_mm": 8.89
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1260,
+      "land_tick": 1263,
+      "confirm_tick": 1265,
+      "peak_gap_mm": 8.5717,
+      "replant_mm": 7.8716,
+      "rise_mm": 8.3109
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1274,
+      "land_tick": 1277,
+      "confirm_tick": 1279,
+      "peak_gap_mm": 8.9638,
+      "replant_mm": 11.9723,
+      "rise_mm": 8.7153
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1287,
+      "land_tick": 1290,
+      "confirm_tick": 1292,
+      "peak_gap_mm": 7.5679,
+      "replant_mm": 6.8798,
+      "rise_mm": 7.5566
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1294,
+      "land_tick": 1297,
+      "confirm_tick": 1299,
+      "peak_gap_mm": 5.939,
+      "replant_mm": 11.0233,
+      "rise_mm": 5.8369
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1301,
+      "land_tick": 1304,
+      "confirm_tick": 1306,
+      "peak_gap_mm": 6.7228,
+      "replant_mm": 10.7352,
+      "rise_mm": 6.7985
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1301,
+      "land_tick": 1304,
+      "confirm_tick": 1306,
+      "peak_gap_mm": 8.4916,
+      "replant_mm": 8.101,
+      "rise_mm": 8.4846
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1308,
+      "land_tick": 1311,
+      "confirm_tick": 1313,
+      "peak_gap_mm": 5.3103,
+      "replant_mm": 10.2091,
+      "rise_mm": 5.2599
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1308,
+      "land_tick": 1311,
+      "confirm_tick": 1313,
+      "peak_gap_mm": 7.0145,
+      "replant_mm": 10.7793,
+      "rise_mm": 6.8227
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1315,
+      "land_tick": 1318,
+      "confirm_tick": 1320,
+      "peak_gap_mm": 6.4015,
+      "replant_mm": 10.0246,
+      "rise_mm": 6.4532
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1315,
+      "land_tick": 1318,
+      "confirm_tick": 1320,
+      "peak_gap_mm": 9.0491,
+      "replant_mm": 9.7866,
+      "rise_mm": 8.9925
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1322,
+      "land_tick": 1325,
+      "confirm_tick": 1327,
+      "peak_gap_mm": 6.1021,
+      "replant_mm": 9.803,
+      "rise_mm": 6.0273
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1322,
+      "land_tick": 1325,
+      "confirm_tick": 1327,
+      "peak_gap_mm": 7.1172,
+      "replant_mm": 9.7634,
+      "rise_mm": 6.8898
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1329,
+      "land_tick": 1332,
+      "confirm_tick": 1334,
+      "peak_gap_mm": 8.0472,
+      "replant_mm": 9.6897,
+      "rise_mm": 8.0403
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1329,
+      "land_tick": 1332,
+      "confirm_tick": 1334,
+      "peak_gap_mm": 9.7718,
+      "replant_mm": 8.8872,
+      "rise_mm": 9.6159
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1336,
+      "land_tick": 1339,
+      "confirm_tick": 1341,
+      "peak_gap_mm": 6.7502,
+      "replant_mm": 9.2573,
+      "rise_mm": 6.6282
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1343,
+      "land_tick": 1346,
+      "confirm_tick": 1348,
+      "peak_gap_mm": 9.0478,
+      "replant_mm": 10.6376,
+      "rise_mm": 8.9373
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1343,
+      "land_tick": 1346,
+      "confirm_tick": 1348,
+      "peak_gap_mm": 8.7477,
+      "replant_mm": 7.8691,
+      "rise_mm": 8.4817
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1350,
+      "land_tick": 1353,
+      "confirm_tick": 1355,
+      "peak_gap_mm": 6.5057,
+      "replant_mm": 9.5514,
+      "rise_mm": 6.2945
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1357,
+      "land_tick": 1360,
+      "confirm_tick": 1362,
+      "peak_gap_mm": 8.9303,
+      "replant_mm": 12.363,
+      "rise_mm": 8.6814
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1370,
+      "land_tick": 1373,
+      "confirm_tick": 1375,
+      "peak_gap_mm": 7.2249,
+      "replant_mm": 8.2658,
+      "rise_mm": 7.2206
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1377,
+      "land_tick": 1380,
+      "confirm_tick": 1382,
+      "peak_gap_mm": 5.867,
+      "replant_mm": 11.4279,
+      "rise_mm": 5.7627
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1384,
+      "land_tick": 1387,
+      "confirm_tick": 1389,
+      "peak_gap_mm": 6.8091,
+      "replant_mm": 10.4703,
+      "rise_mm": 6.8824
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1384,
+      "land_tick": 1387,
+      "confirm_tick": 1389,
+      "peak_gap_mm": 8.5819,
+      "replant_mm": 7.9247,
+      "rise_mm": 8.573
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1391,
+      "land_tick": 1394,
+      "confirm_tick": 1396,
+      "peak_gap_mm": 5.3189,
+      "replant_mm": 10.0072,
+      "rise_mm": 5.2689
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1391,
+      "land_tick": 1394,
+      "confirm_tick": 1396,
+      "peak_gap_mm": 6.9586,
+      "replant_mm": 10.695,
+      "rise_mm": 6.7685
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1398,
+      "land_tick": 1401,
+      "confirm_tick": 1403,
+      "peak_gap_mm": 6.397,
+      "replant_mm": 9.4263,
+      "rise_mm": 6.4516
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1398,
+      "land_tick": 1401,
+      "confirm_tick": 1403,
+      "peak_gap_mm": 9.2957,
+      "replant_mm": 9.4422,
+      "rise_mm": 9.2331
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1405,
+      "land_tick": 1408,
+      "confirm_tick": 1410,
+      "peak_gap_mm": 6.1314,
+      "replant_mm": 9.265,
+      "rise_mm": 6.0639
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1405,
+      "land_tick": 1408,
+      "confirm_tick": 1410,
+      "peak_gap_mm": 6.9721,
+      "replant_mm": 8.8213,
+      "rise_mm": 6.7504
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1412,
+      "land_tick": 1415,
+      "confirm_tick": 1417,
+      "peak_gap_mm": 8.0369,
+      "replant_mm": 9.4261,
+      "rise_mm": 8.0328
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1412,
+      "land_tick": 1415,
+      "confirm_tick": 1417,
+      "peak_gap_mm": 9.932,
+      "replant_mm": 7.8727,
+      "rise_mm": 9.7737
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1419,
+      "land_tick": 1422,
+      "confirm_tick": 1424,
+      "peak_gap_mm": 6.7735,
+      "replant_mm": 9.1193,
+      "rise_mm": 6.6573
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1426,
+      "land_tick": 1429,
+      "confirm_tick": 1431,
+      "peak_gap_mm": 9.0184,
+      "replant_mm": 11.6779,
+      "rise_mm": 8.904
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1426,
+      "land_tick": 1429,
+      "confirm_tick": 1431,
+      "peak_gap_mm": 8.5311,
+      "replant_mm": 8.8855,
+      "rise_mm": 8.2665
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1440,
+      "land_tick": 1443,
+      "confirm_tick": 1445,
+      "peak_gap_mm": 8.9178,
+      "replant_mm": 12.6751,
+      "rise_mm": 8.6644
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1453,
+      "land_tick": 1456,
+      "confirm_tick": 1458,
+      "peak_gap_mm": 7.1746,
+      "replant_mm": 7.4116,
+      "rise_mm": 7.1712
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1460,
+      "land_tick": 1463,
+      "confirm_tick": 1465,
+      "peak_gap_mm": 5.8888,
+      "replant_mm": 11.0792,
+      "rise_mm": 5.7797
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1467,
+      "land_tick": 1470,
+      "confirm_tick": 1472,
+      "peak_gap_mm": 6.7716,
+      "replant_mm": 10.2797,
+      "rise_mm": 6.8476
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1467,
+      "land_tick": 1470,
+      "confirm_tick": 1472,
+      "peak_gap_mm": 8.7022,
+      "replant_mm": 7.9664,
+      "rise_mm": 8.6919
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1474,
+      "land_tick": 1477,
+      "confirm_tick": 1479,
+      "peak_gap_mm": 5.3424,
+      "replant_mm": 9.9431,
+      "rise_mm": 5.2953
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1474,
+      "land_tick": 1477,
+      "confirm_tick": 1479,
+      "peak_gap_mm": 6.8772,
+      "replant_mm": 10.6989,
+      "rise_mm": 6.6884
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1481,
+      "land_tick": 1484,
+      "confirm_tick": 1486,
+      "peak_gap_mm": 6.3421,
+      "replant_mm": 9.3919,
+      "rise_mm": 6.3956
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1481,
+      "land_tick": 1484,
+      "confirm_tick": 1486,
+      "peak_gap_mm": 9.2356,
+      "replant_mm": 9.0828,
+      "rise_mm": 9.1693
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1488,
+      "land_tick": 1491,
+      "confirm_tick": 1493,
+      "peak_gap_mm": 6.3146,
+      "replant_mm": 9.4902,
+      "rise_mm": 6.2506
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1488,
+      "land_tick": 1491,
+      "confirm_tick": 1493,
+      "peak_gap_mm": 6.6992,
+      "replant_mm": 8.8663,
+      "rise_mm": 6.4729
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1495,
+      "land_tick": 1498,
+      "confirm_tick": 1500,
+      "peak_gap_mm": 7.8884,
+      "replant_mm": 9.836,
+      "rise_mm": 7.8799
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1495,
+      "land_tick": 1498,
+      "confirm_tick": 1500,
+      "peak_gap_mm": 9.8264,
+      "replant_mm": 8.3616,
+      "rise_mm": 9.6685
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1502,
+      "land_tick": 1505,
+      "confirm_tick": 1507,
+      "peak_gap_mm": 6.8294,
+      "replant_mm": 9.2663,
+      "rise_mm": 6.7145
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1509,
+      "land_tick": 1512,
+      "confirm_tick": 1514,
+      "peak_gap_mm": 8.8639,
+      "replant_mm": 12.2983,
+      "rise_mm": 8.7445
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1509,
+      "land_tick": 1512,
+      "confirm_tick": 1514,
+      "peak_gap_mm": 8.4859,
+      "replant_mm": 9.024,
+      "rise_mm": 8.221
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1523,
+      "land_tick": 1526,
+      "confirm_tick": 1528,
+      "peak_gap_mm": 8.8359,
+      "replant_mm": 12.6409,
+      "rise_mm": 8.5805
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1536,
+      "land_tick": 1539,
+      "confirm_tick": 1541,
+      "peak_gap_mm": 7.4928,
+      "replant_mm": 6.9232,
+      "rise_mm": 7.4838
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1543,
+      "land_tick": 1546,
+      "confirm_tick": 1548,
+      "peak_gap_mm": 5.8931,
+      "replant_mm": 10.9099,
+      "rise_mm": 5.7899
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1550,
+      "land_tick": 1553,
+      "confirm_tick": 1555,
+      "peak_gap_mm": 6.674,
+      "replant_mm": 9.8291,
+      "rise_mm": 6.7524
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1550,
+      "land_tick": 1553,
+      "confirm_tick": 1555,
+      "peak_gap_mm": 8.8217,
+      "replant_mm": 7.8831,
+      "rise_mm": 8.8093
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1557,
+      "land_tick": 1560,
+      "confirm_tick": 1562,
+      "peak_gap_mm": 5.4077,
+      "replant_mm": 9.6383,
+      "rise_mm": 5.3662
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1557,
+      "land_tick": 1560,
+      "confirm_tick": 1562,
+      "peak_gap_mm": 6.7304,
+      "replant_mm": 9.873,
+      "rise_mm": 6.5316
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1564,
+      "land_tick": 1567,
+      "confirm_tick": 1569,
+      "peak_gap_mm": 6.3487,
+      "replant_mm": 10.0051,
+      "rise_mm": 6.3999
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1564,
+      "land_tick": 1567,
+      "confirm_tick": 1569,
+      "peak_gap_mm": 9.1273,
+      "replant_mm": 9.4673,
+      "rise_mm": 9.0642
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1571,
+      "land_tick": 1574,
+      "confirm_tick": 1576,
+      "peak_gap_mm": 6.2645,
+      "replant_mm": 9.8659,
+      "rise_mm": 6.1994
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1571,
+      "land_tick": 1574,
+      "confirm_tick": 1576,
+      "peak_gap_mm": 6.6574,
+      "replant_mm": 9.516,
+      "rise_mm": 6.4342
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1578,
+      "land_tick": 1581,
+      "confirm_tick": 1583,
+      "peak_gap_mm": 7.822,
+      "replant_mm": 10.6926,
+      "rise_mm": 7.807
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1578,
+      "land_tick": 1581,
+      "confirm_tick": 1583,
+      "peak_gap_mm": 9.7025,
+      "replant_mm": 9.0025,
+      "rise_mm": 9.5453
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1585,
+      "land_tick": 1588,
+      "confirm_tick": 1590,
+      "peak_gap_mm": 6.7146,
+      "replant_mm": 9.7525,
+      "rise_mm": 6.5964
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1592,
+      "land_tick": 1595,
+      "confirm_tick": 1597,
+      "peak_gap_mm": 8.8355,
+      "replant_mm": 12.0657,
+      "rise_mm": 8.714
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1592,
+      "land_tick": 1595,
+      "confirm_tick": 1597,
+      "peak_gap_mm": 8.5813,
+      "replant_mm": 8.6848,
+      "rise_mm": 8.3151
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1606,
+      "land_tick": 1609,
+      "confirm_tick": 1611,
+      "peak_gap_mm": 8.8747,
+      "replant_mm": 12.1891,
+      "rise_mm": 8.6231
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1619,
+      "land_tick": 1622,
+      "confirm_tick": 1624,
+      "peak_gap_mm": 7.8488,
+      "replant_mm": 6.8252,
+      "rise_mm": 7.8327
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1626,
+      "land_tick": 1629,
+      "confirm_tick": 1631,
+      "peak_gap_mm": 5.8598,
+      "replant_mm": 10.8677,
+      "rise_mm": 5.7621
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1633,
+      "land_tick": 1636,
+      "confirm_tick": 1638,
+      "peak_gap_mm": 6.6224,
+      "replant_mm": 9.9657,
+      "rise_mm": 6.7005
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1633,
+      "land_tick": 1636,
+      "confirm_tick": 1638,
+      "peak_gap_mm": 8.7995,
+      "replant_mm": 7.4636,
+      "rise_mm": 8.7832
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1640,
+      "land_tick": 1643,
+      "confirm_tick": 1645,
+      "peak_gap_mm": 5.3964,
+      "replant_mm": 9.6501,
+      "rise_mm": 5.3562
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1640,
+      "land_tick": 1643,
+      "confirm_tick": 1645,
+      "peak_gap_mm": 6.7316,
+      "replant_mm": 9.8724,
+      "rise_mm": 6.5337
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1647,
+      "land_tick": 1650,
+      "confirm_tick": 1652,
+      "peak_gap_mm": 6.362,
+      "replant_mm": 10.6593,
+      "rise_mm": 6.4112
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1647,
+      "land_tick": 1650,
+      "confirm_tick": 1652,
+      "peak_gap_mm": 8.9861,
+      "replant_mm": 9.7299,
+      "rise_mm": 8.9251
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1654,
+      "land_tick": 1657,
+      "confirm_tick": 1659,
+      "peak_gap_mm": 6.9415,
+      "replant_mm": 9.6962,
+      "rise_mm": 6.7223
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1661,
+      "land_tick": 1664,
+      "confirm_tick": 1666,
+      "peak_gap_mm": 7.9376,
+      "replant_mm": 10.652,
+      "rise_mm": 7.9223
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1661,
+      "land_tick": 1664,
+      "confirm_tick": 1666,
+      "peak_gap_mm": 9.614,
+      "replant_mm": 8.7798,
+      "rise_mm": 9.4597
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1668,
+      "land_tick": 1671,
+      "confirm_tick": 1673,
+      "peak_gap_mm": 6.5825,
+      "replant_mm": 9.6132,
+      "rise_mm": 6.4595
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1675,
+      "land_tick": 1678,
+      "confirm_tick": 1680,
+      "peak_gap_mm": 9.0042,
+      "replant_mm": 11.0123,
+      "rise_mm": 8.8868
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1675,
+      "land_tick": 1678,
+      "confirm_tick": 1680,
+      "peak_gap_mm": 8.5777,
+      "replant_mm": 7.8736,
+      "rise_mm": 8.3168
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1689,
+      "land_tick": 1692,
+      "confirm_tick": 1694,
+      "peak_gap_mm": 8.9616,
+      "replant_mm": 11.9743,
+      "rise_mm": 8.7132
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1702,
+      "land_tick": 1705,
+      "confirm_tick": 1707,
+      "peak_gap_mm": 7.5754,
+      "replant_mm": 6.8768,
+      "rise_mm": 7.5641
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1709,
+      "land_tick": 1712,
+      "confirm_tick": 1714,
+      "peak_gap_mm": 5.9412,
+      "replant_mm": 11.0265,
+      "rise_mm": 5.8392
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1716,
+      "land_tick": 1719,
+      "confirm_tick": 1721,
+      "peak_gap_mm": 6.7184,
+      "replant_mm": 10.7323,
+      "rise_mm": 6.7942
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1716,
+      "land_tick": 1719,
+      "confirm_tick": 1721,
+      "peak_gap_mm": 8.5039,
+      "replant_mm": 8.0943,
+      "rise_mm": 8.4969
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1723,
+      "land_tick": 1726,
+      "confirm_tick": 1728,
+      "peak_gap_mm": 5.3098,
+      "replant_mm": 10.2079,
+      "rise_mm": 5.2596
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1723,
+      "land_tick": 1726,
+      "confirm_tick": 1728,
+      "peak_gap_mm": 7.016,
+      "replant_mm": 10.7812,
+      "rise_mm": 6.8242
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1730,
+      "land_tick": 1733,
+      "confirm_tick": 1735,
+      "peak_gap_mm": 6.4,
+      "replant_mm": 10.0246,
+      "rise_mm": 6.4518
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1730,
+      "land_tick": 1733,
+      "confirm_tick": 1735,
+      "peak_gap_mm": 9.0554,
+      "replant_mm": 9.782,
+      "rise_mm": 8.9988
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1737,
+      "land_tick": 1740,
+      "confirm_tick": 1742,
+      "peak_gap_mm": 6.1018,
+      "replant_mm": 9.8003,
+      "rise_mm": 6.0271
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1737,
+      "land_tick": 1740,
+      "confirm_tick": 1742,
+      "peak_gap_mm": 7.1185,
+      "replant_mm": 9.7652,
+      "rise_mm": 6.8911
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1744,
+      "land_tick": 1747,
+      "confirm_tick": 1749,
+      "peak_gap_mm": 8.046,
+      "replant_mm": 9.694,
+      "rise_mm": 8.0392
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1744,
+      "land_tick": 1747,
+      "confirm_tick": 1749,
+      "peak_gap_mm": 9.7764,
+      "replant_mm": 8.8874,
+      "rise_mm": 9.6204
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1751,
+      "land_tick": 1754,
+      "confirm_tick": 1756,
+      "peak_gap_mm": 6.7507,
+      "replant_mm": 9.2545,
+      "rise_mm": 6.6288
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1758,
+      "land_tick": 1761,
+      "confirm_tick": 1763,
+      "peak_gap_mm": 9.0448,
+      "replant_mm": 10.6409,
+      "rise_mm": 8.9342
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1758,
+      "land_tick": 1761,
+      "confirm_tick": 1763,
+      "peak_gap_mm": 8.7534,
+      "replant_mm": 7.8699,
+      "rise_mm": 8.4873
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1765,
+      "land_tick": 1768,
+      "confirm_tick": 1770,
+      "peak_gap_mm": 6.5062,
+      "replant_mm": 9.5496,
+      "rise_mm": 6.295
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1772,
+      "land_tick": 1775,
+      "confirm_tick": 1777,
+      "peak_gap_mm": 8.9276,
+      "replant_mm": 12.3631,
+      "rise_mm": 8.6788
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1785,
+      "land_tick": 1788,
+      "confirm_tick": 1790,
+      "peak_gap_mm": 7.2342,
+      "replant_mm": 8.2635,
+      "rise_mm": 7.23
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1792,
+      "land_tick": 1795,
+      "confirm_tick": 1797,
+      "peak_gap_mm": 5.8691,
+      "replant_mm": 11.4319,
+      "rise_mm": 5.7649
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1799,
+      "land_tick": 1802,
+      "confirm_tick": 1804,
+      "peak_gap_mm": 6.8041,
+      "replant_mm": 10.4679,
+      "rise_mm": 6.8775
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1799,
+      "land_tick": 1802,
+      "confirm_tick": 1804,
+      "peak_gap_mm": 8.5928,
+      "replant_mm": 7.922,
+      "rise_mm": 8.5839
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1806,
+      "land_tick": 1809,
+      "confirm_tick": 1811,
+      "peak_gap_mm": 5.3185,
+      "replant_mm": 10.0068,
+      "rise_mm": 5.2686
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1806,
+      "land_tick": 1809,
+      "confirm_tick": 1811,
+      "peak_gap_mm": 6.9599,
+      "replant_mm": 10.6968,
+      "rise_mm": 6.7699
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1813,
+      "land_tick": 1816,
+      "confirm_tick": 1818,
+      "peak_gap_mm": 6.395,
+      "replant_mm": 9.427,
+      "rise_mm": 6.4497
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1813,
+      "land_tick": 1816,
+      "confirm_tick": 1818,
+      "peak_gap_mm": 9.3016,
+      "replant_mm": 9.4371,
+      "rise_mm": 9.2389
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1820,
+      "land_tick": 1823,
+      "confirm_tick": 1825,
+      "peak_gap_mm": 6.1309,
+      "replant_mm": 9.2621,
+      "rise_mm": 6.0635
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1820,
+      "land_tick": 1823,
+      "confirm_tick": 1825,
+      "peak_gap_mm": 6.9744,
+      "replant_mm": 8.8212,
+      "rise_mm": 6.7527
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1827,
+      "land_tick": 1830,
+      "confirm_tick": 1832,
+      "peak_gap_mm": 8.0358,
+      "replant_mm": 9.4267,
+      "rise_mm": 8.0317
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1827,
+      "land_tick": 1830,
+      "confirm_tick": 1832,
+      "peak_gap_mm": 9.9361,
+      "replant_mm": 7.8719,
+      "rise_mm": 9.7778
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1834,
+      "land_tick": 1837,
+      "confirm_tick": 1839,
+      "peak_gap_mm": 6.774,
+      "replant_mm": 9.1166,
+      "rise_mm": 6.6579
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1841,
+      "land_tick": 1844,
+      "confirm_tick": 1846,
+      "peak_gap_mm": 9.0148,
+      "replant_mm": 11.6812,
+      "rise_mm": 8.9004
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1841,
+      "land_tick": 1844,
+      "confirm_tick": 1846,
+      "peak_gap_mm": 8.5375,
+      "replant_mm": 8.8858,
+      "rise_mm": 8.2728
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1855,
+      "land_tick": 1858,
+      "confirm_tick": 1860,
+      "peak_gap_mm": 8.9144,
+      "replant_mm": 12.6767,
+      "rise_mm": 8.661
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1868,
+      "land_tick": 1871,
+      "confirm_tick": 1873,
+      "peak_gap_mm": 7.1845,
+      "replant_mm": 7.4102,
+      "rise_mm": 7.1812
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1875,
+      "land_tick": 1878,
+      "confirm_tick": 1880,
+      "peak_gap_mm": 5.8909,
+      "replant_mm": 11.083,
+      "rise_mm": 5.7819
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1882,
+      "land_tick": 1885,
+      "confirm_tick": 1887,
+      "peak_gap_mm": 6.7661,
+      "replant_mm": 10.2774,
+      "rise_mm": 6.8422
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1882,
+      "land_tick": 1885,
+      "confirm_tick": 1887,
+      "peak_gap_mm": 8.7131,
+      "replant_mm": 7.9639,
+      "rise_mm": 8.7027
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1889,
+      "land_tick": 1892,
+      "confirm_tick": 1894,
+      "peak_gap_mm": 5.3417,
+      "replant_mm": 9.943,
+      "rise_mm": 5.2947
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1889,
+      "land_tick": 1892,
+      "confirm_tick": 1894,
+      "peak_gap_mm": 6.879,
+      "replant_mm": 10.6991,
+      "rise_mm": 6.6903
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1896,
+      "land_tick": 1899,
+      "confirm_tick": 1901,
+      "peak_gap_mm": 6.3401,
+      "replant_mm": 9.3919,
+      "rise_mm": 6.3937
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1896,
+      "land_tick": 1899,
+      "confirm_tick": 1901,
+      "peak_gap_mm": 9.2414,
+      "replant_mm": 9.0782,
+      "rise_mm": 9.1751
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1903,
+      "land_tick": 1906,
+      "confirm_tick": 1908,
+      "peak_gap_mm": 6.3147,
+      "replant_mm": 9.4862,
+      "rise_mm": 6.2507
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1903,
+      "land_tick": 1906,
+      "confirm_tick": 1908,
+      "peak_gap_mm": 6.7015,
+      "replant_mm": 8.8663,
+      "rise_mm": 6.4752
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1910,
+      "land_tick": 1913,
+      "confirm_tick": 1915,
+      "peak_gap_mm": 7.8873,
+      "replant_mm": 9.835,
+      "rise_mm": 7.8788
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1910,
+      "land_tick": 1913,
+      "confirm_tick": 1915,
+      "peak_gap_mm": 9.8306,
+      "replant_mm": 8.3595,
+      "rise_mm": 9.6728
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1917,
+      "land_tick": 1920,
+      "confirm_tick": 1922,
+      "peak_gap_mm": 6.8301,
+      "replant_mm": 9.264,
+      "rise_mm": 6.7153
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1924,
+      "land_tick": 1927,
+      "confirm_tick": 1929,
+      "peak_gap_mm": 8.8597,
+      "replant_mm": 12.3029,
+      "rise_mm": 8.7403
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1924,
+      "land_tick": 1927,
+      "confirm_tick": 1929,
+      "peak_gap_mm": 8.4929,
+      "replant_mm": 9.0256,
+      "rise_mm": 8.2281
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1938,
+      "land_tick": 1941,
+      "confirm_tick": 1943,
+      "peak_gap_mm": 8.832,
+      "replant_mm": 12.6431,
+      "rise_mm": 8.5766
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1951,
+      "land_tick": 1954,
+      "confirm_tick": 1956,
+      "peak_gap_mm": 7.5033,
+      "replant_mm": 6.9214,
+      "rise_mm": 7.4943
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1958,
+      "land_tick": 1961,
+      "confirm_tick": 1963,
+      "peak_gap_mm": 5.8954,
+      "replant_mm": 10.9131,
+      "rise_mm": 5.7924
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1965,
+      "land_tick": 1968,
+      "confirm_tick": 1970,
+      "peak_gap_mm": 6.6681,
+      "replant_mm": 9.8263,
+      "rise_mm": 6.7466
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1965,
+      "land_tick": 1968,
+      "confirm_tick": 1970,
+      "peak_gap_mm": 8.833,
+      "replant_mm": 7.8804,
+      "rise_mm": 8.8206
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1972,
+      "land_tick": 1975,
+      "confirm_tick": 1977,
+      "peak_gap_mm": 5.407,
+      "replant_mm": 9.6381,
+      "rise_mm": 5.3656
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1972,
+      "land_tick": 1975,
+      "confirm_tick": 1977,
+      "peak_gap_mm": 6.7323,
+      "replant_mm": 9.8727,
+      "rise_mm": 6.5337
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1979,
+      "land_tick": 1982,
+      "confirm_tick": 1984,
+      "peak_gap_mm": 6.3466,
+      "replant_mm": 10.0046,
+      "rise_mm": 6.3979
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1979,
+      "land_tick": 1982,
+      "confirm_tick": 1984,
+      "peak_gap_mm": 9.1331,
+      "replant_mm": 9.4631,
+      "rise_mm": 9.0699
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 1986,
+      "land_tick": 1989,
+      "confirm_tick": 1991,
+      "peak_gap_mm": 6.2648,
+      "replant_mm": 9.862,
+      "rise_mm": 6.1997
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 1986,
+      "land_tick": 1989,
+      "confirm_tick": 1991,
+      "peak_gap_mm": 6.6598,
+      "replant_mm": 9.5156,
+      "rise_mm": 6.4366
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 1993,
+      "land_tick": 1996,
+      "confirm_tick": 1998,
+      "peak_gap_mm": 7.8205,
+      "replant_mm": 10.6923,
+      "rise_mm": 7.8056
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 1993,
+      "land_tick": 1996,
+      "confirm_tick": 1998,
+      "peak_gap_mm": 9.7066,
+      "replant_mm": 9.001,
+      "rise_mm": 9.5495
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2000,
+      "land_tick": 2003,
+      "confirm_tick": 2005,
+      "peak_gap_mm": 6.7153,
+      "replant_mm": 9.7508,
+      "rise_mm": 6.5972
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2007,
+      "land_tick": 2010,
+      "confirm_tick": 2012,
+      "peak_gap_mm": 8.8311,
+      "replant_mm": 12.0702,
+      "rise_mm": 8.7097
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2007,
+      "land_tick": 2010,
+      "confirm_tick": 2012,
+      "peak_gap_mm": 8.5881,
+      "replant_mm": 8.6872,
+      "rise_mm": 8.322
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2021,
+      "land_tick": 2024,
+      "confirm_tick": 2026,
+      "peak_gap_mm": 8.8707,
+      "replant_mm": 12.1907,
+      "rise_mm": 8.6192
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2034,
+      "land_tick": 2037,
+      "confirm_tick": 2039,
+      "peak_gap_mm": 7.8595,
+      "replant_mm": 6.8232,
+      "rise_mm": 7.8434
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2041,
+      "land_tick": 2044,
+      "confirm_tick": 2046,
+      "peak_gap_mm": 5.8622,
+      "replant_mm": 10.8705,
+      "rise_mm": 5.7647
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2048,
+      "land_tick": 2051,
+      "confirm_tick": 2053,
+      "peak_gap_mm": 6.6163,
+      "replant_mm": 9.9627,
+      "rise_mm": 6.6945
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2048,
+      "land_tick": 2051,
+      "confirm_tick": 2053,
+      "peak_gap_mm": 8.8117,
+      "replant_mm": 7.4608,
+      "rise_mm": 8.7954
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2055,
+      "land_tick": 2058,
+      "confirm_tick": 2060,
+      "peak_gap_mm": 5.3957,
+      "replant_mm": 9.6505,
+      "rise_mm": 5.3556
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2055,
+      "land_tick": 2058,
+      "confirm_tick": 2060,
+      "peak_gap_mm": 6.7334,
+      "replant_mm": 9.8725,
+      "rise_mm": 6.5357
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2062,
+      "land_tick": 2065,
+      "confirm_tick": 2067,
+      "peak_gap_mm": 6.3596,
+      "replant_mm": 10.66,
+      "rise_mm": 6.4089
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2062,
+      "land_tick": 2065,
+      "confirm_tick": 2067,
+      "peak_gap_mm": 8.9924,
+      "replant_mm": 9.7253,
+      "rise_mm": 8.9313
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2069,
+      "land_tick": 2072,
+      "confirm_tick": 2074,
+      "peak_gap_mm": 6.9441,
+      "replant_mm": 9.6959,
+      "rise_mm": 6.7251
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2076,
+      "land_tick": 2079,
+      "confirm_tick": 2081,
+      "peak_gap_mm": 7.936,
+      "replant_mm": 10.6512,
+      "rise_mm": 7.9207
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2076,
+      "land_tick": 2079,
+      "confirm_tick": 2081,
+      "peak_gap_mm": 9.6184,
+      "replant_mm": 8.7783,
+      "rise_mm": 9.4641
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2083,
+      "land_tick": 2086,
+      "confirm_tick": 2088,
+      "peak_gap_mm": 6.5835,
+      "replant_mm": 9.6107,
+      "rise_mm": 6.4605
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2090,
+      "land_tick": 2093,
+      "confirm_tick": 2095,
+      "peak_gap_mm": 9.0003,
+      "replant_mm": 11.0156,
+      "rise_mm": 8.883
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2090,
+      "land_tick": 2093,
+      "confirm_tick": 2095,
+      "peak_gap_mm": 8.5843,
+      "replant_mm": 7.8769,
+      "rise_mm": 8.3234
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2104,
+      "land_tick": 2107,
+      "confirm_tick": 2109,
+      "peak_gap_mm": 8.9579,
+      "replant_mm": 11.9757,
+      "rise_mm": 8.7096
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2117,
+      "land_tick": 2120,
+      "confirm_tick": 2122,
+      "peak_gap_mm": 7.586,
+      "replant_mm": 6.8756,
+      "rise_mm": 7.5746
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2124,
+      "land_tick": 2127,
+      "confirm_tick": 2129,
+      "peak_gap_mm": 5.9434,
+      "replant_mm": 11.0305,
+      "rise_mm": 5.8416
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2131,
+      "land_tick": 2134,
+      "confirm_tick": 2136,
+      "peak_gap_mm": 6.7119,
+      "replant_mm": 10.7304,
+      "rise_mm": 6.7878
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2131,
+      "land_tick": 2134,
+      "confirm_tick": 2136,
+      "peak_gap_mm": 8.5184,
+      "replant_mm": 8.0897,
+      "rise_mm": 8.5113
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2138,
+      "land_tick": 2141,
+      "confirm_tick": 2143,
+      "peak_gap_mm": 5.3094,
+      "replant_mm": 10.207,
+      "rise_mm": 5.2593
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2138,
+      "land_tick": 2141,
+      "confirm_tick": 2143,
+      "peak_gap_mm": 7.0184,
+      "replant_mm": 10.7816,
+      "rise_mm": 6.8267
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2145,
+      "land_tick": 2148,
+      "confirm_tick": 2150,
+      "peak_gap_mm": 6.3975,
+      "replant_mm": 10.0229,
+      "rise_mm": 6.4494
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2145,
+      "land_tick": 2148,
+      "confirm_tick": 2150,
+      "peak_gap_mm": 9.0614,
+      "replant_mm": 9.7773,
+      "rise_mm": 9.0047
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2152,
+      "land_tick": 2155,
+      "confirm_tick": 2157,
+      "peak_gap_mm": 6.1021,
+      "replant_mm": 9.7971,
+      "rise_mm": 6.0274
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2152,
+      "land_tick": 2155,
+      "confirm_tick": 2157,
+      "peak_gap_mm": 7.1214,
+      "replant_mm": 9.7636,
+      "rise_mm": 6.8941
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2159,
+      "land_tick": 2162,
+      "confirm_tick": 2164,
+      "peak_gap_mm": 8.044,
+      "replant_mm": 9.6941,
+      "rise_mm": 8.0373
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2159,
+      "land_tick": 2162,
+      "confirm_tick": 2164,
+      "peak_gap_mm": 9.7805,
+      "replant_mm": 8.8873,
+      "rise_mm": 9.6245
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2166,
+      "land_tick": 2169,
+      "confirm_tick": 2171,
+      "peak_gap_mm": 6.7515,
+      "replant_mm": 9.2525,
+      "rise_mm": 6.6296
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2173,
+      "land_tick": 2176,
+      "confirm_tick": 2178,
+      "peak_gap_mm": 9.0409,
+      "replant_mm": 10.6446,
+      "rise_mm": 8.9304
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2173,
+      "land_tick": 2176,
+      "confirm_tick": 2178,
+      "peak_gap_mm": 8.7596,
+      "replant_mm": 7.8739,
+      "rise_mm": 8.4935
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2180,
+      "land_tick": 2183,
+      "confirm_tick": 2185,
+      "peak_gap_mm": 6.506,
+      "replant_mm": 9.5514,
+      "rise_mm": 6.295
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2187,
+      "land_tick": 2190,
+      "confirm_tick": 2192,
+      "peak_gap_mm": 8.9238,
+      "replant_mm": 12.3646,
+      "rise_mm": 8.6751
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2200,
+      "land_tick": 2203,
+      "confirm_tick": 2205,
+      "peak_gap_mm": 7.2457,
+      "replant_mm": 8.2613,
+      "rise_mm": 7.2414
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2207,
+      "land_tick": 2210,
+      "confirm_tick": 2212,
+      "peak_gap_mm": 5.8713,
+      "replant_mm": 11.4358,
+      "rise_mm": 5.7673
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2214,
+      "land_tick": 2217,
+      "confirm_tick": 2219,
+      "peak_gap_mm": 6.7977,
+      "replant_mm": 10.4644,
+      "rise_mm": 6.8712
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2214,
+      "land_tick": 2217,
+      "confirm_tick": 2219,
+      "peak_gap_mm": 8.6057,
+      "replant_mm": 7.9186,
+      "rise_mm": 8.5967
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2221,
+      "land_tick": 2224,
+      "confirm_tick": 2226,
+      "peak_gap_mm": 5.3181,
+      "replant_mm": 10.0065,
+      "rise_mm": 5.2683
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2221,
+      "land_tick": 2224,
+      "confirm_tick": 2226,
+      "peak_gap_mm": 6.962,
+      "replant_mm": 10.6966,
+      "rise_mm": 6.7721
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2228,
+      "land_tick": 2231,
+      "confirm_tick": 2233,
+      "peak_gap_mm": 6.3924,
+      "replant_mm": 9.427,
+      "rise_mm": 6.4472
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2228,
+      "land_tick": 2231,
+      "confirm_tick": 2233,
+      "peak_gap_mm": 9.3077,
+      "replant_mm": 9.432,
+      "rise_mm": 9.2449
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2235,
+      "land_tick": 2238,
+      "confirm_tick": 2240,
+      "peak_gap_mm": 6.1308,
+      "replant_mm": 9.2586,
+      "rise_mm": 6.0635
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2235,
+      "land_tick": 2238,
+      "confirm_tick": 2240,
+      "peak_gap_mm": 6.9778,
+      "replant_mm": 8.8191,
+      "rise_mm": 6.7561
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2242,
+      "land_tick": 2245,
+      "confirm_tick": 2247,
+      "peak_gap_mm": 8.0341,
+      "replant_mm": 9.4263,
+      "rise_mm": 8.0301
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2242,
+      "land_tick": 2245,
+      "confirm_tick": 2247,
+      "peak_gap_mm": 9.9397,
+      "replant_mm": 7.8726,
+      "rise_mm": 9.7814
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2249,
+      "land_tick": 2252,
+      "confirm_tick": 2254,
+      "peak_gap_mm": 6.7747,
+      "replant_mm": 9.1151,
+      "rise_mm": 6.6586
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2256,
+      "land_tick": 2259,
+      "confirm_tick": 2261,
+      "peak_gap_mm": 9.0106,
+      "replant_mm": 11.6847,
+      "rise_mm": 8.8963
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2256,
+      "land_tick": 2259,
+      "confirm_tick": 2261,
+      "peak_gap_mm": 8.544,
+      "replant_mm": 8.8885,
+      "rise_mm": 8.2794
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2270,
+      "land_tick": 2273,
+      "confirm_tick": 2275,
+      "peak_gap_mm": 8.9102,
+      "replant_mm": 12.6783,
+      "rise_mm": 8.6569
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2283,
+      "land_tick": 2286,
+      "confirm_tick": 2288,
+      "peak_gap_mm": 7.1965,
+      "replant_mm": 7.408,
+      "rise_mm": 7.1931
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2290,
+      "land_tick": 2293,
+      "confirm_tick": 2295,
+      "peak_gap_mm": 5.8931,
+      "replant_mm": 11.0865,
+      "rise_mm": 5.7843
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2297,
+      "land_tick": 2300,
+      "confirm_tick": 2302,
+      "peak_gap_mm": 6.7595,
+      "replant_mm": 10.2747,
+      "rise_mm": 6.8357
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2297,
+      "land_tick": 2300,
+      "confirm_tick": 2302,
+      "peak_gap_mm": 8.7253,
+      "replant_mm": 7.9614,
+      "rise_mm": 8.7149
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2304,
+      "land_tick": 2307,
+      "confirm_tick": 2309,
+      "peak_gap_mm": 5.341,
+      "replant_mm": 9.9429,
+      "rise_mm": 5.2941
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2304,
+      "land_tick": 2307,
+      "confirm_tick": 2309,
+      "peak_gap_mm": 6.8814,
+      "replant_mm": 10.6979,
+      "rise_mm": 6.6928
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2311,
+      "land_tick": 2314,
+      "confirm_tick": 2316,
+      "peak_gap_mm": 6.3378,
+      "replant_mm": 9.3917,
+      "rise_mm": 6.3915
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2311,
+      "land_tick": 2314,
+      "confirm_tick": 2316,
+      "peak_gap_mm": 9.2471,
+      "replant_mm": 9.0742,
+      "rise_mm": 9.1808
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2318,
+      "land_tick": 2321,
+      "confirm_tick": 2323,
+      "peak_gap_mm": 6.315,
+      "replant_mm": 9.482,
+      "rise_mm": 6.2511
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2318,
+      "land_tick": 2321,
+      "confirm_tick": 2323,
+      "peak_gap_mm": 6.7045,
+      "replant_mm": 8.8653,
+      "rise_mm": 6.4783
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2325,
+      "land_tick": 2328,
+      "confirm_tick": 2330,
+      "peak_gap_mm": 7.8858,
+      "replant_mm": 9.8333,
+      "rise_mm": 7.8774
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2325,
+      "land_tick": 2328,
+      "confirm_tick": 2330,
+      "peak_gap_mm": 9.8346,
+      "replant_mm": 8.3582,
+      "rise_mm": 9.6768
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2332,
+      "land_tick": 2335,
+      "confirm_tick": 2337,
+      "peak_gap_mm": 6.8309,
+      "replant_mm": 9.2624,
+      "rise_mm": 6.7161
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2339,
+      "land_tick": 2342,
+      "confirm_tick": 2344,
+      "peak_gap_mm": 8.855,
+      "replant_mm": 11.7423,
+      "rise_mm": 8.7357
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2339,
+      "land_tick": 2342,
+      "confirm_tick": 2344,
+      "peak_gap_mm": 8.5004,
+      "replant_mm": 9.033,
+      "rise_mm": 8.2356
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2353,
+      "land_tick": 2356,
+      "confirm_tick": 2358,
+      "peak_gap_mm": 8.7263,
+      "replant_mm": 13.2002,
+      "rise_mm": 8.4695
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2366,
+      "land_tick": 2369,
+      "confirm_tick": 2371,
+      "peak_gap_mm": 7.5554,
+      "replant_mm": 6.963,
+      "rise_mm": 7.545
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2373,
+      "land_tick": 2376,
+      "confirm_tick": 2378,
+      "peak_gap_mm": 5.8493,
+      "replant_mm": 10.9687,
+      "rise_mm": 5.7497
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2380,
+      "land_tick": 2383,
+      "confirm_tick": 2385,
+      "peak_gap_mm": 6.648,
+      "replant_mm": 9.7427,
+      "rise_mm": 6.7266
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2380,
+      "land_tick": 2383,
+      "confirm_tick": 2385,
+      "peak_gap_mm": 8.8952,
+      "replant_mm": 7.7338,
+      "rise_mm": 8.8808
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2387,
+      "land_tick": 2390,
+      "confirm_tick": 2392,
+      "peak_gap_mm": 5.5,
+      "replant_mm": 9.4364,
+      "rise_mm": 5.4593
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2387,
+      "land_tick": 2390,
+      "confirm_tick": 2392,
+      "peak_gap_mm": 6.6972,
+      "replant_mm": 9.754,
+      "rise_mm": 6.5003
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2394,
+      "land_tick": 2397,
+      "confirm_tick": 2399,
+      "peak_gap_mm": 6.3253,
+      "replant_mm": 9.898,
+      "rise_mm": 6.3779
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2394,
+      "land_tick": 2397,
+      "confirm_tick": 2399,
+      "peak_gap_mm": 9.158,
+      "replant_mm": 9.3585,
+      "rise_mm": 9.0947
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2401,
+      "land_tick": 2404,
+      "confirm_tick": 2406,
+      "peak_gap_mm": 6.2453,
+      "replant_mm": 9.8385,
+      "rise_mm": 6.1809
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2401,
+      "land_tick": 2404,
+      "confirm_tick": 2406,
+      "peak_gap_mm": 6.682,
+      "replant_mm": 9.4292,
+      "rise_mm": 6.4589
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2408,
+      "land_tick": 2411,
+      "confirm_tick": 2413,
+      "peak_gap_mm": 7.8032,
+      "replant_mm": 10.7668,
+      "rise_mm": 7.7885
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2408,
+      "land_tick": 2411,
+      "confirm_tick": 2413,
+      "peak_gap_mm": 9.7038,
+      "replant_mm": 9.0594,
+      "rise_mm": 9.547
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2415,
+      "land_tick": 2418,
+      "confirm_tick": 2420,
+      "peak_gap_mm": 6.6874,
+      "replant_mm": 9.8426,
+      "rise_mm": 6.5691
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2422,
+      "land_tick": 2425,
+      "confirm_tick": 2427,
+      "peak_gap_mm": 8.8019,
+      "replant_mm": 11.6448,
+      "rise_mm": 8.6797
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2422,
+      "land_tick": 2425,
+      "confirm_tick": 2427,
+      "peak_gap_mm": 8.5848,
+      "replant_mm": 8.8305,
+      "rise_mm": 8.3187
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2436,
+      "land_tick": 2439,
+      "confirm_tick": 2441,
+      "peak_gap_mm": 8.7561,
+      "replant_mm": 12.7233,
+      "rise_mm": 8.5028
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2449,
+      "land_tick": 2452,
+      "confirm_tick": 2454,
+      "peak_gap_mm": 7.986,
+      "replant_mm": 6.7407,
+      "rise_mm": 7.9673
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2456,
+      "land_tick": 2459,
+      "confirm_tick": 2461,
+      "peak_gap_mm": 5.8233,
+      "replant_mm": 10.867,
+      "rise_mm": 5.7302
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2463,
+      "land_tick": 2466,
+      "confirm_tick": 2468,
+      "peak_gap_mm": 6.5651,
+      "replant_mm": 9.8673,
+      "rise_mm": 6.644
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2463,
+      "land_tick": 2466,
+      "confirm_tick": 2468,
+      "peak_gap_mm": 8.9359,
+      "replant_mm": 7.3191,
+      "rise_mm": 8.9173
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2470,
+      "land_tick": 2473,
+      "confirm_tick": 2475,
+      "peak_gap_mm": 5.4894,
+      "replant_mm": 9.4272,
+      "rise_mm": 5.4508
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2470,
+      "land_tick": 2473,
+      "confirm_tick": 2475,
+      "peak_gap_mm": 6.709,
+      "replant_mm": 9.7309,
+      "rise_mm": 6.5137
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2477,
+      "land_tick": 2480,
+      "confirm_tick": 2482,
+      "peak_gap_mm": 6.3385,
+      "replant_mm": 10.1513,
+      "rise_mm": 6.389
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2477,
+      "land_tick": 2480,
+      "confirm_tick": 2482,
+      "peak_gap_mm": 9.0007,
+      "replant_mm": 9.6656,
+      "rise_mm": 8.9397
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2484,
+      "land_tick": 2487,
+      "confirm_tick": 2489,
+      "peak_gap_mm": 6.2257,
+      "replant_mm": 9.7494,
+      "rise_mm": 6.1591
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2484,
+      "land_tick": 2487,
+      "confirm_tick": 2489,
+      "peak_gap_mm": 6.6867,
+      "replant_mm": 9.612,
+      "rise_mm": 6.4596
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2491,
+      "land_tick": 2494,
+      "confirm_tick": 2496,
+      "peak_gap_mm": 7.7899,
+      "replant_mm": 10.8628,
+      "rise_mm": 7.7744
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2491,
+      "land_tick": 2494,
+      "confirm_tick": 2496,
+      "peak_gap_mm": 9.6153,
+      "replant_mm": 8.9947,
+      "rise_mm": 9.4635
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2498,
+      "land_tick": 2501,
+      "confirm_tick": 2503,
+      "peak_gap_mm": 6.6422,
+      "replant_mm": 10.0618,
+      "rise_mm": 6.5221
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2505,
+      "land_tick": 2508,
+      "confirm_tick": 2510,
+      "peak_gap_mm": 8.8064,
+      "replant_mm": 11.3443,
+      "rise_mm": 8.6845
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2505,
+      "land_tick": 2508,
+      "confirm_tick": 2510,
+      "peak_gap_mm": 8.6757,
+      "replant_mm": 8.3213,
+      "rise_mm": 8.4079
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2519,
+      "land_tick": 2522,
+      "confirm_tick": 2524,
+      "peak_gap_mm": 8.7438,
+      "replant_mm": 12.6371,
+      "rise_mm": 8.4924
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2532,
+      "land_tick": 2535,
+      "confirm_tick": 2537,
+      "peak_gap_mm": 7.9483,
+      "replant_mm": 6.9583,
+      "rise_mm": 7.9301
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2539,
+      "land_tick": 2542,
+      "confirm_tick": 2544,
+      "peak_gap_mm": 5.832,
+      "replant_mm": 10.9258,
+      "rise_mm": 5.7388
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2546,
+      "land_tick": 2549,
+      "confirm_tick": 2551,
+      "peak_gap_mm": 6.5853,
+      "replant_mm": 9.9864,
+      "rise_mm": 6.6634
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2546,
+      "land_tick": 2549,
+      "confirm_tick": 2551,
+      "peak_gap_mm": 8.8355,
+      "replant_mm": 7.5252,
+      "rise_mm": 8.8186
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2553,
+      "land_tick": 2556,
+      "confirm_tick": 2558,
+      "peak_gap_mm": 5.3945,
+      "replant_mm": 9.6285,
+      "rise_mm": 5.3542
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2553,
+      "land_tick": 2556,
+      "confirm_tick": 2558,
+      "peak_gap_mm": 6.7324,
+      "replant_mm": 9.8438,
+      "rise_mm": 6.5354
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2560,
+      "land_tick": 2563,
+      "confirm_tick": 2565,
+      "peak_gap_mm": 6.3493,
+      "replant_mm": 10.1093,
+      "rise_mm": 6.3994
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2560,
+      "land_tick": 2563,
+      "confirm_tick": 2565,
+      "peak_gap_mm": 9.0143,
+      "replant_mm": 9.6003,
+      "rise_mm": 8.953
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2567,
+      "land_tick": 2570,
+      "confirm_tick": 2572,
+      "peak_gap_mm": 6.2479,
+      "replant_mm": 9.9751,
+      "rise_mm": 6.1811
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2567,
+      "land_tick": 2570,
+      "confirm_tick": 2572,
+      "peak_gap_mm": 6.6775,
+      "replant_mm": 9.5725,
+      "rise_mm": 6.4504
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2574,
+      "land_tick": 2577,
+      "confirm_tick": 2579,
+      "peak_gap_mm": 7.8525,
+      "replant_mm": 10.5409,
+      "rise_mm": 7.8362
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2574,
+      "land_tick": 2577,
+      "confirm_tick": 2579,
+      "peak_gap_mm": 9.7059,
+      "replant_mm": 8.7778,
+      "rise_mm": 9.5472
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2581,
+      "land_tick": 2584,
+      "confirm_tick": 2586,
+      "peak_gap_mm": 6.6694,
+      "replant_mm": 9.7978,
+      "rise_mm": 6.5514
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2588,
+      "land_tick": 2591,
+      "confirm_tick": 2593,
+      "peak_gap_mm": 8.7591,
+      "replant_mm": 11.4981,
+      "rise_mm": 8.6381
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2588,
+      "land_tick": 2591,
+      "confirm_tick": 2593,
+      "peak_gap_mm": 8.7558,
+      "replant_mm": 8.3812,
+      "rise_mm": 8.4854
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2602,
+      "land_tick": 2605,
+      "confirm_tick": 2607,
+      "peak_gap_mm": 8.7143,
+      "replant_mm": 12.8186,
+      "rise_mm": 8.4625
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2615,
+      "land_tick": 2618,
+      "confirm_tick": 2620,
+      "peak_gap_mm": 7.9413,
+      "replant_mm": 6.9936,
+      "rise_mm": 7.923
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2622,
+      "land_tick": 2625,
+      "confirm_tick": 2627,
+      "peak_gap_mm": 5.8364,
+      "replant_mm": 10.8845,
+      "rise_mm": 5.7431
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2629,
+      "land_tick": 2632,
+      "confirm_tick": 2634,
+      "peak_gap_mm": 6.5887,
+      "replant_mm": 9.8653,
+      "rise_mm": 6.6674
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2629,
+      "land_tick": 2632,
+      "confirm_tick": 2634,
+      "peak_gap_mm": 8.8635,
+      "replant_mm": 7.4092,
+      "rise_mm": 8.8462
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2636,
+      "land_tick": 2639,
+      "confirm_tick": 2641,
+      "peak_gap_mm": 5.4894,
+      "replant_mm": 9.4494,
+      "rise_mm": 5.4498
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2636,
+      "land_tick": 2639,
+      "confirm_tick": 2641,
+      "peak_gap_mm": 6.7261,
+      "replant_mm": 9.7203,
+      "rise_mm": 6.529
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2643,
+      "land_tick": 2646,
+      "confirm_tick": 2648,
+      "peak_gap_mm": 6.3426,
+      "replant_mm": 10.0445,
+      "rise_mm": 6.3936
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2643,
+      "land_tick": 2646,
+      "confirm_tick": 2648,
+      "peak_gap_mm": 9.0273,
+      "replant_mm": 9.5354,
+      "rise_mm": 8.9664
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2650,
+      "land_tick": 2653,
+      "confirm_tick": 2655,
+      "peak_gap_mm": 6.2296,
+      "replant_mm": 9.721,
+      "rise_mm": 6.1632
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2650,
+      "land_tick": 2653,
+      "confirm_tick": 2655,
+      "peak_gap_mm": 6.6892,
+      "replant_mm": 9.5775,
+      "rise_mm": 6.4624
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2657,
+      "land_tick": 2660,
+      "confirm_tick": 2662,
+      "peak_gap_mm": 7.789,
+      "replant_mm": 10.814,
+      "rise_mm": 7.7742
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2657,
+      "land_tick": 2660,
+      "confirm_tick": 2662,
+      "peak_gap_mm": 9.6451,
+      "replant_mm": 8.9037,
+      "rise_mm": 9.4926
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2664,
+      "land_tick": 2667,
+      "confirm_tick": 2669,
+      "peak_gap_mm": 6.6449,
+      "replant_mm": 10.0452,
+      "rise_mm": 6.5252
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2671,
+      "land_tick": 2674,
+      "confirm_tick": 2676,
+      "peak_gap_mm": 8.7872,
+      "replant_mm": 11.442,
+      "rise_mm": 8.6654
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2671,
+      "land_tick": 2674,
+      "confirm_tick": 2676,
+      "peak_gap_mm": 8.6854,
+      "replant_mm": 8.426,
+      "rise_mm": 8.4173
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2685,
+      "land_tick": 2688,
+      "confirm_tick": 2690,
+      "peak_gap_mm": 8.7397,
+      "replant_mm": 12.66,
+      "rise_mm": 8.4883
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2698,
+      "land_tick": 2701,
+      "confirm_tick": 2703,
+      "peak_gap_mm": 7.9568,
+      "replant_mm": 6.9292,
+      "rise_mm": 7.9386
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2705,
+      "land_tick": 2708,
+      "confirm_tick": 2710,
+      "peak_gap_mm": 5.8377,
+      "replant_mm": 10.8955,
+      "rise_mm": 5.7444
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2712,
+      "land_tick": 2715,
+      "confirm_tick": 2717,
+      "peak_gap_mm": 6.5779,
+      "replant_mm": 9.9592,
+      "rise_mm": 6.6564
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2712,
+      "land_tick": 2715,
+      "confirm_tick": 2717,
+      "peak_gap_mm": 8.8552,
+      "replant_mm": 7.4949,
+      "rise_mm": 8.8383
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2719,
+      "land_tick": 2722,
+      "confirm_tick": 2724,
+      "peak_gap_mm": 5.3949,
+      "replant_mm": 9.6233,
+      "rise_mm": 5.3549
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2719,
+      "land_tick": 2722,
+      "confirm_tick": 2724,
+      "peak_gap_mm": 6.7378,
+      "replant_mm": 9.8197,
+      "rise_mm": 6.541
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2726,
+      "land_tick": 2729,
+      "confirm_tick": 2731,
+      "peak_gap_mm": 6.3455,
+      "replant_mm": 10.1279,
+      "rise_mm": 6.3958
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2726,
+      "land_tick": 2729,
+      "confirm_tick": 2731,
+      "peak_gap_mm": 9.0119,
+      "replant_mm": 9.6211,
+      "rise_mm": 8.9507
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2733,
+      "land_tick": 2736,
+      "confirm_tick": 2738,
+      "peak_gap_mm": 6.2486,
+      "replant_mm": 9.9847,
+      "rise_mm": 6.1817
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2733,
+      "land_tick": 2736,
+      "confirm_tick": 2738,
+      "peak_gap_mm": 6.6818,
+      "replant_mm": 9.5766,
+      "rise_mm": 6.4548
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2740,
+      "land_tick": 2743,
+      "confirm_tick": 2745,
+      "peak_gap_mm": 7.8443,
+      "replant_mm": 10.5683,
+      "rise_mm": 7.8281
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2740,
+      "land_tick": 2743,
+      "confirm_tick": 2745,
+      "peak_gap_mm": 9.6966,
+      "replant_mm": 8.8188,
+      "rise_mm": 9.5383
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2747,
+      "land_tick": 2750,
+      "confirm_tick": 2752,
+      "peak_gap_mm": 6.6668,
+      "replant_mm": 9.8217,
+      "rise_mm": 6.5485
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2754,
+      "land_tick": 2757,
+      "confirm_tick": 2759,
+      "peak_gap_mm": 8.7582,
+      "replant_mm": 11.4797,
+      "rise_mm": 8.6373
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2754,
+      "land_tick": 2757,
+      "confirm_tick": 2759,
+      "peak_gap_mm": 8.7555,
+      "replant_mm": 8.3841,
+      "rise_mm": 8.4853
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2768,
+      "land_tick": 2771,
+      "confirm_tick": 2773,
+      "peak_gap_mm": 8.7142,
+      "replant_mm": 12.7904,
+      "rise_mm": 8.4627
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2781,
+      "land_tick": 2784,
+      "confirm_tick": 2786,
+      "peak_gap_mm": 7.949,
+      "replant_mm": 6.9951,
+      "rise_mm": 7.9307
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2788,
+      "land_tick": 2791,
+      "confirm_tick": 2793,
+      "peak_gap_mm": 5.8379,
+      "replant_mm": 10.8836,
+      "rise_mm": 5.7448
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2795,
+      "land_tick": 2798,
+      "confirm_tick": 2800,
+      "peak_gap_mm": 6.585,
+      "replant_mm": 9.8817,
+      "rise_mm": 6.6637
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2795,
+      "land_tick": 2798,
+      "confirm_tick": 2800,
+      "peak_gap_mm": 8.8611,
+      "replant_mm": 7.4339,
+      "rise_mm": 8.844
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2802,
+      "land_tick": 2805,
+      "confirm_tick": 2807,
+      "peak_gap_mm": 5.4888,
+      "replant_mm": 9.4674,
+      "rise_mm": 5.4491
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2802,
+      "land_tick": 2805,
+      "confirm_tick": 2807,
+      "peak_gap_mm": 6.7268,
+      "replant_mm": 9.7261,
+      "rise_mm": 6.5296
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2809,
+      "land_tick": 2812,
+      "confirm_tick": 2814,
+      "peak_gap_mm": 6.341,
+      "replant_mm": 10.0494,
+      "rise_mm": 6.392
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2809,
+      "land_tick": 2812,
+      "confirm_tick": 2814,
+      "peak_gap_mm": 9.0228,
+      "replant_mm": 9.5475,
+      "rise_mm": 8.962
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2816,
+      "land_tick": 2819,
+      "confirm_tick": 2821,
+      "peak_gap_mm": 6.231,
+      "replant_mm": 9.7244,
+      "rise_mm": 6.1645
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2816,
+      "land_tick": 2819,
+      "confirm_tick": 2821,
+      "peak_gap_mm": 6.6912,
+      "replant_mm": 9.5756,
+      "rise_mm": 6.4642
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2823,
+      "land_tick": 2826,
+      "confirm_tick": 2828,
+      "peak_gap_mm": 7.7892,
+      "replant_mm": 10.7936,
+      "rise_mm": 7.7745
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2823,
+      "land_tick": 2826,
+      "confirm_tick": 2828,
+      "peak_gap_mm": 9.6436,
+      "replant_mm": 8.8935,
+      "rise_mm": 9.4911
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2830,
+      "land_tick": 2833,
+      "confirm_tick": 2835,
+      "peak_gap_mm": 6.6471,
+      "replant_mm": 10.0397,
+      "rise_mm": 6.5274
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2837,
+      "land_tick": 2840,
+      "confirm_tick": 2842,
+      "peak_gap_mm": 8.7867,
+      "replant_mm": 11.4321,
+      "rise_mm": 8.6651
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2837,
+      "land_tick": 2840,
+      "confirm_tick": 2842,
+      "peak_gap_mm": 8.6878,
+      "replant_mm": 8.4204,
+      "rise_mm": 8.4198
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2851,
+      "land_tick": 2854,
+      "confirm_tick": 2856,
+      "peak_gap_mm": 8.7379,
+      "replant_mm": 12.6675,
+      "rise_mm": 8.4866
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2864,
+      "land_tick": 2867,
+      "confirm_tick": 2869,
+      "peak_gap_mm": 7.9525,
+      "replant_mm": 6.9428,
+      "rise_mm": 7.9344
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2871,
+      "land_tick": 2874,
+      "confirm_tick": 2876,
+      "peak_gap_mm": 5.8369,
+      "replant_mm": 10.8986,
+      "rise_mm": 5.7435
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2878,
+      "land_tick": 2881,
+      "confirm_tick": 2883,
+      "peak_gap_mm": 6.5782,
+      "replant_mm": 9.9588,
+      "rise_mm": 6.6567
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2878,
+      "land_tick": 2881,
+      "confirm_tick": 2883,
+      "peak_gap_mm": 8.854,
+      "replant_mm": 7.4958,
+      "rise_mm": 8.8371
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2885,
+      "land_tick": 2888,
+      "confirm_tick": 2890,
+      "peak_gap_mm": 5.3949,
+      "replant_mm": 9.6262,
+      "rise_mm": 5.3548
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2885,
+      "land_tick": 2888,
+      "confirm_tick": 2890,
+      "peak_gap_mm": 6.7381,
+      "replant_mm": 9.8172,
+      "rise_mm": 6.5413
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2892,
+      "land_tick": 2895,
+      "confirm_tick": 2897,
+      "peak_gap_mm": 6.3446,
+      "replant_mm": 10.1211,
+      "rise_mm": 6.3949
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2892,
+      "land_tick": 2895,
+      "confirm_tick": 2897,
+      "peak_gap_mm": 9.0127,
+      "replant_mm": 9.6132,
+      "rise_mm": 8.9515
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2899,
+      "land_tick": 2902,
+      "confirm_tick": 2904,
+      "peak_gap_mm": 6.2497,
+      "replant_mm": 9.9812,
+      "rise_mm": 6.1827
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2899,
+      "land_tick": 2902,
+      "confirm_tick": 2904,
+      "peak_gap_mm": 6.6833,
+      "replant_mm": 9.5694,
+      "rise_mm": 6.4563
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2906,
+      "land_tick": 2909,
+      "confirm_tick": 2911,
+      "peak_gap_mm": 7.843,
+      "replant_mm": 10.5628,
+      "rise_mm": 7.8268
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2906,
+      "land_tick": 2909,
+      "confirm_tick": 2911,
+      "peak_gap_mm": 9.6958,
+      "replant_mm": 8.8173,
+      "rise_mm": 9.5375
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2913,
+      "land_tick": 2916,
+      "confirm_tick": 2918,
+      "peak_gap_mm": 6.6676,
+      "replant_mm": 9.8221,
+      "rise_mm": 6.5493
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2920,
+      "land_tick": 2923,
+      "confirm_tick": 2925,
+      "peak_gap_mm": 8.7579,
+      "replant_mm": 11.4832,
+      "rise_mm": 8.6369
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2920,
+      "land_tick": 2923,
+      "confirm_tick": 2925,
+      "peak_gap_mm": 8.753,
+      "replant_mm": 8.3956,
+      "rise_mm": 8.483
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2934,
+      "land_tick": 2937,
+      "confirm_tick": 2939,
+      "peak_gap_mm": 8.7137,
+      "replant_mm": 12.7922,
+      "rise_mm": 8.4622
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2947,
+      "land_tick": 2950,
+      "confirm_tick": 2952,
+      "peak_gap_mm": 7.9497,
+      "replant_mm": 6.9929,
+      "rise_mm": 7.9314
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2954,
+      "land_tick": 2957,
+      "confirm_tick": 2959,
+      "peak_gap_mm": 5.8374,
+      "replant_mm": 10.8816,
+      "rise_mm": 5.7443
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2961,
+      "land_tick": 2964,
+      "confirm_tick": 2966,
+      "peak_gap_mm": 6.5842,
+      "replant_mm": 9.8804,
+      "rise_mm": 6.663
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2961,
+      "land_tick": 2964,
+      "confirm_tick": 2966,
+      "peak_gap_mm": 8.8622,
+      "replant_mm": 7.4321,
+      "rise_mm": 8.8451
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2968,
+      "land_tick": 2971,
+      "confirm_tick": 2973,
+      "peak_gap_mm": 5.4889,
+      "replant_mm": 9.4675,
+      "rise_mm": 5.4493
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2968,
+      "land_tick": 2971,
+      "confirm_tick": 2973,
+      "peak_gap_mm": 6.7271,
+      "replant_mm": 9.7228,
+      "rise_mm": 6.53
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2975,
+      "land_tick": 2978,
+      "confirm_tick": 2980,
+      "peak_gap_mm": 6.3405,
+      "replant_mm": 10.0498,
+      "rise_mm": 6.3916
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2975,
+      "land_tick": 2978,
+      "confirm_tick": 2980,
+      "peak_gap_mm": 9.0211,
+      "replant_mm": 9.5502,
+      "rise_mm": 8.9603
+    },
+    {
+      "leg": "FL",
+      "lift_tick": 2982,
+      "land_tick": 2985,
+      "confirm_tick": 2987,
+      "peak_gap_mm": 6.2316,
+      "replant_mm": 9.7249,
+      "rise_mm": 6.165
+    },
+    {
+      "leg": "RR",
+      "lift_tick": 2982,
+      "land_tick": 2985,
+      "confirm_tick": 2987,
+      "peak_gap_mm": 6.6922,
+      "replant_mm": 9.5731,
+      "rise_mm": 6.4652
+    },
+    {
+      "leg": "FR",
+      "lift_tick": 2989,
+      "land_tick": 2992,
+      "confirm_tick": 2994,
+      "peak_gap_mm": 7.7883,
+      "replant_mm": 10.7936,
+      "rise_mm": 7.7737
+    },
+    {
+      "leg": "RL",
+      "lift_tick": 2989,
+      "land_tick": 2992,
+      "confirm_tick": 2994,
+      "peak_gap_mm": 9.6412,
+      "replant_mm": 8.8978,
+      "rise_mm": 9.4889
+    }
+  ],
+  "exchange_confirm_ticks": [
+    234,
+    248,
+    317,
+    331,
+    400,
+    414,
+    483,
+    566,
+    580,
+    649,
+    663,
+    732,
+    746,
+    815,
+    898,
+    912,
+    981,
+    995,
+    1064,
+    1078,
+    1147,
+    1161,
+    1230,
+    1313,
+    1327,
+    1396,
+    1410,
+    1479,
+    1493,
+    1562,
+    1576,
+    1645,
+    1728,
+    1742,
+    1811,
+    1825,
+    1894,
+    1908,
+    1977,
+    1991,
+    2060,
+    2143,
+    2157,
+    2226,
+    2240,
+    2309,
+    2323,
+    2392,
+    2406,
+    2475,
+    2489,
+    2558,
+    2572,
+    2641,
+    2655,
+    2724,
+    2738,
+    2807,
+    2821,
+    2890,
+    2904,
+    2973,
+    2987
+  ],
+  "criteria": {
+    "leg_order": [
+      "FR",
+      "FL",
+      "RR",
+      "RL"
+    ],
+    "sample_hz": 50,
+    "target_speed_m_s": 0.04,
+    "window_s": 15,
+    "min_loaded_n_exclusive": 1,
+    "min_rise_mm": 5,
+    "min_stable_samples": 3,
+    "min_unloaded_samples": 3,
+    "min_gap_mm": 3,
+    "min_consecutive_clear_samples": 2,
+    "min_replant_mm": 5,
+    "min_landings_per_leg_hz": 0.35,
+    "min_exchanges_per_15_s": 4,
+    "max_ground_slip_ratio": 0.1,
+    "max_mean_stance_slip_mm_s": 20.0,
+    "min_forward_fraction": 0.6,
+    "measured_contact": true,
+    "checked_floor": true,
+    "scope": "50 Hz interval estimates. No per-substep slip measurement. Events assigned once at confirmation, including across window boundaries."
+  }
+}

@@ -1,0 +1,7182 @@
+{
+  "summary": {
+    "success": 128,
+    "minute": 128,
+    "strict": 128,
+    "geometry": 128,
+    "n": 128,
+    "both": 128,
+    "first": 826000,
+    "sha256": "648f9c8e0ef6a6d05633e5722bea909bda3b8f9bee36c7f4c686d88c1b35b7fd"
+  },
+  "trials": [
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.281977713044784,
+      "full_body_dx": 2.2866177747641103,
+      "seed": 826000,
+      "init": [
+        -0.0009881688747555017,
+        0.019623074680566788
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.698739039313126,
+      "dy": 0.03304623188298177,
+      "geometry": true,
+      "geom_ex": 63,
+      "geom_min_win": 13,
+      "ground_slip": 0.002085,
+      "avg_foot_slip": 6.137267,
+      "gap_mm": 7.1746,
+      "shift_mm": 9.7351,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 101,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 13.52257,
+      "steps": 30000,
+      "pose_sha256": "54a1e9170412df31f98b3db4be3eb66140d7b59c0f537fafb885f728cba4bd5c"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2826769380654772,
+      "full_body_dx": 2.288224852738213,
+      "seed": 826001,
+      "init": [
+        0.006981796119362116,
+        0.011216199025511742
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6949844940999,
+      "dy": 0.035501763408800555,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 13,
+      "ground_slip": 0.002084,
+      "avg_foot_slip": 6.178598,
+      "gap_mm": 7.1962,
+      "shift_mm": 9.7311,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 104,
+        "RR": 102,
+        "RL": 173
+      },
+      "max_offset_mm": 11.7679,
+      "steps": 30000,
+      "pose_sha256": "7b72b53d0f4441883b9918bfc3871568bbfb1b24971891b951b3761bfa2d2f8e"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.282955639964327,
+      "full_body_dx": 2.287598755690484,
+      "seed": 826002,
+      "init": [
+        -0.004494648426771164,
+        0.011412731371819973
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.698556751471308,
+      "dy": 0.033661916340258786,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 13,
+      "ground_slip": 0.002087,
+      "avg_foot_slip": 6.118658,
+      "gap_mm": 7.07875,
+      "shift_mm": 9.7266,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 103,
+        "RL": 174
+      },
+      "max_offset_mm": 12.732904,
+      "steps": 30000,
+      "pose_sha256": "cd0781bfd73f940a3e2db7302a1386c946cdebb3d438e02ec16fb0de2e72742e"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.286520917020347,
+      "full_body_dx": 2.2912134587804696,
+      "seed": 826003,
+      "init": [
+        0.015889309346675873,
+        -0.015822093933820724
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.704410681783566,
+      "dy": 0.03453968866150703,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002057,
+      "avg_foot_slip": 6.213363,
+      "gap_mm": 7.1098,
+      "shift_mm": 9.7368,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 175,
+        "FL": 102,
+        "RR": 104,
+        "RL": 173
+      },
+      "max_offset_mm": 12.916715,
+      "steps": 30000,
+      "pose_sha256": "9489b9e84264f9ab2a6681f97a3ed255f4b8c93e4bd524eda97e2c75395de29c"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2838312487668486,
+      "full_body_dx": 2.28859352191282,
+      "seed": 826004,
+      "init": [
+        0.007697181776165962,
+        0.00596433412283659
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7046010936676743,
+      "dy": 0.03658821654555878,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002083,
+      "avg_foot_slip": 6.130682,
+      "gap_mm": 7.17945,
+      "shift_mm": 9.72845,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 104,
+        "RR": 103,
+        "RL": 173
+      },
+      "max_offset_mm": 11.436886,
+      "steps": 30000,
+      "pose_sha256": "f1377d89a86f20b405b200bde61fd39ca35ce9e7f4662ba0632d0d021eae4fd2"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2833024057415203,
+      "full_body_dx": 2.288058149616172,
+      "seed": 826005,
+      "init": [
+        0.011796538718044758,
+        0.016740312799811363
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6980898727328664,
+      "dy": 0.031230128633481236,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 13,
+      "ground_slip": 0.002078,
+      "avg_foot_slip": 6.144076,
+      "gap_mm": 7.1556,
+      "shift_mm": 9.7265,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 101,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 11.893771,
+      "steps": 30000,
+      "pose_sha256": "ed9f1a632edf56bec42f5d43a8b92e2e5324c96e2ba6bfb16538bb7b318a9651"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.283713827948909,
+      "full_body_dx": 2.28847907470443,
+      "seed": 826006,
+      "init": [
+        -0.000422114972025156,
+        0.009510185569524765
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6961312439160365,
+      "dy": 0.034512029131583515,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 13,
+      "ground_slip": 0.002087,
+      "avg_foot_slip": 6.100941,
+      "gap_mm": 7.2632,
+      "shift_mm": 9.731,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 102,
+        "RR": 102,
+        "RL": 173
+      },
+      "max_offset_mm": 12.482961,
+      "steps": 30000,
+      "pose_sha256": "384c3277a92b1f42b902cec8cd05ff8a236fd3f5c18561a5de64089612435731"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.281187374031779,
+      "full_body_dx": 2.2858687852591357,
+      "seed": 826007,
+      "init": [
+        0.02093271166086197,
+        0.019056562334299088
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.701154550534741,
+      "dy": 0.03496685276053349,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 14,
+      "ground_slip": 0.002068,
+      "avg_foot_slip": 6.047895,
+      "gap_mm": 7.0604,
+      "shift_mm": 9.7585,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 104,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 13.756177,
+      "steps": 30000,
+      "pose_sha256": "a1769a8a045bd3a2c6ea3f3dc5a23f6dbb3579d321977855d28eeb56f2a59812"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2831943137509096,
+      "full_body_dx": 2.2879543974157897,
+      "seed": 826008,
+      "init": [
+        -0.012950435280799866,
+        0.005362487398087978
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7000189302313644,
+      "dy": 0.035707611045907084,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002089,
+      "avg_foot_slip": 6.072966,
+      "gap_mm": 7.129,
+      "shift_mm": 9.7278,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 103,
+        "RL": 173
+      },
+      "max_offset_mm": 12.77305,
+      "steps": 30000,
+      "pose_sha256": "13c68af037ccab97335494e269d679d90bdd7d3abfa7922662d15124f703e09e"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2829062664523816,
+      "full_body_dx": 2.2881474102829285,
+      "seed": 826009,
+      "init": [
+        0.02368510514497757,
+        0.024238381534814835
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.699807463362033,
+      "dy": 0.03187534223160396,
+      "geometry": true,
+      "geom_ex": 63,
+      "geom_min_win": 13,
+      "ground_slip": 0.002069,
+      "avg_foot_slip": 6.090035,
+      "gap_mm": 7.151,
+      "shift_mm": 9.75025,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 175,
+        "FL": 104,
+        "RR": 101,
+        "RL": 174
+      },
+      "max_offset_mm": 14.775426,
+      "steps": 30000,
+      "pose_sha256": "0048f2974203fbbe83dac8bc3c3bf3b823d5ea7b994f0d2368033af989d75309"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2835232288405045,
+      "full_body_dx": 2.28828510135454,
+      "seed": 826010,
+      "init": [
+        -0.01598326675593853,
+        -0.003083714982494712
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.702542719557594,
+      "dy": 0.036450243971007885,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 13,
+      "ground_slip": 0.002085,
+      "avg_foot_slip": 6.125409,
+      "gap_mm": 7.111,
+      "shift_mm": 9.7341,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 104,
+        "RR": 104,
+        "RL": 173
+      },
+      "max_offset_mm": 13.422038,
+      "steps": 30000,
+      "pose_sha256": "93e80f3c3ae70fb9c8bc38ee4429f52d790a5debb0992445a65d975569cf5221"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 70,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2857253545880405,
+      "full_body_dx": 2.290420212483749,
+      "seed": 826011,
+      "init": [
+        -0.016165386885404587,
+        -0.014513683505356312
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.707299577031661,
+      "dy": 0.03718896145209193,
+      "geometry": true,
+      "geom_ex": 69,
+      "geom_min_win": 15,
+      "ground_slip": 0.002075,
+      "avg_foot_slip": 6.206849,
+      "gap_mm": 7.1602,
+      "shift_mm": 9.7462,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 175,
+        "FL": 104,
+        "RR": 106,
+        "RL": 172
+      },
+      "max_offset_mm": 16.056126,
+      "steps": 30000,
+      "pose_sha256": "f5437dea777548e5636bed2ddf1f62cb5386f4b12d7e8fdb78305862fab80225"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 70,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2849017769378905,
+      "full_body_dx": 2.2895966239963017,
+      "seed": 826012,
+      "init": [
+        0.002832838101312518,
+        -0.007670904044061899
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.704834963924434,
+      "dy": 0.03752519847742052,
+      "geometry": true,
+      "geom_ex": 69,
+      "geom_min_win": 15,
+      "ground_slip": 0.002079,
+      "avg_foot_slip": 6.074667,
+      "gap_mm": 7.1203,
+      "shift_mm": 9.7179,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 102,
+        "RR": 105,
+        "RL": 172
+      },
+      "max_offset_mm": 11.716648,
+      "steps": 30000,
+      "pose_sha256": "4bb7562f0876d493eab10c50d1ce05bc06857836610ca2a53f5ec36bf1f4ac8f"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2803572983247142,
+      "full_body_dx": 2.2849424896543225,
+      "seed": 826013,
+      "init": [
+        -0.011251440271735191,
+        0.019924847409129143
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7079178343525143,
+      "dy": 0.03561685068421755,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 14,
+      "ground_slip": 0.002087,
+      "avg_foot_slip": 6.049125,
+      "gap_mm": 7.05175,
+      "shift_mm": 9.75595,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 106,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 16.927254,
+      "steps": 30000,
+      "pose_sha256": "a337c703725cd68182fd79ed8746b1f672e4c242bd9f9f215ddce7f3a080a257"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.283290806795431,
+      "full_body_dx": 2.2879323287551356,
+      "seed": 826014,
+      "init": [
+        0.022432418540120125,
+        0.017180928960442543
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.694946525552931,
+      "dy": 0.03396183295665102,
+      "geometry": true,
+      "geom_ex": 63,
+      "geom_min_win": 13,
+      "ground_slip": 0.002069,
+      "avg_foot_slip": 6.191887,
+      "gap_mm": 7.17925,
+      "shift_mm": 9.7311,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 173,
+        "FL": 102,
+        "RR": 102,
+        "RL": 173
+      },
+      "max_offset_mm": 14.070479,
+      "steps": 30000,
+      "pose_sha256": "785d499be4c6dc71b4101321c6736e1205eda66ae752b2c29cedf7d524fd0a59"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.285152972599991,
+      "full_body_dx": 2.289912259815778,
+      "seed": 826015,
+      "init": [
+        0.019221574068069458,
+        0.009107189252972603
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.696637593597941,
+      "dy": 0.034262414164050264,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 13,
+      "ground_slip": 0.002075,
+      "avg_foot_slip": 6.139138,
+      "gap_mm": 7.15985,
+      "shift_mm": 9.73195,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 104,
+        "RR": 103,
+        "RL": 173
+      },
+      "max_offset_mm": 13.695184,
+      "steps": 30000,
+      "pose_sha256": "8bd16c0184105c32b13b262da96b8156ec6d1eac7af6b55563f5f95f2b04b2b7"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.281965141544249,
+      "full_body_dx": 2.286605573795331,
+      "seed": 826016,
+      "init": [
+        -0.005193617194890976,
+        0.019530484452843666
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.699794869104479,
+      "dy": 0.03355415349630054,
+      "geometry": true,
+      "geom_ex": 63,
+      "geom_min_win": 13,
+      "ground_slip": 0.002087,
+      "avg_foot_slip": 6.137118,
+      "gap_mm": 7.1768,
+      "shift_mm": 9.729,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 101,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 14.68884,
+      "steps": 30000,
+      "pose_sha256": "c134e4c421ff8ef0b96ae9486eb1a55759099a2baf72251f592ee4d04ced3a4b"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.278514131359475,
+      "full_body_dx": 2.2838948348655888,
+      "seed": 826017,
+      "init": [
+        -0.014225143007934093,
+        0.0212685726583004
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.673996315455278,
+      "dy": 0.03663710510702673,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 14,
+      "ground_slip": 0.002086,
+      "avg_foot_slip": 5.958057,
+      "gap_mm": 7.10015,
+      "shift_mm": 9.7701,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 175,
+        "FL": 103,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 18.54743,
+      "steps": 30000,
+      "pose_sha256": "29890b2a7ae1342dbbfa786421b97ab4c6db5698ee8913f44a1fe29a51bc4bb5"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.282050542209883,
+      "full_body_dx": 2.287299853319129,
+      "seed": 826018,
+      "init": [
+        -0.023806020617485046,
+        0.003314185654744506
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6922113802696424,
+      "dy": 0.038220086680812795,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 15,
+      "ground_slip": 0.002087,
+      "avg_foot_slip": 6.120773,
+      "gap_mm": 7.1198,
+      "shift_mm": 9.732,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 173,
+        "FL": 104,
+        "RR": 103,
+        "RL": 173
+      },
+      "max_offset_mm": 18.055947,
+      "steps": 30000,
+      "pose_sha256": "66ae7fd95a65f74b06613c18343e13429c56012cb04634d1282256798196f93c"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 70,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2866006168041895,
+      "full_body_dx": 2.2912958118836753,
+      "seed": 826019,
+      "init": [
+        0.011007340624928474,
+        -0.0155618442222476
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7102527570691577,
+      "dy": 0.037691467856720194,
+      "geometry": true,
+      "geom_ex": 69,
+      "geom_min_win": 15,
+      "ground_slip": 0.002062,
+      "avg_foot_slip": 6.194241,
+      "gap_mm": 7.1521,
+      "shift_mm": 9.7183,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 175,
+        "FL": 104,
+        "RR": 106,
+        "RL": 172
+      },
+      "max_offset_mm": 12.729122,
+      "steps": 30000,
+      "pose_sha256": "065aeffccf14ec739723f160170b31d8e7230297da75ad5b6adf0378831a3130"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 70,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.285955750625889,
+      "full_body_dx": 2.2906500570687363,
+      "seed": 826020,
+      "init": [
+        -0.011134056374430656,
+        -0.015635838732123375
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7001090796929637,
+      "dy": 0.036478335204273425,
+      "geometry": true,
+      "geom_ex": 69,
+      "geom_min_win": 15,
+      "ground_slip": 0.002073,
+      "avg_foot_slip": 6.217705,
+      "gap_mm": 7.17645,
+      "shift_mm": 9.72555,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 175,
+        "FL": 103,
+        "RR": 106,
+        "RL": 172
+      },
+      "max_offset_mm": 15.533016,
+      "steps": 30000,
+      "pose_sha256": "c3a3fdd0027467f1f035c1e4095888603b59eb418e13ff4a4652abb62f429811"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2864922190486716,
+      "full_body_dx": 2.2911364089520396,
+      "seed": 826021,
+      "init": [
+        0.004058547783643007,
+        -0.012572258710861206
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.697566950783728,
+      "dy": 0.03392374886435504,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002072,
+      "avg_foot_slip": 6.184011,
+      "gap_mm": 7.0914,
+      "shift_mm": 9.74255,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 175,
+        "FL": 102,
+        "RR": 104,
+        "RL": 173
+      },
+      "max_offset_mm": 12.583916,
+      "steps": 30000,
+      "pose_sha256": "87d226653c2093db4568f82bf7e3a54811bcd2a1e3e80fef6dcd6398480c71bb"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2841597507032017,
+      "full_body_dx": 2.2889218960749114,
+      "seed": 826022,
+      "init": [
+        0.0035656176041811705,
+        -0.0023401095531880856
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.70486527229961,
+      "dy": 0.03627335467930129,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002086,
+      "avg_foot_slip": 6.148587,
+      "gap_mm": 7.09755,
+      "shift_mm": 9.72625,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 104,
+        "RR": 104,
+        "RL": 172
+      },
+      "max_offset_mm": 11.508892,
+      "steps": 30000,
+      "pose_sha256": "0f731641bb28bee35dce512230ce78364ea2e64655b1ffae00a2cbcf40c6fc71"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 70,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.285828783706215,
+      "full_body_dx": 2.290523439211637,
+      "seed": 826023,
+      "init": [
+        -0.0010369166266173124,
+        -0.01134855393320322
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7004963942905515,
+      "dy": 0.03684364228262179,
+      "geometry": true,
+      "geom_ex": 69,
+      "geom_min_win": 15,
+      "ground_slip": 0.002076,
+      "avg_foot_slip": 6.111501,
+      "gap_mm": 7.1021,
+      "shift_mm": 9.7251,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 173,
+        "FL": 103,
+        "RR": 106,
+        "RL": 172
+      },
+      "max_offset_mm": 13.247794,
+      "steps": 30000,
+      "pose_sha256": "8b5f6bf7499ebce5ad5278d4f716d46170a57b26ca959bf5986cd0c540282c9c"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 70,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.285496518953737,
+      "full_body_dx": 2.2902576297123995,
+      "seed": 826024,
+      "init": [
+        -0.00787799246609211,
+        -0.009545977227389812
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.702183486473481,
+      "dy": 0.036753976693147374,
+      "geometry": true,
+      "geom_ex": 69,
+      "geom_min_win": 15,
+      "ground_slip": 0.00208,
+      "avg_foot_slip": 6.17341,
+      "gap_mm": 6.9924,
+      "shift_mm": 9.7417,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 173,
+        "FL": 103,
+        "RR": 106,
+        "RL": 173
+      },
+      "max_offset_mm": 13.380825,
+      "steps": 30000,
+      "pose_sha256": "ee9b2a7bc8f0b4e1bd28f44d59689d588596dbba5f2e8817163a9c0e8dad5ae2"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2834316706390902,
+      "full_body_dx": 2.2880758930982035,
+      "seed": 826025,
+      "init": [
+        -0.01460970938205719,
+        0.005045078229159117
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6986529934940413,
+      "dy": 0.03454243418993902,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 13,
+      "ground_slip": 0.002088,
+      "avg_foot_slip": 6.07986,
+      "gap_mm": 7.15395,
+      "shift_mm": 9.72935,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 102,
+        "RL": 173
+      },
+      "max_offset_mm": 13.531329,
+      "steps": 30000,
+      "pose_sha256": "a3dd96bdb0e0489bc0c94e79b1a0b738604da3370a92e9ba1310eaa8de0c8e43"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 70,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.283892382454937,
+      "full_body_dx": 2.2885235758987985,
+      "seed": 826026,
+      "init": [
+        0.018633702769875526,
+        -0.006441659759730101
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7477154766272323,
+      "dy": 0.04106045797667518,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 15,
+      "ground_slip": 0.002066,
+      "avg_foot_slip": 6.056441,
+      "gap_mm": 7.1656,
+      "shift_mm": 9.7382,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 106,
+        "RR": 105,
+        "RL": 172
+      },
+      "max_offset_mm": 14.234231,
+      "steps": 30000,
+      "pose_sha256": "f928fecc36539b447a49ca15af3ffea33035572650424447b72b0db91f353fbc"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.284202941678573,
+      "full_body_dx": 2.288849583703591,
+      "seed": 826027,
+      "init": [
+        0.0002733184664975852,
+        0.006324620917439461
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6973064694944244,
+      "dy": 0.037283003795176885,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 13,
+      "ground_slip": 0.002087,
+      "avg_foot_slip": 6.134761,
+      "gap_mm": 7.1459,
+      "shift_mm": 9.7321,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 103,
+        "RL": 173
+      },
+      "max_offset_mm": 11.802507,
+      "steps": 30000,
+      "pose_sha256": "2da5adf41403a6588470072ae7320c2fb1cb6145f1b6bbd5bf9fa541d2634601"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.283716977397508,
+      "full_body_dx": 2.288480906798136,
+      "seed": 826028,
+      "init": [
+        0.008607035502791405,
+        0.012728771194815636
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.693992842824715,
+      "dy": 0.03457091270138618,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 14,
+      "ground_slip": 0.002082,
+      "avg_foot_slip": 6.138611,
+      "gap_mm": 7.1794,
+      "shift_mm": 9.731,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 102,
+        "RR": 102,
+        "RL": 173
+      },
+      "max_offset_mm": 11.851604,
+      "steps": 30000,
+      "pose_sha256": "9e500fbcd91715ff1144de251a103c91a3713cc98d064f1efb41ebc5e55afa85"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.283905448967886,
+      "full_body_dx": 2.28866734615563,
+      "seed": 826029,
+      "init": [
+        -0.02435680478811264,
+        -0.0004396494186948985
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.703263712381038,
+      "dy": 0.036140588721465826,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002086,
+      "avg_foot_slip": 6.124704,
+      "gap_mm": 7.03615,
+      "shift_mm": 9.72735,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 104,
+        "RR": 105,
+        "RL": 173
+      },
+      "max_offset_mm": 17.951945,
+      "steps": 30000,
+      "pose_sha256": "f1929ed9d4a50a356019b31211fcbaa847b1f92109220592010b9cce6cbc7f6e"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 70,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2853336248677607,
+      "full_body_dx": 2.290097187078411,
+      "seed": 826030,
+      "init": [
+        -0.017629271373152733,
+        -0.011202706955373287
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7066480063436202,
+      "dy": 0.037184256554971894,
+      "geometry": true,
+      "geom_ex": 69,
+      "geom_min_win": 15,
+      "ground_slip": 0.002079,
+      "avg_foot_slip": 6.155535,
+      "gap_mm": 7.1194,
+      "shift_mm": 9.7466,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 175,
+        "FL": 104,
+        "RR": 106,
+        "RL": 172
+      },
+      "max_offset_mm": 15.611186,
+      "steps": 30000,
+      "pose_sha256": "c9b8418ee28a0905f212c27e242902195957cb2249a7cee0812cbbbb92aa100f"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2881170189699636,
+      "full_body_dx": 2.2928107194763796,
+      "seed": 826031,
+      "init": [
+        0.013793163001537323,
+        -0.022390179336071014
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.699333335718843,
+      "dy": 0.0354800911808035,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002051,
+      "avg_foot_slip": 6.216773,
+      "gap_mm": 7.16325,
+      "shift_mm": 9.7744,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 102,
+        "RR": 105,
+        "RL": 173
+      },
+      "max_offset_mm": 14.350947,
+      "steps": 30000,
+      "pose_sha256": "1157cfe1ec96bfaafac001facd62c8efc9de73930deb3e83901311c3e7b8b95c"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2882591960588337,
+      "full_body_dx": 2.2930191542373515,
+      "seed": 826032,
+      "init": [
+        0.019833441823720932,
+        -0.01878327690064907
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7033782306962997,
+      "dy": 0.03564880178750882,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002051,
+      "avg_foot_slip": 6.186396,
+      "gap_mm": 7.1664,
+      "shift_mm": 9.7409,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 105,
+        "RL": 173
+      },
+      "max_offset_mm": 13.436749,
+      "steps": 30000,
+      "pose_sha256": "a15b60bc9e5ff9d1e2eccb8eed1c836fcff3284cb8c9ab25c75f2e040d71c45e"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2827508968339476,
+      "full_body_dx": 2.2882981012342345,
+      "seed": 826033,
+      "init": [
+        0.00944354385137558,
+        0.010794813744723797
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6953357781390705,
+      "dy": 0.03475423459985236,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 13,
+      "ground_slip": 0.002082,
+      "avg_foot_slip": 6.172196,
+      "gap_mm": 7.196,
+      "shift_mm": 9.7296,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 104,
+        "RR": 102,
+        "RL": 173
+      },
+      "max_offset_mm": 11.635285,
+      "steps": 30000,
+      "pose_sha256": "76debb7b1c8c234ecd230b89d69da411bdea492dcf78a8b9cc8d705465badcbb"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2819938946003684,
+      "full_body_dx": 2.2875149663102983,
+      "seed": 826034,
+      "init": [
+        0.0032537858933210373,
+        -0.010359210893511772
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7473188711182255,
+      "dy": 0.0374390959788675,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 14,
+      "ground_slip": 0.002074,
+      "avg_foot_slip": 6.077162,
+      "gap_mm": 7.1155,
+      "shift_mm": 9.75315,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 175,
+        "FL": 105,
+        "RR": 104,
+        "RL": 172
+      },
+      "max_offset_mm": 12.143074,
+      "steps": 30000,
+      "pose_sha256": "70707bf4280bc2e80c037cce444ec4bf3a648e6108afc334675ed4dfe2bf7d11"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.288098716761479,
+      "full_body_dx": 2.2927925480937166,
+      "seed": 826035,
+      "init": [
+        0.020043566823005676,
+        -0.023402810096740723
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.703037755086814,
+      "dy": 0.03594165198723977,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 13,
+      "ground_slip": 0.00205,
+      "avg_foot_slip": 6.171035,
+      "gap_mm": 7.16305,
+      "shift_mm": 9.7227,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 102,
+        "RR": 105,
+        "RL": 173
+      },
+      "max_offset_mm": 13.942431,
+      "steps": 30000,
+      "pose_sha256": "9aa880be975d9a1c866307ba9e4b8b4847b059d28e71343e0267b19c4efb3033"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.283306617317067,
+      "full_body_dx": 2.287949236685301,
+      "seed": 826036,
+      "init": [
+        -0.023894844576716423,
+        0.009832201525568962
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6962573752038876,
+      "dy": 0.032160150082268434,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002089,
+      "avg_foot_slip": 6.121286,
+      "gap_mm": 7.1095,
+      "shift_mm": 9.7312,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 173,
+        "FL": 103,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 19.381429,
+      "steps": 30000,
+      "pose_sha256": "f88751979a855aee78887247b3600bb945ec267ee95be5cd9897b3cd839d0568"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2853664125220603,
+      "full_body_dx": 2.2901265491815206,
+      "seed": 826037,
+      "init": [
+        0.001093201688490808,
+        -0.007802754174917936
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.696533337911302,
+      "dy": 0.03505285438415977,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002081,
+      "avg_foot_slip": 6.203412,
+      "gap_mm": 7.126,
+      "shift_mm": 9.7432,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 104,
+        "RL": 172
+      },
+      "max_offset_mm": 11.948211,
+      "steps": 30000,
+      "pose_sha256": "8a9be3009cea3dc095805fabfc53be2b2ddf8d8e0ba2e056201a10dc5d9b8767"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2835456378983228,
+      "full_body_dx": 2.288301321869552,
+      "seed": 826038,
+      "init": [
+        0.013455689884722233,
+        0.01794453337788582
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6980783138585855,
+      "dy": 0.031169200066622025,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 13,
+      "ground_slip": 0.002077,
+      "avg_foot_slip": 6.139014,
+      "gap_mm": 7.156,
+      "shift_mm": 9.7265,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 101,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 12.142082,
+      "steps": 30000,
+      "pose_sha256": "cf27d4bbd175307cd05cc6a9bbd07f6fdac33c3c283c74bd989adfd8cea1c118"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2842843276781486,
+      "full_body_dx": 2.289046528013883,
+      "seed": 826039,
+      "init": [
+        0.020622871816158295,
+        0.0038308517541736364
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.704033044287315,
+      "dy": 0.035605987705529675,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.00207,
+      "avg_foot_slip": 6.072323,
+      "gap_mm": 7.0347,
+      "shift_mm": 9.7265,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 104,
+        "RR": 104,
+        "RL": 173
+      },
+      "max_offset_mm": 14.50619,
+      "steps": 30000,
+      "pose_sha256": "d649642fdad81c8d7f6ad43a37c2b9b2ffbf0020d99e77af7c707caf51e8ca95"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 70,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.286085610837962,
+      "full_body_dx": 2.2907801381712383,
+      "seed": 826040,
+      "init": [
+        -0.01622788794338703,
+        -0.01851082034409046
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.700011740623021,
+      "dy": 0.03689936330982098,
+      "geometry": true,
+      "geom_ex": 69,
+      "geom_min_win": 15,
+      "ground_slip": 0.002071,
+      "avg_foot_slip": 6.16247,
+      "gap_mm": 7.1958,
+      "shift_mm": 9.7249,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 106,
+        "RL": 172
+      },
+      "max_offset_mm": 17.174838,
+      "steps": 30000,
+      "pose_sha256": "ce3cb9b5f8c3ca33cbe97fd33030bcf47ba33262234b7ef7445cc851b702bef7"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.282681893209888,
+      "full_body_dx": 2.287445878509795,
+      "seed": 826041,
+      "init": [
+        -0.024976564571261406,
+        0.00838971696794033
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7173061597444588,
+      "dy": 0.03703384977157254,
+      "geometry": true,
+      "geom_ex": 65,
+      "geom_min_win": 14,
+      "ground_slip": 0.002088,
+      "avg_foot_slip": 6.15751,
+      "gap_mm": 7.14735,
+      "shift_mm": 9.73095,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 102,
+        "RR": 103,
+        "RL": 173
+      },
+      "max_offset_mm": 19.620946,
+      "steps": 30000,
+      "pose_sha256": "32a386fdba75c559e101213257e77c0172bd2803b239b551d47a44bf287dbfd5"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 70,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.286662703436033,
+      "full_body_dx": 2.2913073950438334,
+      "seed": 826042,
+      "init": [
+        -0.0028036697767674923,
+        -0.017835212871432304
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7040687999053197,
+      "dy": 0.03513549020551426,
+      "geometry": true,
+      "geom_ex": 69,
+      "geom_min_win": 15,
+      "ground_slip": 0.002068,
+      "avg_foot_slip": 6.114748,
+      "gap_mm": 7.0938,
+      "shift_mm": 9.7404,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 175,
+        "FL": 103,
+        "RR": 106,
+        "RL": 172
+      },
+      "max_offset_mm": 14.553722,
+      "steps": 30000,
+      "pose_sha256": "2adc220f81344aa645a14c50571c96f868dfb5067f43f3cd7f178aed89c767fc"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.286019762594501,
+      "full_body_dx": 2.2907794707618936,
+      "seed": 826043,
+      "init": [
+        -0.0222626943141222,
+        -0.017456678673624992
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6980875273838962,
+      "dy": 0.034901444161474095,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002074,
+      "avg_foot_slip": 6.208522,
+      "gap_mm": 7.1851,
+      "shift_mm": 9.7407,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 175,
+        "FL": 103,
+        "RR": 105,
+        "RL": 172
+      },
+      "max_offset_mm": 19.32995,
+      "steps": 30000,
+      "pose_sha256": "508a00f65507872dbae67f0c58b9cb073850e6459de4ed0d0891c48d7d68d4f4"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2863488709275868,
+      "full_body_dx": 2.291108617249753,
+      "seed": 826044,
+      "init": [
+        -0.01652839221060276,
+        -0.016886068508028984
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6961863765626775,
+      "dy": 0.034822696138216584,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002073,
+      "avg_foot_slip": 6.261724,
+      "gap_mm": 7.1795,
+      "shift_mm": 9.739,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 105,
+        "RL": 173
+      },
+      "max_offset_mm": 16.762142,
+      "steps": 30000,
+      "pose_sha256": "54dd03e5cfb55c684469cb96e19554f48d5f6b4904bc1b7622db7252cdbec6bf"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.280866780529546,
+      "full_body_dx": 2.286111580572644,
+      "seed": 826045,
+      "init": [
+        -0.008111459203064442,
+        0.015448876656591892
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.678374440234213,
+      "dy": 0.0355844843995218,
+      "geometry": true,
+      "geom_ex": 63,
+      "geom_min_win": 14,
+      "ground_slip": 0.002087,
+      "avg_foot_slip": 6.08698,
+      "gap_mm": 7.1508,
+      "shift_mm": 9.7405,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 105,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 14.1089,
+      "steps": 30000,
+      "pose_sha256": "38fc3937c730eac9b14bdc486ccf43443d2dc7214d2d671a33c18ce23d2391df"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.288042622978945,
+      "full_body_dx": 2.2928028234826465,
+      "seed": 826046,
+      "init": [
+        0.011669228784739971,
+        -0.017977362498641014
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.700281924625474,
+      "dy": 0.035333475955388195,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002058,
+      "avg_foot_slip": 6.194973,
+      "gap_mm": 7.1094,
+      "shift_mm": 9.7416,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 105,
+        "RL": 173
+      },
+      "max_offset_mm": 13.43865,
+      "steps": 30000,
+      "pose_sha256": "6e45ab86f619e474231f704bdc6626ec77e390d92af2a08a8dccb642080c3b40"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.284283181026286,
+      "full_body_dx": 2.289040821596908,
+      "seed": 826047,
+      "init": [
+        0.02321314625442028,
+        0.01244669035077095
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6960783031813875,
+      "dy": 0.0338126828712395,
+      "geometry": true,
+      "geom_ex": 65,
+      "geom_min_win": 13,
+      "ground_slip": 0.00207,
+      "avg_foot_slip": 6.138597,
+      "gap_mm": 7.1987,
+      "shift_mm": 9.7276,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 102,
+        "RR": 102,
+        "RL": 173
+      },
+      "max_offset_mm": 14.058874,
+      "steps": 30000,
+      "pose_sha256": "c68317859058b9d3615397c34473255600b5c398f12a5b8f9e9d2d285fa1174e"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.283819296268567,
+      "full_body_dx": 2.2885815793152338,
+      "seed": 826048,
+      "init": [
+        0.006457936484366655,
+        0.0037736999802291393
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7043537064675203,
+      "dy": 0.0365640370443105,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002084,
+      "avg_foot_slip": 6.116426,
+      "gap_mm": 7.16175,
+      "shift_mm": 9.72885,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 104,
+        "RR": 103,
+        "RL": 173
+      },
+      "max_offset_mm": 11.779413,
+      "steps": 30000,
+      "pose_sha256": "89674fc62096db5f6147527b542b665671882683fdcfdb198cc470855706d861"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 70,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2841256409662494,
+      "full_body_dx": 2.2887567612915425,
+      "seed": 826049,
+      "init": [
+        0.017387520521879196,
+        -0.008062180131673813
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.746954980433516,
+      "dy": 0.04083577450533021,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 15,
+      "ground_slip": 0.002065,
+      "avg_foot_slip": 6.104483,
+      "gap_mm": 7.1585,
+      "shift_mm": 9.7389,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 106,
+        "RR": 105,
+        "RL": 172
+      },
+      "max_offset_mm": 13.881463,
+      "steps": 30000,
+      "pose_sha256": "45e0d04f5983e97ea49b852f8e87698b30c174af6f705ddda7e88b28dca735f5"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2865193266371073,
+      "full_body_dx": 2.291164106319343,
+      "seed": 826050,
+      "init": [
+        -0.016995234414935112,
+        -0.017118342220783234
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.697561085049054,
+      "dy": 0.03500090942557635,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002073,
+      "avg_foot_slip": 6.269718,
+      "gap_mm": 7.1835,
+      "shift_mm": 9.7418,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 105,
+        "RL": 173
+      },
+      "max_offset_mm": 17.032164,
+      "steps": 30000,
+      "pose_sha256": "841392c5c9410cb2953b9e64e5191bb2a69a50d2bc4e82dbfeebbff4e9c16a40"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.283430866275881,
+      "full_body_dx": 2.288187994300729,
+      "seed": 826051,
+      "init": [
+        0.016439201310276985,
+        0.014543103985488415
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7090034815643964,
+      "dy": 0.034047948970515954,
+      "geometry": true,
+      "geom_ex": 64,
+      "geom_min_win": 13,
+      "ground_slip": 0.002075,
+      "avg_foot_slip": 6.112824,
+      "gap_mm": 7.1762,
+      "shift_mm": 9.73715,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 101,
+        "RR": 102,
+        "RL": 173
+      },
+      "max_offset_mm": 12.575357,
+      "steps": 30000,
+      "pose_sha256": "7032f082158577491e39ec1c82545b666aad7d633e0251c07045eb523dee19c2"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2846005181831597,
+      "full_body_dx": 2.2892949212528984,
+      "seed": 826052,
+      "init": [
+        0.010381973348557949,
+        -0.00546482065692544
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7001464156621555,
+      "dy": 0.03642762111394279,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002076,
+      "avg_foot_slip": 6.084628,
+      "gap_mm": 7.1585,
+      "shift_mm": 9.7256,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 104,
+        "RL": 172
+      },
+      "max_offset_mm": 12.975712,
+      "steps": 30000,
+      "pose_sha256": "5ec358e3685694cc85917f41c5c6781f6933aa3fadb1dcb62b6df3437ea90e38"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.283539729795868,
+      "full_body_dx": 2.2881833990907374,
+      "seed": 826053,
+      "init": [
+        0.010711965151131153,
+        0.010269081220030785
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6957912281673977,
+      "dy": 0.03499730494033502,
+      "geometry": true,
+      "geom_ex": 65,
+      "geom_min_win": 13,
+      "ground_slip": 0.002081,
+      "avg_foot_slip": 6.177337,
+      "gap_mm": 7.19365,
+      "shift_mm": 9.73125,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 102,
+        "RL": 173
+      },
+      "max_offset_mm": 11.864522,
+      "steps": 30000,
+      "pose_sha256": "8cda65f0655ad4253c91c6246ab8b84b5aea32fb625fd0d3c3a9f87ba376293e"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2784400494267536,
+      "full_body_dx": 2.2839336977872264,
+      "seed": 826054,
+      "init": [
+        -0.009813813492655754,
+        0.01989731565117836
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.705658067165215,
+      "dy": 0.03636925159945411,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 14,
+      "ground_slip": 0.002086,
+      "avg_foot_slip": 6.055247,
+      "gap_mm": 7.0982,
+      "shift_mm": 9.7593,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 173,
+        "FL": 103,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 16.380218,
+      "steps": 30000,
+      "pose_sha256": "98e3237c6abb945b1640bafea9cd06724c843c4857b99435dd53728fb2730263"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.28375175897431,
+      "full_body_dx": 2.288394836610394,
+      "seed": 826055,
+      "init": [
+        -0.015552028082311153,
+        0.01649632677435875
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6961274200529055,
+      "dy": 0.032697296633568455,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002089,
+      "avg_foot_slip": 6.165148,
+      "gap_mm": 7.15225,
+      "shift_mm": 9.73365,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 102,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 17.457042,
+      "steps": 30000,
+      "pose_sha256": "bcc29bdad217a0b9dda535acdad04318bb89d3953a484c4d0a29ba179d21dda3"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.283974030082583,
+      "full_body_dx": 2.2886197249416935,
+      "seed": 826056,
+      "init": [
+        0.011183242313563824,
+        0.005808962509036064
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7040583869842827,
+      "dy": 0.03651045367257688,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002081,
+      "avg_foot_slip": 6.079984,
+      "gap_mm": 7.1787,
+      "shift_mm": 9.73085,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 104,
+        "RR": 103,
+        "RL": 173
+      },
+      "max_offset_mm": 11.930493,
+      "steps": 30000,
+      "pose_sha256": "743506201ded7ba5ff67723233ac99406b0ed0055aa64b94ddc6c77d78088632"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 70,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2862508174551786,
+      "full_body_dx": 2.291013697311325,
+      "seed": 826057,
+      "init": [
+        -0.018762771040201187,
+        -0.021882671862840652
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7073732834159925,
+      "dy": 0.03653047004555084,
+      "geometry": true,
+      "geom_ex": 69,
+      "geom_min_win": 15,
+      "ground_slip": 0.002069,
+      "avg_foot_slip": 6.175979,
+      "gap_mm": 7.1726,
+      "shift_mm": 9.73745,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 104,
+        "RR": 106,
+        "RL": 172
+      },
+      "max_offset_mm": 19.301461,
+      "steps": 30000,
+      "pose_sha256": "ab23576c8b2253e881e635586cd605698e6ba5b4a32a3c5a35495f3c3b2a8f04"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.282081599470059,
+      "full_body_dx": 2.287603813040309,
+      "seed": 826058,
+      "init": [
+        0.022736836224794388,
+        -0.005476343911141157
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7473565000403535,
+      "dy": 0.03891077403618916,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 14,
+      "ground_slip": 0.002062,
+      "avg_foot_slip": 6.107141,
+      "gap_mm": 7.1266,
+      "shift_mm": 9.76165,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 175,
+        "FL": 105,
+        "RR": 104,
+        "RL": 172
+      },
+      "max_offset_mm": 14.966005,
+      "steps": 30000,
+      "pose_sha256": "78b0409f34bd065ba9ac6fd73ba6adcd5155f689919e93c4b1f470ee55d421d8"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2861221920168022,
+      "full_body_dx": 2.290882067078774,
+      "seed": 826059,
+      "init": [
+        -0.019026972353458405,
+        -0.016968773677945137
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.697046072439537,
+      "dy": 0.03505717101221331,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002073,
+      "avg_foot_slip": 6.251989,
+      "gap_mm": 7.164,
+      "shift_mm": 9.74195,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 102,
+        "RR": 105,
+        "RL": 173
+      },
+      "max_offset_mm": 17.832407,
+      "steps": 30000,
+      "pose_sha256": "9888388c617bbd03dfc9930ebd56c26b6ed5bf0c1911c93f50985f48240b32f1"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.286219850897409,
+      "full_body_dx": 2.290915156816671,
+      "seed": 826060,
+      "init": [
+        0.024769946932792664,
+        -0.006771586369723082
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7000499169375285,
+      "dy": 0.037690143624993955,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002059,
+      "avg_foot_slip": 6.172605,
+      "gap_mm": 7.10445,
+      "shift_mm": 9.7266,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 175,
+        "FL": 103,
+        "RR": 104,
+        "RL": 172
+      },
+      "max_offset_mm": 15.240611,
+      "steps": 30000,
+      "pose_sha256": "d9cc4906c63e3cc0356174910b720fdd22cf78995933a6dd1897d8c7d7a96547"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2848061099179593,
+      "full_body_dx": 2.2894511161194098,
+      "seed": 826061,
+      "init": [
+        -0.02422485500574112,
+        -0.00665507884696126
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.69949286947772,
+      "dy": 0.03529269193645911,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002083,
+      "avg_foot_slip": 6.160921,
+      "gap_mm": 7.17045,
+      "shift_mm": 9.7359,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 102,
+        "RR": 105,
+        "RL": 173
+      },
+      "max_offset_mm": 18.146469,
+      "steps": 30000,
+      "pose_sha256": "e735b325402465685fe24908d4b3c1150b1ff5f692c1faa1b463b54e87ba8625"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2802796881920693,
+      "full_body_dx": 2.2849627649360578,
+      "seed": 826062,
+      "init": [
+        -0.020364105701446533,
+        0.023019934073090553
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7009346709207542,
+      "dy": 0.036092442453775235,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 14,
+      "ground_slip": 0.002087,
+      "avg_foot_slip": 5.976969,
+      "gap_mm": 7.0807,
+      "shift_mm": 9.745,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 175,
+        "FL": 104,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 21.496557,
+      "steps": 30000,
+      "pose_sha256": "3bc6c35020457696432c56bf4d1ee28b0eeb826a4703430d174c1c4629793440"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.283949921992721,
+      "full_body_dx": 2.2885933939143692,
+      "seed": 826063,
+      "init": [
+        -0.018178021535277367,
+        0.007220015861093998
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.699753477363235,
+      "dy": 0.03346914252773888,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 13,
+      "ground_slip": 0.002088,
+      "avg_foot_slip": 6.087472,
+      "gap_mm": 7.1326,
+      "shift_mm": 9.7299,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 103,
+        "RL": 173
+      },
+      "max_offset_mm": 15.961324,
+      "steps": 30000,
+      "pose_sha256": "9e0c743025201099bdb3ff6dcbb9ce89b4eacefcd82d84e287313fa3cd610e62"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2833064145710145,
+      "full_body_dx": 2.2879466084396936,
+      "seed": 826064,
+      "init": [
+        0.01523073110729456,
+        0.01628211885690689
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.699468438922951,
+      "dy": 0.031115304871212408,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 13,
+      "ground_slip": 0.002075,
+      "avg_foot_slip": 6.157836,
+      "gap_mm": 7.1551,
+      "shift_mm": 9.7263,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 101,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 12.4551,
+      "steps": 30000,
+      "pose_sha256": "4ec489532308b3ab5bb58818f360bb5093dd9b5d2a03ecdb65bbb1981e72b1d5"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2838364377775546,
+      "full_body_dx": 2.2884794977587957,
+      "seed": 826065,
+      "init": [
+        -0.0075271655805408955,
+        0.01666988618671894
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.694681872457893,
+      "dy": 0.03294641298007756,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 13,
+      "ground_slip": 0.002089,
+      "avg_foot_slip": 6.136911,
+      "gap_mm": 7.20345,
+      "shift_mm": 9.7298,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 104,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 14.356517,
+      "steps": 30000,
+      "pose_sha256": "380b643ce953bcc57b7e1b543025f9723c000bbcdceb30b7bc2102144ef9cb6c"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2820897183614353,
+      "full_body_dx": 2.2867301324761655,
+      "seed": 826066,
+      "init": [
+        -0.004695067647844553,
+        0.021024415269494057
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6978786648973747,
+      "dy": 0.0334752727982458,
+      "geometry": true,
+      "geom_ex": 63,
+      "geom_min_win": 13,
+      "ground_slip": 0.002086,
+      "avg_foot_slip": 6.139217,
+      "gap_mm": 7.1738,
+      "shift_mm": 9.7346,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 101,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 15.163097,
+      "steps": 30000,
+      "pose_sha256": "7ef89d599114373ced5176cbebf39dc93c7b39d177eb8b5d6c45c3fc70457d56"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2850850521221324,
+      "full_body_dx": 2.289850679349442,
+      "seed": 826067,
+      "init": [
+        0.017123784869909286,
+        0.009459907189011574
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6963838737424775,
+      "dy": 0.03518003934054061,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 13,
+      "ground_slip": 0.002076,
+      "avg_foot_slip": 6.157637,
+      "gap_mm": 7.2069,
+      "shift_mm": 9.73105,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 102,
+        "RL": 173
+      },
+      "max_offset_mm": 13.2083,
+      "steps": 30000,
+      "pose_sha256": "a856a07d95de2774ee5e785cbc1ab1d4c3b227851afca75dc14607a38db78fb9"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2841011415276444,
+      "full_body_dx": 2.2888627063808125,
+      "seed": 826068,
+      "init": [
+        -0.005924276541918516,
+        0.0005385134718380868
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7026506874716585,
+      "dy": 0.037266804886794735,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002089,
+      "avg_foot_slip": 6.098647,
+      "gap_mm": 7.07015,
+      "shift_mm": 9.7308,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 104,
+        "RL": 173
+      },
+      "max_offset_mm": 11.726692,
+      "steps": 30000,
+      "pose_sha256": "12e0a4e5ba37d4af28bf68541cdbda48003a06d79d040e9d887e4ea0f4c8630d"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2794258090152595,
+      "full_body_dx": 2.2841796599865054,
+      "seed": 826069,
+      "init": [
+        -0.010486599989235401,
+        0.01643066108226776
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.708644304020178,
+      "dy": 0.03715881899031953,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 14,
+      "ground_slip": 0.002086,
+      "avg_foot_slip": 5.988886,
+      "gap_mm": 7.0845,
+      "shift_mm": 9.74525,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 104,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 15.404176,
+      "steps": 30000,
+      "pose_sha256": "47718996212cc846ce098a236f7c396bdf2e04451e3bceb2bd244c4d4c714386"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2834462427555327,
+      "full_body_dx": 2.2886960815225956,
+      "seed": 826070,
+      "init": [
+        0.016557225957512856,
+        0.005482322536408901
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.691590385772295,
+      "dy": 0.03915884357668115,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 15,
+      "ground_slip": 0.002075,
+      "avg_foot_slip": 6.164685,
+      "gap_mm": 7.1255,
+      "shift_mm": 9.73115,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 104,
+        "RL": 173
+      },
+      "max_offset_mm": 13.230722,
+      "steps": 30000,
+      "pose_sha256": "5297bdd8209b13faae34d7b397613eb78ad4d257360946a63648060d1bbcb1ea"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.28426620707533,
+      "full_body_dx": 2.2890323740095346,
+      "seed": 826071,
+      "init": [
+        0.009079579263925552,
+        0.00665656104683876
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6961585752023867,
+      "dy": 0.035785619294579685,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 13,
+      "ground_slip": 0.002083,
+      "avg_foot_slip": 6.143855,
+      "gap_mm": 7.2097,
+      "shift_mm": 9.73055,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 102,
+        "RL": 173
+      },
+      "max_offset_mm": 11.861309,
+      "steps": 30000,
+      "pose_sha256": "965e10268d989bf9262f3e6d4c1ae198f880a452ae3a5e462a6ee0e5f2b824fa"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.284665879198833,
+      "full_body_dx": 2.289425307603663,
+      "seed": 826072,
+      "init": [
+        -0.01320765819400549,
+        -0.005666528362780809
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.701375349073005,
+      "dy": 0.03448132519818318,
+      "geometry": true,
+      "geom_ex": 69,
+      "geom_min_win": 15,
+      "ground_slip": 0.002084,
+      "avg_foot_slip": 6.133558,
+      "gap_mm": 7.087,
+      "shift_mm": 9.7275,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 105,
+        "RL": 173
+      },
+      "max_offset_mm": 13.602654,
+      "steps": 30000,
+      "pose_sha256": "1f5066871218eaea045d43e528213748baaee6886d4e60a505a22738f74ea218"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.285794784438811,
+      "full_body_dx": 2.290554186024662,
+      "seed": 826073,
+      "init": [
+        -0.009421600960195065,
+        -0.011145961470901966
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6965423705411946,
+      "dy": 0.034149129179854056,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002078,
+      "avg_foot_slip": 6.200633,
+      "gap_mm": 7.1177,
+      "shift_mm": 9.7411,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 102,
+        "RR": 105,
+        "RL": 173
+      },
+      "max_offset_mm": 13.986915,
+      "steps": 30000,
+      "pose_sha256": "9dfe92457317cfbb7c20d3f242728b88e2a4602e6d2ab187cf83eded5a452414"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.284185473861112,
+      "full_body_dx": 2.288944477792423,
+      "seed": 826074,
+      "init": [
+        -0.018272440880537033,
+        -0.00911055225878954
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6983439771291287,
+      "dy": 0.03437655661530223,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.00208,
+      "avg_foot_slip": 6.059741,
+      "gap_mm": 7.1594,
+      "shift_mm": 9.7518,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 103,
+        "RL": 173
+      },
+      "max_offset_mm": 15.459225,
+      "steps": 30000,
+      "pose_sha256": "938aea7db8edd6d9106154c8757153e4f8f32389894815b5857c5fc1227e997d"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2835857566702082,
+      "full_body_dx": 2.2882279851099536,
+      "seed": 826075,
+      "init": [
+        0.0022510101553052664,
+        0.018273869529366493
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6942388437589324,
+      "dy": 0.03183016421678283,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 13,
+      "ground_slip": 0.002086,
+      "avg_foot_slip": 6.163845,
+      "gap_mm": 7.2128,
+      "shift_mm": 9.7308,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 12.466885,
+      "steps": 30000,
+      "pose_sha256": "003c210769e44ad059d3f0dfb458f641a21259fe773688d6799d32ee878725b4"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2870716507089375,
+      "full_body_dx": 2.291716627226941,
+      "seed": 826076,
+      "init": [
+        -0.00034956392482854426,
+        -0.02014174684882164
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7006044755139724,
+      "dy": 0.03539244250650238,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002063,
+      "avg_foot_slip": 6.205631,
+      "gap_mm": 7.0358,
+      "shift_mm": 9.7561,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 105,
+        "RL": 173
+      },
+      "max_offset_mm": 14.92174,
+      "steps": 30000,
+      "pose_sha256": "5d8a0dc7bb9e8a2776852030339ec66c7e72cd41dcf2104b4cf2716ae724aead"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 70,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2851752175284648,
+      "full_body_dx": 2.2899366441652895,
+      "seed": 826077,
+      "init": [
+        -0.024296442046761513,
+        -0.011672522872686386
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.731111190611237,
+      "dy": 0.03789945218569235,
+      "geometry": true,
+      "geom_ex": 69,
+      "geom_min_win": 15,
+      "ground_slip": 0.002079,
+      "avg_foot_slip": 6.205171,
+      "gap_mm": 7.1032,
+      "shift_mm": 9.7252,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 175,
+        "FL": 104,
+        "RR": 106,
+        "RL": 172
+      },
+      "max_offset_mm": 18.887678,
+      "steps": 30000,
+      "pose_sha256": "db9ab58f34cf9ebf97722ed82b6440fb1a66c872744a31df3dc6ecde91b4819f"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.283797277740654,
+      "full_body_dx": 2.288556942756409,
+      "seed": 826078,
+      "init": [
+        0.011902028694748878,
+        0.0069990321062505245
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.701847569309901,
+      "dy": 0.03577967344616667,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 13,
+      "ground_slip": 0.00208,
+      "avg_foot_slip": 6.166368,
+      "gap_mm": 7.0994,
+      "shift_mm": 9.7331,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 104,
+        "RR": 103,
+        "RL": 173
+      },
+      "max_offset_mm": 12.084753,
+      "steps": 30000,
+      "pose_sha256": "03ebca7189c4fc2279a4ec7e002f686df9d80e8063e0b3729738debcb7ae97b6"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.283205438577584,
+      "full_body_dx": 2.2879626131846393,
+      "seed": 826079,
+      "init": [
+        0.021253779530525208,
+        0.013416977599263191
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.697965549110582,
+      "dy": 0.036674040242654894,
+      "geometry": true,
+      "geom_ex": 64,
+      "geom_min_win": 14,
+      "ground_slip": 0.00207,
+      "avg_foot_slip": 6.124664,
+      "gap_mm": 7.1688,
+      "shift_mm": 9.7274,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 102,
+        "RR": 102,
+        "RL": 173
+      },
+      "max_offset_mm": 13.639853,
+      "steps": 30000,
+      "pose_sha256": "e16624460209ba4ae87bb070d99c335aaebd8136bf5bfc418902f1a0235131ce"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.282971941195032,
+      "full_body_dx": 2.2876107630929714,
+      "seed": 826080,
+      "init": [
+        -0.022119956091046333,
+        0.024521036073565483
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6934159162048146,
+      "dy": 0.03288658986700617,
+      "geometry": true,
+      "geom_ex": 65,
+      "geom_min_win": 14,
+      "ground_slip": 0.00209,
+      "avg_foot_slip": 6.012593,
+      "gap_mm": 7.1289,
+      "shift_mm": 9.7514,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 178,
+        "FL": 105,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 22.611419,
+      "steps": 30000,
+      "pose_sha256": "22946a88442994c344b83b38a471962b506779f8499ab3ca78107a4e7a321401"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.286747979441355,
+      "full_body_dx": 2.2914431465694602,
+      "seed": 826081,
+      "init": [
+        0.021044183522462845,
+        -0.011263585649430752
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6997183455676974,
+      "dy": 0.03742076310563538,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002058,
+      "avg_foot_slip": 6.158724,
+      "gap_mm": 7.1063,
+      "shift_mm": 9.7321,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 175,
+        "FL": 103,
+        "RR": 104,
+        "RL": 172
+      },
+      "max_offset_mm": 14.148267,
+      "steps": 30000,
+      "pose_sha256": "5b218c4afedf2fba5294cc253618853140d19a8841918def910a1c94f8ec0121"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.287682961334509,
+      "full_body_dx": 2.292444995567969,
+      "seed": 826082,
+      "init": [
+        0.023125970736145973,
+        -0.014938224107027054
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6993406507835465,
+      "dy": 0.034840814608581405,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.00205,
+      "avg_foot_slip": 6.177579,
+      "gap_mm": 7.1668,
+      "shift_mm": 9.7341,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 175,
+        "FL": 103,
+        "RR": 104,
+        "RL": 173
+      },
+      "max_offset_mm": 14.253346,
+      "steps": 30000,
+      "pose_sha256": "afd0d2a76c4b65173dc19019609b4522e8931d54cfa0c6d8f1e9616aa0f943dd"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.28582697241456,
+      "full_body_dx": 2.290592909425402,
+      "seed": 826083,
+      "init": [
+        -0.012776468880474567,
+        -0.011047719977796078
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6959269996867796,
+      "dy": 0.03531710725706714,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 14,
+      "ground_slip": 0.002078,
+      "avg_foot_slip": 6.142923,
+      "gap_mm": 7.1481,
+      "shift_mm": 9.7314,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 175,
+        "FL": 102,
+        "RR": 105,
+        "RL": 173
+      },
+      "max_offset_mm": 14.570264,
+      "steps": 30000,
+      "pose_sha256": "39236d90d93fec926436d83a1a97d3d0836690c003c8be8fc31d96f7762fcbf8"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.281928533764001,
+      "full_body_dx": 2.286541971758777,
+      "seed": 826084,
+      "init": [
+        -0.0007728124037384987,
+        0.02465922012925148
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7043543176150218,
+      "dy": 0.03377426977562577,
+      "geometry": true,
+      "geom_ex": 64,
+      "geom_min_win": 14,
+      "ground_slip": 0.002084,
+      "avg_foot_slip": 6.040158,
+      "gap_mm": 7.1319,
+      "shift_mm": 9.7408,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 176,
+        "FL": 105,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 15.696398,
+      "steps": 30000,
+      "pose_sha256": "8dcf3e674bfb8ff4ebfd3b868b84f7a6e2e26cd1591029eb8d2ec03a21787ac5"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2836344980989236,
+      "full_body_dx": 2.2882783175649886,
+      "seed": 826085,
+      "init": [
+        -0.002764540957286954,
+        0.015908805653452873
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.700884677582129,
+      "dy": 0.033936277966324764,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 13,
+      "ground_slip": 0.002087,
+      "avg_foot_slip": 6.11438,
+      "gap_mm": 7.1296,
+      "shift_mm": 9.7268,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 13.058634,
+      "steps": 30000,
+      "pose_sha256": "b501960240d91449ad137f00171b403241b005a4e57961f3d8aa0b78cdda336f"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2868567122208026,
+      "full_body_dx": 2.291552104769688,
+      "seed": 826086,
+      "init": [
+        0.023436417803168297,
+        -0.010990112088620663
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.699619791075604,
+      "dy": 0.037750122550767706,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002055,
+      "avg_foot_slip": 6.116944,
+      "gap_mm": 7.10535,
+      "shift_mm": 9.7345,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 175,
+        "FL": 103,
+        "RR": 104,
+        "RL": 172
+      },
+      "max_offset_mm": 14.554457,
+      "steps": 30000,
+      "pose_sha256": "f942a6f5131a49e49bee41d30de3e2315f0d4882094bab547ec53c53040ffc1d"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 70,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.283873288782386,
+      "full_body_dx": 2.2885691031231,
+      "seed": 826087,
+      "init": [
+        -0.023214055225253105,
+        -0.00040195134351961315
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.713003110023139,
+      "dy": 0.03845302819447636,
+      "geometry": true,
+      "geom_ex": 69,
+      "geom_min_win": 15,
+      "ground_slip": 0.002086,
+      "avg_foot_slip": 6.12838,
+      "gap_mm": 7.1414,
+      "shift_mm": 9.7266,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 173,
+        "FL": 104,
+        "RR": 106,
+        "RL": 172
+      },
+      "max_offset_mm": 17.336824,
+      "steps": 30000,
+      "pose_sha256": "c09b6f58f411027900774dd82698e4683fd70e2eea3501f447f7fe79c524f102"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.283193901910948,
+      "full_body_dx": 2.287887976395088,
+      "seed": 826088,
+      "init": [
+        0.0022041150368750095,
+        -0.0007297862903214991
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7052153587422554,
+      "dy": 0.03690711876496229,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002086,
+      "avg_foot_slip": 6.124911,
+      "gap_mm": 7.0941,
+      "shift_mm": 9.716,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 104,
+        "RL": 172
+      },
+      "max_offset_mm": 11.864582,
+      "steps": 30000,
+      "pose_sha256": "d7e46d343c908ed79363fe594a72f5923938deebbdee9a1bc5f0cee40d95a377"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2847002908275846,
+      "full_body_dx": 2.289342469758679,
+      "seed": 826089,
+      "init": [
+        0.013457669876515865,
+        0.013807396404445171
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6938671129343197,
+      "dy": 0.03196016777639385,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 13,
+      "ground_slip": 0.002079,
+      "avg_foot_slip": 6.140391,
+      "gap_mm": 7.1927,
+      "shift_mm": 9.7302,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 12.182244,
+      "steps": 30000,
+      "pose_sha256": "b8cfc5f7af1b34e05356e4b4bd166bd8f86b76cd669b9be8e4cb58706e2a848a"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2856105339356976,
+      "full_body_dx": 2.290371531839478,
+      "seed": 826090,
+      "init": [
+        -0.018981577828526497,
+        -0.012926578521728516
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.69810636664442,
+      "dy": 0.03660158160343759,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002078,
+      "avg_foot_slip": 6.123725,
+      "gap_mm": 7.186,
+      "shift_mm": 9.7412,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 175,
+        "FL": 103,
+        "RR": 105,
+        "RL": 172
+      },
+      "max_offset_mm": 16.676214,
+      "steps": 30000,
+      "pose_sha256": "d0c69b2c8c4479d85953f15caefe265f84e1b5f8ea8afa25791979b63f0448f6"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2847055080510117,
+      "full_body_dx": 2.289400206181645,
+      "seed": 826091,
+      "init": [
+        0.0025959108024835587,
+        -0.005438825115561485
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.699853535300307,
+      "dy": 0.03685735401230049,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002083,
+      "avg_foot_slip": 6.138447,
+      "gap_mm": 7.1845,
+      "shift_mm": 9.7264,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 104,
+        "RL": 172
+      },
+      "max_offset_mm": 11.783805,
+      "steps": 30000,
+      "pose_sha256": "09c61295126f5c7c7ba68ea0064ccdf268e0b273d945454d07659312d26c1329"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2800543171896552,
+      "full_body_dx": 2.285294423932232,
+      "seed": 826092,
+      "init": [
+        -0.003127393312752247,
+        0.022498387843370438
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.680597143155027,
+      "dy": 0.03226297822035302,
+      "geometry": true,
+      "geom_ex": 64,
+      "geom_min_win": 14,
+      "ground_slip": 0.002085,
+      "avg_foot_slip": 6.029854,
+      "gap_mm": 7.1327,
+      "shift_mm": 9.7609,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 176,
+        "FL": 104,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 15.330754,
+      "steps": 30000,
+      "pose_sha256": "62073fd1a3e2f1151828b7c71b44475d9d10aa9072ef67dc3c5b702ef3c50ba9"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 70,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.283634959935045,
+      "full_body_dx": 2.288330096055339,
+      "seed": 826093,
+      "init": [
+        -0.00870426744222641,
+        -0.0029384982772171497
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.705246295401098,
+      "dy": 0.037897785450997645,
+      "geometry": true,
+      "geom_ex": 69,
+      "geom_min_win": 15,
+      "ground_slip": 0.002086,
+      "avg_foot_slip": 6.136197,
+      "gap_mm": 7.1197,
+      "shift_mm": 9.7174,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 102,
+        "RR": 105,
+        "RL": 172
+      },
+      "max_offset_mm": 12.229251,
+      "steps": 30000,
+      "pose_sha256": "276b5c710591b77501a1a3f24ca3cf780aea636724dbdf5d167244271dcac047"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2835588385034002,
+      "full_body_dx": 2.2882496003850803,
+      "seed": 826094,
+      "init": [
+        -0.010612760670483112,
+        -0.012807302176952362
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7492406924637725,
+      "dy": 0.03680854774539694,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 14,
+      "ground_slip": 0.002075,
+      "avg_foot_slip": 6.060918,
+      "gap_mm": 7.0614,
+      "shift_mm": 9.7827,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 175,
+        "FL": 107,
+        "RR": 105,
+        "RL": 172
+      },
+      "max_offset_mm": 14.917828,
+      "steps": 30000,
+      "pose_sha256": "cf045a4027055c32d846984a943da216cebeae6528ead76f2542f1aa326f24a3"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.279662368704424,
+      "full_body_dx": 2.284372041427792,
+      "seed": 826095,
+      "init": [
+        -0.016314374282956123,
+        0.01822066865861416
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.703644890034287,
+      "dy": 0.038116776911895175,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 14,
+      "ground_slip": 0.002087,
+      "avg_foot_slip": 5.981063,
+      "gap_mm": 7.09115,
+      "shift_mm": 9.7489,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 104,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 18.35634,
+      "steps": 30000,
+      "pose_sha256": "6b337c1bf22757979ecd443388996da5c9704a044cead5cbdf13ca2553ca1d16"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2859240625665733,
+      "full_body_dx": 2.290570155780408,
+      "seed": 826096,
+      "init": [
+        -0.021819692105054855,
+        -0.014033871702849865
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.69743201024355,
+      "dy": 0.036880864012305385,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002077,
+      "avg_foot_slip": 6.172745,
+      "gap_mm": 7.1755,
+      "shift_mm": 9.731,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 175,
+        "FL": 103,
+        "RR": 105,
+        "RL": 172
+      },
+      "max_offset_mm": 18.2477,
+      "steps": 30000,
+      "pose_sha256": "349bf247842348f503c9c950d733beb02fb3227a10772e06f0bbdfebf105bf65"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 70,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.285525051470484,
+      "full_body_dx": 2.290220325153823,
+      "seed": 826097,
+      "init": [
+        -0.005822253879159689,
+        -0.01101954746991396
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7016956316927794,
+      "dy": 0.03775578301211006,
+      "geometry": true,
+      "geom_ex": 69,
+      "geom_min_win": 15,
+      "ground_slip": 0.002077,
+      "avg_foot_slip": 6.188421,
+      "gap_mm": 7.12,
+      "shift_mm": 9.7233,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 106,
+        "RL": 172
+      },
+      "max_offset_mm": 13.655339,
+      "steps": 30000,
+      "pose_sha256": "06fb0f508304640e534cfd3187a6b93937bf8bb5a95fdadfbe0f16bae91d62c8"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2799051509459463,
+      "full_body_dx": 2.2846591751554985,
+      "seed": 826098,
+      "init": [
+        -0.015273447148501873,
+        0.016965895891189575
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7085082258772037,
+      "dy": 0.037118878148525776,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 14,
+      "ground_slip": 0.002087,
+      "avg_foot_slip": 6.009718,
+      "gap_mm": 7.0783,
+      "shift_mm": 9.7562,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 105,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 17.504131,
+      "steps": 30000,
+      "pose_sha256": "66520cd51a08d57c55b8892e0489c8ff47c0fda3b4ec748aaa8c872efa6a3332"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2815496147999323,
+      "full_body_dx": 2.286191058621063,
+      "seed": 826099,
+      "init": [
+        -0.005304026883095503,
+        0.0161590538918972
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7016340589370182,
+      "dy": 0.035078593081157926,
+      "geometry": true,
+      "geom_ex": 63,
+      "geom_min_win": 13,
+      "ground_slip": 0.002087,
+      "avg_foot_slip": 6.115596,
+      "gap_mm": 7.1718,
+      "shift_mm": 9.72965,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 102,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 13.346723,
+      "steps": 30000,
+      "pose_sha256": "3b4b37d2450ce028741c4cc3490dad99fa2692858c75db8520a54b640a8a49d6"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2866964587309857,
+      "full_body_dx": 2.2913890138927533,
+      "seed": 826100,
+      "init": [
+        0.005724076647311449,
+        -0.022310087457299232
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.703812983238223,
+      "dy": 0.03470215448577513,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002056,
+      "avg_foot_slip": 6.176355,
+      "gap_mm": 7.1088,
+      "shift_mm": 9.72875,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 102,
+        "RR": 105,
+        "RL": 173
+      },
+      "max_offset_mm": 14.940686,
+      "steps": 30000,
+      "pose_sha256": "f8fb550600a9efbbe6448ab3e8ffde30f33f07661e784d63fb8abae6938ff458"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2828344329310477,
+      "full_body_dx": 2.2874770560115265,
+      "seed": 826101,
+      "init": [
+        -0.01778453402221203,
+        0.013581719249486923
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.697706682375342,
+      "dy": 0.032776026249411436,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002089,
+      "avg_foot_slip": 6.105173,
+      "gap_mm": 7.1512,
+      "shift_mm": 9.7288,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 17.460059,
+      "steps": 30000,
+      "pose_sha256": "9444fec2e1d2ec0c419bb2e188a1012c5b1d166e0937eb9f3927f7b9406f6ba5"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.285168496210944,
+      "full_body_dx": 2.2899296106954004,
+      "seed": 826102,
+      "init": [
+        -0.0212709940969944,
+        -0.009215512312948704
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6988012525153913,
+      "dy": 0.036732993772174094,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002081,
+      "avg_foot_slip": 6.11654,
+      "gap_mm": 7.18765,
+      "shift_mm": 9.7407,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 105,
+        "RL": 172
+      },
+      "max_offset_mm": 16.976956,
+      "steps": 30000,
+      "pose_sha256": "2c00f8f05955a12e5f6242c044c734cfcbab686c734708116cbc728dc083fcf9"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2881050779497807,
+      "full_body_dx": 2.2927498452926853,
+      "seed": 826103,
+      "init": [
+        0.011528255417943,
+        -0.019881293177604675
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.698628819886472,
+      "dy": 0.03479992284947707,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002055,
+      "avg_foot_slip": 6.215843,
+      "gap_mm": 7.1296,
+      "shift_mm": 9.74115,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 102,
+        "RR": 105,
+        "RL": 173
+      },
+      "max_offset_mm": 13.845742,
+      "steps": 30000,
+      "pose_sha256": "a98a458a559f4feb024b2baadfc3c1d4fa4ce981885735f21c012725366e8ae6"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 70,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2846629038507134,
+      "full_body_dx": 2.2893587418735803,
+      "seed": 826104,
+      "init": [
+        -0.01524316892027855,
+        -0.006222247611731291
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7036784702712655,
+      "dy": 0.03855361386072477,
+      "geometry": true,
+      "geom_ex": 69,
+      "geom_min_win": 15,
+      "ground_slip": 0.002083,
+      "avg_foot_slip": 6.134,
+      "gap_mm": 7.1324,
+      "shift_mm": 9.72105,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 102,
+        "RR": 106,
+        "RL": 172
+      },
+      "max_offset_mm": 13.97232,
+      "steps": 30000,
+      "pose_sha256": "101bf0a5abe7b58969327f599c3d14b3da22d55a349de03af8063ee687293f41"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.281086346820284,
+      "full_body_dx": 2.285769801542572,
+      "seed": 826105,
+      "init": [
+        0.013712285086512566,
+        0.024255944415926933
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7010418222321255,
+      "dy": 0.036259172314105664,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 14,
+      "ground_slip": 0.002073,
+      "avg_foot_slip": 6.089833,
+      "gap_mm": 7.0949,
+      "shift_mm": 9.7449,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 173,
+        "FL": 102,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 13.559226,
+      "steps": 30000,
+      "pose_sha256": "c7d5ef41060ae394e6121c1a7c330e9ad2fcbad81f8071c8c3cb417014564798"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2818180946212663,
+      "full_body_dx": 2.2864998356592596,
+      "seed": 826106,
+      "init": [
+        0.02174980752170086,
+        0.021127849817276
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7014644487732715,
+      "dy": 0.03543397741895384,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 14,
+      "ground_slip": 0.002068,
+      "avg_foot_slip": 6.069097,
+      "gap_mm": 7.076,
+      "shift_mm": 9.7404,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 105,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 14.103878,
+      "steps": 30000,
+      "pose_sha256": "feb0b7ea9e8ee2dc78fd2d87fa2a565bc1005b23a659ea3cb69fedc00b92b106"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2833482098384104,
+      "full_body_dx": 2.28810717599239,
+      "seed": 826107,
+      "init": [
+        -0.02123096026480198,
+        0.009819500148296356
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6984995347096263,
+      "dy": 0.03385633018677019,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002089,
+      "avg_foot_slip": 6.167501,
+      "gap_mm": 7.0891,
+      "shift_mm": 9.72515,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 103,
+        "RL": 174
+      },
+      "max_offset_mm": 18.083453,
+      "steps": 30000,
+      "pose_sha256": "199ac7f6de5d952c589942abb588756f4b60cbfd8e4877aad8503878cb4ab737"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.281862481254795,
+      "full_body_dx": 2.2873575999292686,
+      "seed": 826108,
+      "init": [
+        -0.005548359360545874,
+        0.009720023721456528
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.690195373878167,
+      "dy": 0.037357551142350634,
+      "geometry": true,
+      "geom_ex": 64,
+      "geom_min_win": 13,
+      "ground_slip": 0.002088,
+      "avg_foot_slip": 6.108779,
+      "gap_mm": 7.1731,
+      "shift_mm": 9.745,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 102,
+        "RR": 103,
+        "RL": 173
+      },
+      "max_offset_mm": 12.745206,
+      "steps": 30000,
+      "pose_sha256": "832106b9be689c781fae54bac75a79ac151f6aaeccaf183821734a244f58475d"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 70,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.285877666080973,
+      "full_body_dx": 2.2905716577303905,
+      "seed": 826109,
+      "init": [
+        -0.021778469905257225,
+        -0.02388216182589531
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7083887678229988,
+      "dy": 0.03642680518814119,
+      "geometry": true,
+      "geom_ex": 69,
+      "geom_min_win": 15,
+      "ground_slip": 0.002068,
+      "avg_foot_slip": 6.223965,
+      "gap_mm": 7.1135,
+      "shift_mm": 9.7241,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 106,
+        "RL": 172
+      },
+      "max_offset_mm": 21.073072,
+      "steps": 30000,
+      "pose_sha256": "6e0222f88763d0ec3019648778379e88ed4910546954a6c99420291f31cd5de1"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 70,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.284665377442763,
+      "full_body_dx": 2.289296106357438,
+      "seed": 826110,
+      "init": [
+        0.018094979226589203,
+        -0.010379278101027012
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7469397027623046,
+      "dy": 0.04026049477722843,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 15,
+      "ground_slip": 0.002062,
+      "avg_foot_slip": 6.085223,
+      "gap_mm": 7.1486,
+      "shift_mm": 9.73955,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 175,
+        "FL": 106,
+        "RR": 105,
+        "RL": 172
+      },
+      "max_offset_mm": 13.750183,
+      "steps": 30000,
+      "pose_sha256": "6882b876d2735da22dea4793891089f9a930a0fd2b6925eed96add8064720faa"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2848691245033317,
+      "full_body_dx": 2.289563385555528,
+      "seed": 826111,
+      "init": [
+        0.023319188505411148,
+        -0.0047187283635139465
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7010279888897393,
+      "dy": 0.03625051888900457,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002063,
+      "avg_foot_slip": 6.170122,
+      "gap_mm": 7.1602,
+      "shift_mm": 9.7353,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 104,
+        "RL": 172
+      },
+      "max_offset_mm": 15.162852,
+      "steps": 30000,
+      "pose_sha256": "0d9376e804fd1d56d3590c626c75a2522358f3333316459c49f7e692de16a0aa"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2833667396173785,
+      "full_body_dx": 2.288010259456324,
+      "seed": 826112,
+      "init": [
+        -0.01731821522116661,
+        0.005646031349897385
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6962539782317636,
+      "dy": 0.03354898591551195,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002088,
+      "avg_foot_slip": 6.067074,
+      "gap_mm": 7.15475,
+      "shift_mm": 9.73305,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 102,
+        "RL": 173
+      },
+      "max_offset_mm": 15.113766,
+      "steps": 30000,
+      "pose_sha256": "893b689436041b61026fa3c9a927796e18f1b7d1ef358b04ba4120afea75984c"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.289490285827807,
+      "full_body_dx": 2.294135344545486,
+      "seed": 826113,
+      "init": [
+        0.024343883618712425,
+        -0.019483795389533043
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6982125120922813,
+      "dy": 0.03479545106252627,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002051,
+      "avg_foot_slip": 6.330331,
+      "gap_mm": 7.2256,
+      "shift_mm": 9.7573,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 102,
+        "RR": 104,
+        "RL": 173
+      },
+      "max_offset_mm": 14.081506,
+      "steps": 30000,
+      "pose_sha256": "db6251c5c2fe8b650402ac4a79589f630c1c0b5684ccd3269d71243786ce6fdf"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.283236713203259,
+      "full_body_dx": 2.2878802111098455,
+      "seed": 826114,
+      "init": [
+        0.0035711494274437428,
+        0.0148198576644063
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6952089952319915,
+      "dy": 0.03463989767377869,
+      "geometry": true,
+      "geom_ex": 65,
+      "geom_min_win": 13,
+      "ground_slip": 0.002085,
+      "avg_foot_slip": 6.187729,
+      "gap_mm": 7.1883,
+      "shift_mm": 9.7308,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 12.178539,
+      "steps": 30000,
+      "pose_sha256": "6888372673753a5dde5a12b5eaf55cab9c142e2a2c0c0353220aaa8d3c343e81"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.279500520557961,
+      "full_body_dx": 2.2841580890994577,
+      "seed": 826115,
+      "init": [
+        -0.013123920187354088,
+        0.02384452521800995
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.698080228030255,
+      "dy": 0.03656572915080783,
+      "geometry": true,
+      "geom_ex": 65,
+      "geom_min_win": 13,
+      "ground_slip": 0.002085,
+      "avg_foot_slip": 5.968198,
+      "gap_mm": 7.0793,
+      "shift_mm": 9.77,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 173,
+        "FL": 103,
+        "RR": 101,
+        "RL": 174
+      },
+      "max_offset_mm": 19.074318,
+      "steps": 30000,
+      "pose_sha256": "5d567084a2eec3c9e8f13636a78d3bfb890b5405b4e36a3d5e4889de4c7661a2"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2834384792578977,
+      "full_body_dx": 2.288200534554352,
+      "seed": 826116,
+      "init": [
+        0.0019012619741261005,
+        0.007690561003983021
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.70441679939032,
+      "dy": 0.03617840070045714,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002086,
+      "avg_foot_slip": 6.121313,
+      "gap_mm": 7.1813,
+      "shift_mm": 9.73045,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 104,
+        "RR": 103,
+        "RL": 173
+      },
+      "max_offset_mm": 11.845173,
+      "steps": 30000,
+      "pose_sha256": "15ee1bda8267dfd920414277e96aeb36283a2a6f39849f8e672e93d6c34a01b3"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.283813689616514,
+      "full_body_dx": 2.288575979145065,
+      "seed": 826117,
+      "init": [
+        0.006671765819191933,
+        0.0035590410698205233
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.704404463113638,
+      "dy": 0.03657708713645658,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002084,
+      "avg_foot_slip": 6.076282,
+      "gap_mm": 7.1595,
+      "shift_mm": 9.72885,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 104,
+        "RR": 103,
+        "RL": 173
+      },
+      "max_offset_mm": 11.773814,
+      "steps": 30000,
+      "pose_sha256": "0ffaa5d5916582455f9ee89dda9e541c1ed58d0c3554d7076ac5cc8f3a512808"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2822487478137674,
+      "full_body_dx": 2.2877958136058822,
+      "seed": 826118,
+      "init": [
+        -0.001627115998417139,
+        0.012877902947366238
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.69535384535591,
+      "dy": 0.034455222611825785,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 13,
+      "ground_slip": 0.002087,
+      "avg_foot_slip": 6.142782,
+      "gap_mm": 7.15375,
+      "shift_mm": 9.7297,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 103,
+        "RL": 174
+      },
+      "max_offset_mm": 12.768056,
+      "steps": 30000,
+      "pose_sha256": "d387dd4e9b2fe0ba99b24a0d9b63a3f6f2a5abe864155828a2cab354d68d2619"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.284272199027518,
+      "full_body_dx": 2.2890334395587355,
+      "seed": 826119,
+      "init": [
+        0.00995184388011694,
+        -0.0037352563813328743
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7300054737313064,
+      "dy": 0.036708054668360385,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002078,
+      "avg_foot_slip": 6.183898,
+      "gap_mm": 7.0997,
+      "shift_mm": 9.7268,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 104,
+        "RR": 104,
+        "RL": 172
+      },
+      "max_offset_mm": 12.926666,
+      "steps": 30000,
+      "pose_sha256": "97bad1bb025f613b30643bd257ad8ccf1f91d84b9edd264ecaa4670d0ef326cd"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2824404753743246,
+      "full_body_dx": 2.2870825941355792,
+      "seed": 826120,
+      "init": [
+        -0.022019343450665474,
+        0.012478928081691265
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.6956356642992803,
+      "dy": 0.033401035003191484,
+      "geometry": true,
+      "geom_ex": 65,
+      "geom_min_win": 13,
+      "ground_slip": 0.002089,
+      "avg_foot_slip": 6.108417,
+      "gap_mm": 7.1534,
+      "shift_mm": 9.7478,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 19.095621,
+      "steps": 30000,
+      "pose_sha256": "7c3e92e8c8c05d9b83e8d408bb85b5d1377474ecd72a250d075a6e149c58df84"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2838568960249988,
+      "full_body_dx": 2.2885497324385047,
+      "seed": 826121,
+      "init": [
+        0.01822105050086975,
+        0.0012966745998710394
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7031227624959717,
+      "dy": 0.03524131283753952,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.002071,
+      "avg_foot_slip": 6.136158,
+      "gap_mm": 7.07425,
+      "shift_mm": 9.7188,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 104,
+        "RL": 173
+      },
+      "max_offset_mm": 14.357899,
+      "steps": 30000,
+      "pose_sha256": "517535d9978799d0ae5ef5e3b669c5fc3b15a4628b1b289c098aeeae363259b7"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 70,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2850353193360986,
+      "full_body_dx": 2.2897307445349493,
+      "seed": 826122,
+      "init": [
+        0.014952491968870163,
+        -0.005611461121588945
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.704001040127741,
+      "dy": 0.037910494534274565,
+      "geometry": true,
+      "geom_ex": 69,
+      "geom_min_win": 15,
+      "ground_slip": 0.002071,
+      "avg_foot_slip": 6.161296,
+      "gap_mm": 7.10425,
+      "shift_mm": 9.7238,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 105,
+        "RL": 172
+      },
+      "max_offset_mm": 13.76027,
+      "steps": 30000,
+      "pose_sha256": "32372e1f254ca625e0558a2eb43c3a6f4dc1be19e01b1640c5ead95193989d4b"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2826099965100526,
+      "full_body_dx": 2.2881578072785698,
+      "seed": 826123,
+      "init": [
+        0.0064984760247170925,
+        0.0117119662463665
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.695157342934072,
+      "dy": 0.03545275711784254,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 13,
+      "ground_slip": 0.002084,
+      "avg_foot_slip": 6.180777,
+      "gap_mm": 7.1951,
+      "shift_mm": 9.7331,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 104,
+        "RR": 102,
+        "RL": 173
+      },
+      "max_offset_mm": 11.811187,
+      "steps": 30000,
+      "pose_sha256": "95e4aba2b381ce804c76de25698b9841d7cc7cc9f0acf7d3d3e759a157b23e30"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.281164152786211,
+      "full_body_dx": 2.2857486352381184,
+      "seed": 826124,
+      "init": [
+        0.01017971895635128,
+        0.02204940654337406
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7081447590984102,
+      "dy": 0.034682853369639784,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 14,
+      "ground_slip": 0.002076,
+      "avg_foot_slip": 6.083591,
+      "gap_mm": 7.0283,
+      "shift_mm": 9.7515,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 105,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 12.693717,
+      "steps": 30000,
+      "pose_sha256": "00d3acdb86a8dfa929bbdd29269f0c0b96307f1fb92884572d88c016bb802e3f"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 69,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.285343282350065,
+      "full_body_dx": 2.2900377573414463,
+      "seed": 826125,
+      "init": [
+        -0.002254717517644167,
+        -0.009037570096552372
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7011097479490807,
+      "dy": 0.03655560000840948,
+      "geometry": true,
+      "geom_ex": 68,
+      "geom_min_win": 14,
+      "ground_slip": 0.00208,
+      "avg_foot_slip": 6.154709,
+      "gap_mm": 7.155,
+      "shift_mm": 9.724,
+      "max_gap_s": 3.3,
+      "landings": {
+        "FR": 174,
+        "FL": 103,
+        "RR": 104,
+        "RL": 172
+      },
+      "max_offset_mm": 12.575329,
+      "steps": 30000,
+      "pose_sha256": "a21b75559cf616698678d47612f4a56e77e27c9f96233fdfcf022dc58e210bd3"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2811238503586493,
+      "full_body_dx": 2.2857083136787786,
+      "seed": 826126,
+      "init": [
+        0.00931889470666647,
+        0.022461948916316032
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.7080697912526275,
+      "dy": 0.034641098604869094,
+      "geometry": true,
+      "geom_ex": 67,
+      "geom_min_win": 14,
+      "ground_slip": 0.002077,
+      "avg_foot_slip": 6.0847,
+      "gap_mm": 7.0283,
+      "shift_mm": 9.7518,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 174,
+        "FL": 105,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 12.947358,
+      "steps": 30000,
+      "pose_sha256": "94e6aebc4f863ae878c5f721ae180341de9cf8f901ced2f6c49fbda4bbdedb19"
+    },
+    {
+      "success": true,
+      "survival_s": 60.0,
+      "exchanges": 68,
+      "walk_pass": true,
+      "stage0_pass": true,
+      "minute": true,
+      "windows": [
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ],
+      "strict": true,
+      "full_dx": 2.2810681315286963,
+      "full_body_dx": 2.285749611579569,
+      "seed": 826127,
+      "init": [
+        0.00662425858899951,
+        0.022583315148949623
+      ],
+      "force": 0,
+      "onset": 5,
+      "push_duration": 0.0,
+      "tilt": 3.700908663645284,
+      "dy": 0.03466182199521009,
+      "geometry": true,
+      "geom_ex": 66,
+      "geom_min_win": 14,
+      "ground_slip": 0.002079,
+      "avg_foot_slip": 6.073616,
+      "gap_mm": 7.08585,
+      "shift_mm": 9.75035,
+      "max_gap_s": 4.68,
+      "landings": {
+        "FR": 175,
+        "FL": 103,
+        "RR": 102,
+        "RL": 174
+      },
+      "max_offset_mm": 13.301284,
+      "steps": 30000,
+      "pose_sha256": "822d4ddfce547a7746a76f23ba5694eab6f63025dad164d90f95db531f3f2407"
+    }
+  ]
+}

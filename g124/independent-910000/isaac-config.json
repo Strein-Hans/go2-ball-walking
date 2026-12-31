@@ -1,0 +1,21 @@
+{
+  "model": "648f9c8e0ef6a6d05633e5722bea909bda3b8f9bee36c7f4c686d88c1b35b7fd",
+  "state": "a49d413521ff1e4835ea9a8489296447459bb4f5b3e1c626ef93edd7e9b02dca",
+  "first": 910000,
+  "count": 64,
+  "blocks": 3,
+  "batches": 2,
+  "spacing": 5.0,
+  "force": 0.0,
+  "onset": 5,
+  "device": "cuda:0",
+  "dt": 0.02,
+  "physics_dt": 0.002,
+  "horizon": 60,
+  "command": 0.04,
+  "torch": "2.5.1+cu121",
+  "numpy": "1.26.4",
+  "runner": "e15aee99ce74b0a563b4a0ae45964c34303bad8220b11adfe4c09583ee56e31b",
+  "scorer": "2d08dab47a6ee0c3343db52b9436da742aeb68e917429f38617e41a8be8a5ee5",
+  "grade": "1fb35ffef50690be3ee6003e1b34e5795f1dc3e74570516b7e122df10782a0f5"
+}
